@@ -1,1 +1,20 @@
-Welcome to the fromthepage wiki!
+FromThePage is an open-source tool that allows volunteers to collaborate to transcribe handwritten documents.  
+
+h2. Features
+* Wiki-style Editing: Users add or edit transcriptions using simple, wiki-style syntax on one side of the screen while viewing a scanned image of the manuscript page on the other side.
+* Version Control: Changes to each page transcription are recorded and may be viewed to follow the "edit history":http://beta.fromthepage.com/page_version/list?page_id=1255&ol=github of a page.
+* Wikilinks: Subjects mentioned within the document may are indexed via simple wikilinks within the transcription.  Users can annotate subjects with full subject articles.
+* Presentation: Readers can view transcriptions in a "multi-page format":http://beta.fromthepage.com/display/read_work?ol=github&work_id=6 or "alongside page images":http://beta.fromthepage.com/display/display_page?ol=github&page_id=1255.  They can also read "all the pages that mention a subject":http://beta.fromthepage.com/display/read_all_works?article_id=7245&ol=github
+* Automatic Markup: FromThePage can suggest wikilinks to editors by mining previously edited transcriptions.  This helps insure editorial consistency and vastly reduces the amount of effort involved in markup.
+
+h2. License
+
+FromThePage is currently issued under the Affero GPL.  This license remains controversial, however, so we are trying to preserve the option to dual-license the code.
+
+h2. Platform
+
+FromThePage has been run successfully under both Linux and Windows.  It currently requires Ruby on Rails version 2.0.2 and the RMagick gem.
+
+h2. Installation
+
+To write after a few dry runs
