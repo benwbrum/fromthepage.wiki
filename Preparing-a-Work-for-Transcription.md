@@ -18,6 +18,7 @@ To restrict transcription to certain users, select the **access** tab for the wo
 *Next, add and manipulate the pages for the work.*
 
 The work **pages** tab is an work owner's view of the pages within the work.  
+
 * **Add a page** appends a new, blank page to the list of pages.
 * **Edit** allows you to change the title of a page or delete that page.  Click on the page title to change it.
 * **Status** shows whether a page is ready to transcribe.  Pages with no image will show an **add** link that allows you to upload, rotate and resize a page image.  *(Image manipulation is unnecessary for works imported from the Internet Archive)*
