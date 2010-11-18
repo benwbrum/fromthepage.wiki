@@ -21,7 +21,7 @@ The work **pages** tab is an work owner's view of the pages within the work.
 
 * **Add a page** appends a new, blank page to the list of pages.
 * **Edit** allows you to change the title of a page or delete that page.  Click on the page title to change it.
-* **Status** shows whether a page is ready to transcribe.  Pages with no image will show an **add** link that allows you to upload, rotate and resize a page image.  *(Image manipulation is unnecessary for works imported from the Internet Archive)*
+* **Status** shows whether a page is ready to transcribe.  Pages with no image will show an **add** link that allows you to upload, rotate and resize a page image.  *(Image manipulation is unnecessary for [[Importing Works from the Internet Archive|works imported from the Internet Archive]])*
 * **Up** and **Down** links re-position a page within the list of pages.
 
 <h2>Adding the Work to a Collection</h2>
