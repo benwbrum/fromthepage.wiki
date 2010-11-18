@@ -1,5 +1,13 @@
 <h2>Editing Work Settings</h2>
 
+*Edit the work's title and transcription conventions on the Work Settings page.*
+
+The **Settings** tab for the work shows the title, description, FromThePage Owner, transcription conventions and other metadata for the work.  You can edit these fields by hovering over them with your mouse, then clicking to change them.  All full-text fields accept raw HTML.
+
+* **Title** will appear in the list of works for a collection, at the head of the work when users are reading it, and in the title bar of the browser whenever users interact with the work.  In most contexts, the title will be displayed alongside the name of the collection that contains it.
+* **Transcription Conventions** will be displayed at the bottom of the transcription form whenever scribes are transcribing pages from this work.  Use this section to define standards for regularizing spelling and punctuation.  This may be revised again as you become more familiar with the challenges posed by this particular text.
+* All other data here will appear on the About tab for the work.
+
 <h2>Controlling Transcription Access</h2>
 
 <h2>Configuring Pages</h2>
