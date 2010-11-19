@@ -1,5 +1,7 @@
 <h2>Special instructions for installing Rails on a blank Fedora 13</h2>
 
+Blank Fedora installations require a great deal of extra work in order to get a basic Rails stack working:
+
 ```console
 yum install zlib zlib-devel zlib-static
 yum groupinstall "Web Server"
@@ -16,7 +18,7 @@ cd ruby-1.8.7-p302
 make
 make install
 
-# Install Gem
+# Install gem from scratch, since Fedora only packages the non-working 1.2.0
 cd
 wget http://production.cf.rubygems.org/rubygems/rubygems-1.3.7.tgz
 tar xzf rubygems-1.3.7.tgz 
