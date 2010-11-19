@@ -1,8 +1,9 @@
-Log in as a user who is authorized to own works.
+*FromThePage supports transcribing books hosted on the Internet Archive.  This is a great way to explore documents that have already been digitized, and it's actually easier to set up than uploading scans directly to FromThePage.*
 
-Click the Dashboard link (located next to the login link)
-
-On the left side of the screen, you'll see an area called "Owner Actions".
+<h2>Find the work to import</h2>
+1. Log in as a user who is authorized to own works.
+1. Click the Dashboard link (located next to the login link)
+1. On the left side of the screen, you'll see an area called "Owner Actions".
 
 Click Explore OAI Repositories
 
