@@ -25,4 +25,4 @@ The Manage Import screen shows all the pages imported from Archive.org and provi
 
 * Convert to FromThePage: This converts an Archive.org-imported book and its leaves into a FromThePage work with corresponding pages.  This is the final piece of the IA book importer.  It also may take a few minutes to run, so please be patient.
 
-Once the converter is finished, you can access the work from the dashboard.  
+Once the converter is finished, you can access the work from the dashboard.  Move on to [[Preparing a Work for Transcription]].
