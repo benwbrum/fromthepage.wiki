@@ -35,4 +35,23 @@ yum install mysql
 yum install ruby-mysql
 yum install git
 
+gem install passenger
+yum install gcc-c++ 
+yum install curl-devel
+yum install openssl-devel
+yum install httpd-devel
+yum install apr-devel
+cd /usr/local/src/ruby-1.8.7-p302
+cd ext
+cd openssl/
+ruby extconf.rb
+make
+make install
+cd
+
+passenger-install-apache2-module
+#
+# Follow the instructions displayed for editing your /etc/conf/httpd.conf file
+
+
 ```
