@@ -19,18 +19,22 @@ FromThePage has been run successfully under both Linux and Windows.  It currentl
 h2. Installation
 
 h3. Install Ruby, rubygems, Apache, ImageMagick and MySql
+
 These should be fairly standard unless you're using Fedora, in which case see [[Installing Rails on Fedora 13]].  Most hosting providers (like hostingrails.com) will have these installed already.
 
 h3. Install required gems
+
 ```console
 gem install hpricot oai will_paginate rmagick
 gem install -v 2.3.5 rails
 ```
 
 h3. Configure MySql
+
 Create a database and user account for FromThePage to use.
 
 h3. Install FromThePage
+
 First install git.
 Then ```git clone git://github.com/benwbrum/fromthepage.git```
 Next, point the DocumentRoot of your webserver to the public subdirectory of the FromThePage installation you just checked out.  
