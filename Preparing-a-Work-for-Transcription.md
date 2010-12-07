@@ -1,8 +1,8 @@
 <h2>Creating a Work</h2>
 There are three mechanisms for creating a work on FromThePage:
-* From the main dashboard screen, click "Create an Empty Work" under the Owner Actions, or
-* [[Import a book from the Internet Archive|Importing Works from the Internet Archive]], or
-* Upload a set of scans, create an image set, then convert it to a work (under development)
+ * From the main dashboard screen, click "Create an Empty Work" under the Owner Actions, or
+ * [[Import a book from the Internet Archive|Importing Works from the Internet Archive]], or
+ * Upload a set of scans, create an image set, then convert it to a work (under development)
 
 <h2>Editing Work Settings</h2>
 *First, edit the work's title and transcription conventions on the Work Settings page.*
