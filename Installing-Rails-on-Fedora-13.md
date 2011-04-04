@@ -9,7 +9,7 @@ yum install gcc
 yum install make
 
 # Install ruby from scratch, since Fedora doesn't believe in ruby 1.8.7
-wget ftp://ftp.ruby-lang.org//pub/ruby/1.9/ruby-1.9.2-p0.tar
+wget ftp://ftp.ruby-lang.org//pub/ruby/1.8/ruby-1.8.7-p302.tar.gz
 mv ruby-1.8.7-p302.tar.gz /usr/local/src/
 cd /usr/local/src/
 tar -zxvf ruby-1.8.7-p302.tar.gz 
