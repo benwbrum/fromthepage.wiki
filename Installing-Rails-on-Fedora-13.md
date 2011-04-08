@@ -62,17 +62,17 @@ gem install mysql
 
 # create the database
 mysql -p
+# note I just did mysql, no -p
 mysql> create database fromthepage_development;
 Query OK, 1 row affected (0.00 sec)
 
 mysql> grant  all privileges on fromthepage_development.* to 'rails'@'localhost';
-rake --trace db:migrate
 
 yum install ncurses-devel ncurses-static 
 yum install readline-devel readline-static 
 yum install ncurses ncurses-libs ncruses-devel ncurses-term ruby-ncurses
 
-cd /usr/local/src/ruby-1.8.7-p302e/ext/readline/
+cd /usr/local/src/ruby-1.8.7-p302/ext/readline/
 ruby extconf.rb 
 make
 make install
@@ -81,6 +81,8 @@ make install
 # cd into the location you want FromThePage installed
 git clone "git://github.com/benwbrum/fromthepage.git"
 # modify your httpd.conf to point at the fromthepage/public directory as its DocumentRoot
+
+rake --trace db:migrate
 
 apachectl restart
 
