@@ -61,8 +61,9 @@ yum install mysql-server
 gem install mysql
 
 # create the database
-mysql -p
-# note I just did mysql, no -p
+mysql
+mysql> create user rails;
+mysql> mysql> set password for rails = PASSWORD('XXXXXX');
 mysql> create database fromthepage_development;
 Query OK, 1 row affected (0.00 sec)
 
@@ -78,11 +79,22 @@ make
 make install
 
 
-# cd into the location you want FromThePage installed
+#create the fromthepage user
+adduser fromthepage
+# cd into the location you want FromThePage installed, probably /home/fromthepage
+cd /home/fromthepage
+#get the code
 git clone "git://github.com/benwbrum/fromthepage.git"
+# edit the database.yml to change the development db to fromthepage_development and update the password appropriately
+cd fromthepage/config
+vi database.yml
+
+#load the schema definition into the database account. 
+rake --trace db:migrate
+
 # modify your httpd.conf to point at the fromthepage/public directory as its DocumentRoot
 
-rake --trace db:migrate
+
 
 apachectl restart
 
