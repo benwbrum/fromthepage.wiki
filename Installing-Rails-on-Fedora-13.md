@@ -86,8 +86,13 @@ cd /home/fromthepage
 #get the code
 git clone "git://github.com/benwbrum/fromthepage.git"
 # edit the database.yml to change the development db to fromthepage_development and update the password appropriately
+#  also had to comment out the "socket" line and add a "hostname" value
+
 cd fromthepage/config
 vi database.yml
+
+#  socket: /var/run/mysqld/mysqld.sock
+  host: localhost
 
 #load the schema definition into the database account. 
 rake --trace db:migrate
