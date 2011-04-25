@@ -98,7 +98,10 @@ vi database.yml
 rake --trace db:migrate
 
 # modify your httpd.conf to point at the fromthepage/public directory as its DocumentRoot
+DocumentRoot "/home/fromthepage/fromthepage/public"
 
+# Modify Directory stanza in httpd.conf location to match the DocumentRoot
+<Directory "/home/fromthepage/fromthepage/public">
 
 
 apachectl restart
