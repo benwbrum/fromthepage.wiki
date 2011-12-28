@@ -106,6 +106,7 @@ DocumentRoot "/home/fromthepage/fromthepage/public"
 
 apachectl restart
 
+yum install graphviz
 
 
 ```
