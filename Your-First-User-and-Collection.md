@@ -38,3 +38,5 @@ Now look at the ID of that record and use it to make that user an owner:
 
 
 ## Populating the Collection
+
+See [[Preparing a Work for Transcription]]
