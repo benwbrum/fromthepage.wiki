@@ -47,27 +47,35 @@ yum install mysql-devel
 yum install mysql-server 
 
 gem install mysql
-
-# WE ARE HERE
+# start MariaDB
+service mysqld start
 
 # create the database
 mysql
-mysql> create user rails;
-mysql> mysql> set password for rails = PASSWORD('XXXXXX');
-mysql> create database fromthepage_development;
+MariaDB [(none)]> create user rails;
+Query OK, 0 rows affected (0.00 sec)
+
+MariaDB [(none)]> set password for rails = PASSWORD('rails');
+Query OK, 0 rows affected (0.00 sec)
+
+MariaDB [(none)]> create database fromthepage_development;
 Query OK, 1 row affected (0.00 sec)
 
-mysql> grant  all privileges on fromthepage_development.* to 'rails'@'localhost';
+MariaDB [(none)]> grant  all privileges on fromthepage_development.* to 'rails'@'localhost';
+Query OK, 0 rows affected (0.00 sec)
 
+MariaDB [(none)]> create database fromthepage_production;
+Query OK, 1 row affected (0.00 sec)
+
+MariaDB [(none)]> grant  all privileges on fromthepage_production.* to 'rails'@'localhost';
+Query OK, 0 rows affected (0.00 sec)
+
+# not sure this is still required
 yum install ncurses-devel ncurses-static 
 yum install readline-devel readline-static 
 yum install ncurses ncurses-libs ncruses-devel ncurses-term ruby-ncurses
 
-cd /usr/local/src/ruby-1.8.7-p302/ext/readline/
-ruby extconf.rb 
-make
-make install
-
+# WE ARE HERE
 
 #create the fromthepage user
 adduser fromthepage
