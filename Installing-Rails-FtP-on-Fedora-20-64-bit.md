@@ -1,6 +1,13 @@
 <h2>Special instructions for installing Rails on a blank Fedora 20</h2>
 
-Blank Fedora installations require a great deal of extra work in order to get a basic Rails stack working:
+*** Notes on MariaDB 10.01
+The instructions below need to be modified slightly for MariaDB 10.01.
+
+* When creating the database, rather than ```CHARACTER_SET="utf8" COLLATE="utf8_general_ci"```, use ```CHARACTER SET utf8 COLLATE utf8_general_ci```
+* When creating the rails user, specify the host explicitly in the password: ```set password for rails@localhost = PASSWORD('rails');```
+
+*** Installing with MariaDB 5.5
+
 
 ```console
 yum install zlib zlib-devel zlib-static
