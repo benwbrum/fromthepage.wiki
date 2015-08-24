@@ -18,17 +18,21 @@ Now look at the ID of that record and use it to make that user an admin user:
 ## Creating a Collection Owner
 Sign up for an account under a username which will be used to manipulate works within a collection.  This will be a "collection owner" account and will be publicly visible in the "About" screen of the collections page (for public collections).  For institutional transcription projects, this might be the institution name or project name, like "Jones Library" or "Jones History Project".
 
-Connect to the MySQL database and convert that user to a collection owner:
+As an administrative user, go to the user list on the main dashboard and select the user.  Click the "owner" box and hit save.
 
-    mysql --user=rails --password=rails --database=diary_development
+_(Alternative back-end instructions:_
 
-Once you are in the MySQL command line client, look through the users table for the record you just created.
+_Connect to the MySQL database and convert that user to a collection owner:_
 
-    mysql> select id, login from users;
+    _mysql --user=rails --password=rails --database=diary_development_
 
-Now look at the ID of that record and use it to make that user an owner:
+_Once you are in the MySQL command line client, look through the users table for the record you just created._
 
-    mysql> update users set owner=1 where id=115;
+    _mysql> select id, login from users;_
+
+_Now look at the ID of that record and use it to make that user an owner:_
+
+    _mysql> update users set owner=1 where id=115;)_
 
 ## Creating a Collection
 
