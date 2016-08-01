@@ -3,8 +3,10 @@ Because FromThePage runs in your browser, you can read and transcribe materials 
 
 Users add or edit transcriptions using simple, wiki-style syntax on one side of the screen while viewing a scanned image of the manuscript page on the other side.
 ##Collaborate
-* screenshot of diff feature
-* comments
+screenshot of diff feature
+
+comments
+
 Since transcription is highly immersive, transcribers engage deeply with your texts -- getting to know the time, the people, the places, and the handwriting. Subject linking and articles let readers and transcribers explore the text. In notes on each page, transcribers can ask each other questions about unclear handwriting, identifications of people and places mentioned or discuss events mentioned in the text. 
 Changes to each page transcription are recorded and you can follow the edit history of a page.
 ##Indexing
