@@ -7,3 +7,4 @@ comments
 ##OCR Correction
 ##Translation
 ##Scientific Notebooks
+Embed Latex formulas for math, science (including chemistry), and computing.
