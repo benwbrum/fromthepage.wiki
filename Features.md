@@ -17,6 +17,6 @@ Not just for handwritten materials, FromThePage can import OCR alongside the ori
 ##Translation
 FromThePage supports foreign language material which can be transcribed in full UTF-8. A translator's workflow allows creation of parallel texts.
 ##Scientific Notebooks
-Screenshot of forumals
+Screenshot of formulas
 
 Embed Latex formulas for math, science (including chemistry), and computing.
