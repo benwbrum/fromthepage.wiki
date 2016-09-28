@@ -1,4 +1,4 @@
-![IIIF in FromThePage Diagram](https://drive.google.com/open?id=0B28LKufIAmn6aXZjY0xVZ0FGR0k)
+![IIIF in FromThePage Diagram](http://www.fromthepage.org/IIIFFromThePageDiagram.png)
 
 ## Steps to Import a Manuscript from a IIIF Server
 
