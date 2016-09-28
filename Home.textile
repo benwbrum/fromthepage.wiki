@@ -1,5 +1,7 @@
 FromThePage is an open-source tool that allows volunteers to collaborate to transcribe handwritten documents.  
 
+!http://www.fromthepage.org/FromThePageDiagram.png(FromThePage Diagram)!
+
 h2. Features
 * Wiki-style Editing: Users add or edit transcriptions using simple, wiki-style syntax on one side of the screen while viewing a scanned image of the manuscript page on the other side.
 * Version Control: Changes to each page transcription are recorded and may be viewed to follow the "edit history":http://beta.fromthepage.com/page_version/list?page_id=1255&ol=github of a page.
