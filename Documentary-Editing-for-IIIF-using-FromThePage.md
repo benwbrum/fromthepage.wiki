@@ -19,26 +19,26 @@ Go to the work.  Here you & your collaborators can transcribe, translate (if ena
 * Search for & show your collection (highlight).  Any public work in FromThePage can be exported as IIIF.
 * Search for your work
 * Find and Copy the manifest ID
-* Open a IIIF Viewer (i.e. Mirador)
+* Open a IIIF Viewer (i.e. Mirador or the Universal Viewer)
 * Load your manifest ID
 * Choose a page
 * Use the viewer to show annotations (In Mirador, use "toggle annotations")
 
 ## Under the Hood
 
-The import uses the IIIF Presentation API to navigate collections and ingest document structure.
+The import uses [the osullivan IIIF Presentation API library](https://github.com/iiif/osullivan) to navigate collections and ingest document structure.
 
-Imported works use OpenSeaDragon to present remote page images from servers implementing the IIIF Image API.
+Imported works uses [OpenSeaDragon](http://openseadragon.github.io/) to present remote page images from servers implementing the IIIF Image API.
 
 The export uses osullivan to create collections and manifests.
 
-Images hosted on FromThePage (not imported via IIIF) are presented through the IIIF Image API using riiif.
+Images hosted on FromThePage (not imported via IIIF) are presented through the IIIF Image API using [riiif](https://github.com/curationexperts/riiif).
 
 Transcripts, translations, and comments are published as annotationLists containing plaintext content.  
 
 IIIF Layers are created for transcripts, translations, and comments.
 
-FromThePage generated manifests for IIIF imported works are "derivative manifests" -- they use the original canvas IDs, but generate new manifest IDs.  The description contains the ID of the original manifest.
+FromThePage-generated manifests for IIIF imported works are "derivative manifests" -- they use the original canvas IDs, but generate new manifest IDs.  The description contains the ID of the original manifest.
 
 ----------------------
-Funded by a IIIF comissioned implementation grant. 
+Funded by a IIIF commissioned implementation grant. 
