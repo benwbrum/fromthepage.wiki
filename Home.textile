@@ -43,3 +43,6 @@ Next, point the DocumentRoot of your webserver to the public subdirectory of the
 Then update the ```config/database.yml``` file to point to the MySQL user account and database you created above.
 Finally, run ```rake db:migrate``` to load the schema definition into the database account.
 
+h3.  Docker
+Alternatively, Ryan Baumann has created a docker image for FromThePage that may be a good starting point. 
+https://github.com/ryanfb/docker_fromthepage
