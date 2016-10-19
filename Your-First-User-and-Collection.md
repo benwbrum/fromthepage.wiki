@@ -20,27 +20,13 @@ Sign up for an account under a username which will be used to manipulate works w
 
 As an administrative user, go to the user list on the main dashboard and select the user.  Click the "owner" box and hit save.
 
-_(Alternative back-end instructions:_
-
-_Connect to the MySQL database and convert that user to a collection owner:_
-
-    _mysql --user=rails --password=rails --database=diary_development_
-
-_Once you are in the MySQL command line client, look through the users table for the record you just created._
-
-    _mysql> select id, login from users;_
-
-_Now look at the ID of that record and use it to make that user an owner:_
-
-    _mysql> update users set owner=1 where id=115;)_
-
-## Creating a Collection
-
-1. Log in as the collection owner and click the Dashboard link.
-1. Click the "Create an empty collection" link.
-1. Type a name for the collection.
+Alternatively, you can make your admin a owner when you are in the database
 
 
-## Populating the Collection
+    mysql> update users set owner=1 where id=100;
 
+## Starting a Project
+
+1. Log in as the collection owner 
+2. Click the "Start a Project" tab.
 See [[Preparing a Work for Transcription]]
