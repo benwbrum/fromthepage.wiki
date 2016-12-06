@@ -4,7 +4,8 @@ To run the tests, first clone the From The Page repository.
  
 Create a database called testing on your local mysql server.  In  config/database.yml, make sure the test database is called testing, and your username and password are correct.
  
-Check the Gemfile and confirm that the following gems are included:  
+Check the Gemfile and confirm that the following gems are included: 
+ 
             In group :test do
                         gem ‘database_cleaner’
                         gem ‘capybara’
