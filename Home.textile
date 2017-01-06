@@ -9,6 +9,8 @@ h2. Features
 * Presentation: Readers can view transcriptions in a "multi-page format":http://beta.fromthepage.com/display/read_work?ol=github&work_id=6 or "alongside page images":http://beta.fromthepage.com/display/display_page?ol=github&page_id=1255.  They can also read "all the pages that mention a subject":http://beta.fromthepage.com/display/read_all_works?article_id=7245&ol=github
 * Automatic Markup: FromThePage can suggest wikilinks to editors by mining previously edited transcriptions.  This helps insure editorial consistency and vastly reduces the amount of effort involved in markup.
 * Internet Archive integration: FromThePage can be pointed at manuscripts hosted on Archive.org.  It will import the page structure and any printed page titles into its native format for transcription, while serving page images from the Internet Archive.
+* Translation: FromThePage supports foreign language material which can be transcribed in full UTF-8. A translator's workflow allows creation of parallel texts.
+* OCR Correction: Not just for handwritten materials, FromThePage can import OCR alongside the original image for users to correct and edit.
 
 h2. License
 
