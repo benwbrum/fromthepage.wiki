@@ -6,12 +6,12 @@ Create a database called testing on your local mysql server.  In  config/databas
  
 Check the Gemfile and confirm that the following gems are included: 
  
-            In group :test do
+            group :test do
                         gem ‘database_cleaner’
                         gem ‘capybara’
                         gem ‘shoulda’
  
-            In group :development, :test do
+            group :development, :test do
                         gem ‘rspec-rails’
                         gem ‘launchy’
                         gem ‘capybara-webkit’
