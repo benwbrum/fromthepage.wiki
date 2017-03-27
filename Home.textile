@@ -49,3 +49,6 @@ h3.  Docker
 
 Alternatively, Ryan Baumann has created a docker image for FromThePage that may be a good starting point. 
 "https://github.com/ryanfb/docker_fromthepage":https://github.com/ryanfb/docker_fromthepage
+
+h3.  Configuration
+After installing you'll want to "configure FromThePage for your environment":https://github.com/benwbrum/fromthepage/wiki/Configuring-FromThePage-For-Your-Environment.
