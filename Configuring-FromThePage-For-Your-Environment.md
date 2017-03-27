@@ -55,6 +55,6 @@ Admin User Email (who is doing what on the system in the last X hours -- 24 here
 
     00 3 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:email_stats[24] >> /tmp/cron_log_file 2>&1'
 
-Nightly email of activity for a particular collection in FromThePage
+Nightly email of activity for a particular collection in FromThePage.  You can specify the collection number (find it in the URL for the collection) and the email address the report should go to.
 
     00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:contributor_stats[58,saracarl@gmail.com] >> /tmp/cron_log_file 2>&1'
