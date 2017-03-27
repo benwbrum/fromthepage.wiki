@@ -14,6 +14,7 @@ Here's the docs for the settings:
 http://guides.rubyonrails.org/action_mailer_basics.html#action-mailer-configuration
 
 Here's two examples:
+first:
 
     config.action_mailer.smtp_settings = {
         :address   => "smtp.domain.edu",
@@ -26,7 +27,9 @@ Here's two examples:
         :openssl_verify_mode  => 'none'
     }
 
-    config.action_mailer.default_url_options = { host: 'fromthepage.ace.fordham.edu' }
+    config.action_mailer.default_url_options = { host: 'fromthepage.ace.domain.edu' }
+
+second:
 
     config.action_mailer.smtp_settings = {
     :address   => "smtp.host.com",
