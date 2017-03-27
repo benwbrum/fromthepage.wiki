@@ -28,8 +28,7 @@ Here's two examples:
 
     config.action_mailer.default_url_options = { host: 'fromthepage.ace.fordham.edu' }
 
-
-  config.action_mailer.smtp_settings = {
+    config.action_mailer.smtp_settings = {
     :address   => "smtp.host.com",
     :port      => 587, # ports 587 and 2525 are also supported with STARTTLS
     :enable_starttls_auto => true, # detects and uses STARTTLS
@@ -47,7 +46,7 @@ Add the admin email who should get emails.  The primary stakeholder is the right
 
 Guest Account Cleanup (must do to clean up guest accounts for anonymous users) 
 
-  00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:guest_cleanup[1] >> /tmp/cron_log_file 2>&1'
+    00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:guest_cleanup[1] >> /tmp/cron_log_file 2>&1'
 
 Admin User Email (who is doing what on the system in the last X hours -- 24 here).  This will go to the admin emails set in #3, but we strongly suggest it goes to your primary stakeholder (rather than a system administrator).
 
