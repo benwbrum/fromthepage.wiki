@@ -10,6 +10,7 @@ to reflect your server hostname -- URLs in status emails will use this for creat
 
 2)  Securing with SSL
 After configuring your web server with an SSL certificate, uncomment the following line in config/environments/production.rb:
+
     config.force_ssl = true
 
 3)  SMTP configuration
