@@ -8,7 +8,13 @@ change:
 
 to reflect your server hostname -- URLs in status emails will use this for creating links to your server.
 
-2)  SMTP configuration
+2)  Securing with SSL
+After configuring your web server with an SSL certificate, uncomment the following line in config/environments/production.rb:
+
+    # Force all access to the app over SSL, use Strict-Transport-Security, and use secure cookies.
+    # config.force_ssl = true
+
+3)  SMTP configuration
 Edit config/environments/production.rb
 and add/change the config.action_mailer.smtp_settings
 
@@ -43,11 +49,11 @@ second:
     :domain => 'fromthepage.com', # your domain to identify your server when connecting
   }
 
-3) Edit config/initializers/01fromthepage.rb
+4) Edit config/initializers/01fromthepage.rb
 Change the email address for sending system emails.  
 Add the admin email who should get emails.  The primary stakeholder is the right person to use here.
 
-4)  cron jobs to be run for maintenance and email reporting
+5)  cron jobs to be run for maintenance and email reporting
 
 Guest Account Cleanup (must do to clean up guest accounts for anonymous users) 
 
