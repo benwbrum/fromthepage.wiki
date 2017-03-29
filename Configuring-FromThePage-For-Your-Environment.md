@@ -10,9 +10,7 @@ to reflect your server hostname -- URLs in status emails will use this for creat
 
 2)  Securing with SSL
 After configuring your web server with an SSL certificate, uncomment the following line in config/environments/production.rb:
-
-    # Force all access to the app over SSL, use Strict-Transport-Security, and use secure cookies.
-    # config.force_ssl = true
+    config.force_ssl = true
 
 3)  SMTP configuration
 Edit config/environments/production.rb
