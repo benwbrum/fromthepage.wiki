@@ -55,6 +55,8 @@ Rake Task for Guest Account Cleanup (must do to clean up guest accounts for anon
 
     00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:guest_cleanup[1] >> /tmp/cron_log_file 2>&1'
 
+If you want to extend the number of "saves" a guest user can do, you'll need to change the code.  See this issue for details:  https://github.com/benwbrum/fromthepage/issues/549
+
 
 5) Edit config/initializers/01fromthepage.rb
 Change the email address for sending system emails.  
