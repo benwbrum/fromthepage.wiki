@@ -48,15 +48,19 @@ second:
     :domain => 'fromthepage.com', # your domain to identify your server when connecting
   }
 
-4) Edit config/initializers/01fromthepage.rb
-Change the email address for sending system emails.  
-Add the admin email who should get emails.  The primary stakeholder is the right person to use here.
-
-5)  cron jobs to be run for maintenance and email reporting
+4)  Managing Guest Users
+Create a user with the login "guest_user".  All "orphaned" guest user interactions get migrated to this account when the rake task runs to clean up guest user accounts.
 
 Guest Account Cleanup (must do to clean up guest accounts for anonymous users) 
 
     00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:guest_cleanup[1] >> /tmp/cron_log_file 2>&1'
+
+
+5) Edit config/initializers/01fromthepage.rb
+Change the email address for sending system emails.  
+Add the admin email who should get emails.  The primary stakeholder is the right person to use here.
+
+6)  cron jobs to be run for email reporting
 
 Admin User Email (who is doing what on the system in the last X hours -- 24 here).  This will go to the admin emails set in #3, but we strongly suggest it goes to your primary stakeholder (rather than a system administrator).
 
