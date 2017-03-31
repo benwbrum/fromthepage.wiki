@@ -51,7 +51,7 @@ second:
 4)  Managing Guest Users
 Create a user with the login "guest_user".  All "orphaned" guest user interactions get migrated to this account when the rake task runs to clean up guest user accounts.
 
-Guest Account Cleanup (must do to clean up guest accounts for anonymous users) 
+Rake Task for Guest Account Cleanup (must do to clean up guest accounts for anonymous users) -- run as a cron job:
 
     00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:guest_cleanup[1] >> /tmp/cron_log_file 2>&1'
 
