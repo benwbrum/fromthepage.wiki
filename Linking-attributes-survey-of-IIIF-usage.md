@@ -35,6 +35,20 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 
 ## rendering
 
+#### National Library of Scotland
+[Travels of Cyrus](https://view.nls.uk/manifest/1075/1745/107517454/manifest.json)
+* At the default sequence level*
+```
+            "rendering" : [
+                {
+                    "@id" : "https://deriv.nls.uk/dcn23/1188/7314/118873148.23.pdf",
+                    "format" : "application/pdf",
+                    "label" : "Download as PDF"
+                }
+            ],
+```
+
+
 #### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
 
