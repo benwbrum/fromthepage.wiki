@@ -39,36 +39,25 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
    },
 ```
 
-## service
 
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
+
+* The Wellcome's `rendering` element is a member of the default `sequence` rather than the manifest itself. *
+
 ```
-  "service": [
-    {
-      "@context": "http://wellcomelibrary.org/ld/iiif-ext/0/context.json",
-      "@id": "https://wellcomelibrary.org/iiif/b21051951-0/access-control-hints-service",
-      "profile": "http://wellcomelibrary.org/ld/iiif-ext/access-control-hints",
-      "accessHint": "open"
-    },
-    {
-      "@context": "http://iiif.io/api/search/0/context.json",
-      "@id": "https://wellcomelibrary.org/annoservices/search/b21051951",
-      "profile": "http://iiif.io/api/search/0/search",
-      "label": "Search within this manifest",
-      "service": {
-        "@id": "https://wellcomelibrary.org/annoservices/autocomplete/b21051951",
-        "profile": "http://iiif.io/api/search/0/autocomplete",
-        "label": "Get suggested words in this manifest"
-      }
-    },
-    {
-      "@context": "http://universalviewer.io/context.json",
-      "@id": "http://wellcomelibrary.org/service/trackingLabels/b21051951",
-      "profile": "http://universalviewer.io/tracking-extensions-profile",
-      "trackingLabel": "Format: monograph, Institution: Francis A. Countway Library of Medicine, Identifier: b21051951, Digicode: digmhl(francis), Collection code: n/a"
-    }
-  ],
+      "rendering": [
+        {
+          "@id": "https://dlcs.io/pdf/wellcome/pdf-item/b21051951/0",
+          "format": "application/pdf",
+          "label": "Download as PDF"
+        },
+        {
+          "@id": "https://wellcomelibrary.org/service/fulltext/b21051951/0?raw=true",
+          "format": "text/plain",
+          "label": "Download raw text"
+        }
+      ],
 ```
 
 ## seeAlso
@@ -89,6 +78,37 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
       }
    ],
 ```
+
+#### University College Dublin
+[The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
+
+```
+   "seeAlso": [
+      {
+         "@id": "https://digital.ucd.ie/view/ivrla:2622.xml",
+         "format": "text/xml",
+         "profile": "http://www.loc.gov/mods/v3",
+         "label": "MODS metadata describing this object"
+      },
+      {
+         "@id": "https://digital.ucd.ie/view/ivrla:2622.n3",
+         "format": "text/rdf+n3",
+         "label": "RDF n3 serialisation of metadata describing this object"
+      },
+      {
+         "@id": "https://data.ucd.ie/api/edm/v1/ivrla:2622",
+         "format": "application/x.europeana-edm+xml",
+         "label": "EDM (Europeana Data Model) RDF metadata",
+         "profile": "http://www.europeana.eu/schemas/edm/"
+      },
+      {
+         "@id": "https://digital.ucd.ie/view/ivrla:2622.rdf",
+         "format": "application/rdf+xml",
+         "label": "RDF-XML metadata describing this object"
+      }   ],
+```
+
+
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 ```
