@@ -1,21 +1,21 @@
 A survey of linking attribute usage among IIIF content providers on 2017-07-15
 
-## No linking attributes
+## Content providers not using linking attributes
 
 * Qatar Digital Library
 * [Harvard University Library](https://iiif.lib.harvard.edu/manifests/drs:6131694)
 * [National Library of Wales](http://dams.llgc.org.uk/iiif/2.0/4387112/manifest.json)
 
-## related
+## Use of `related`
 
-#### Biblissima
+### Biblissima
 [George Washington, lettre au comte Louis-Marie de Noaillesau comte de Noailles, Princeton,](http://gallica.bnf.fr/iiif/ark:/12148/btv1b105243418/manifest.json)
 
 ```
   "related" : "http://gallica.bnf.fr/ark:/12148/btv1b105243418",
 ```
 
-#### Wellcome Library
+### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 
 ```
@@ -25,7 +25,7 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
   },
 ```
 
-#### Villanova University
+### Villanova University
 [Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
 ```
     "related": {
@@ -34,7 +34,7 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
     },
 ```
 
-#### Yale University
+### Yale University
 [New Haven, Beinecke Rare Book and Manuscript Library, Yale University, Beinecke MS 310](http://manifests.ydc2.yale.edu/manifest/BeineckeMS310)
 ```
    "related":{
@@ -44,9 +44,9 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 ```
 
 
-## rendering
+## Use of `rendering`
 
-#### Harvard Art Museums
+### Harvard Art Museums
 [http://iiif.harvardartmuseums.org/manifests/object/299843](http://iiif.harvardartmuseums.org/manifests/object/299843)
 ```
    "rendering":{
@@ -56,9 +56,9 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
    },
 ```
 
-#### National Library of Scotland
+### National Library of Scotland
 [Travels of Cyrus](https://view.nls.uk/manifest/1075/1745/107517454/manifest.json)
-* At the default sequence level*
+*At the default sequence level*
 ```
             "rendering" : [
                 {
@@ -70,7 +70,7 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 ```
 
 
-#### University College Dublin
+### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
 
 ```
@@ -83,7 +83,7 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 
 
 
-#### Villanova University
+### Villanova University
 [Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
 This is a member of the default sequence:
 ```
@@ -111,7 +111,7 @@ This is a member on each canvas:
                     ],
 ```
 
-#### Wellcome Library
+### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 
 *Note that this is a member of the default sequence, not the manifest*
@@ -132,16 +132,16 @@ This is a member on each canvas:
       ],
 ```
 
-## seeAlso
+## Use of `seeAlso`
 
-#### Biblissima
+### Biblissima
 [George Washington, lettre au comte Louis-Marie de Noaillesau comte de Noailles, Princeton,](http://gallica.bnf.fr/iiif/ark:/12148/btv1b105243418/manifest.json)
 
 ```
   "seeAlso" : [ "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418" ],
 ```
 
-#### BSB
+### BSB
 [Livre des Assises de la baisse Court, c'est de la Court dou Visconte dou Reaume de Chipre - BSB Cod.gall. 51](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00076118/manifest)
 ```
    "seeAlso":[
@@ -151,7 +151,7 @@ This is a member on each canvas:
    ],
 ```
 
-#### e-codices
+### e-codices
 [Bulle, Mus\u00e9e gru\u00e9rien, 383](http://www.e-codices.unifr.ch/metadata/iiif/mgb-0383/manifest.json)
 
 ```
@@ -159,7 +159,7 @@ This is a member on each canvas:
 ```
 
 
-#### Stanford
+### Stanford
 [Fragment of Laudes?](https://purl.stanford.edu/rh991sr7828/iiif/manifest.json)
 
 ```
@@ -169,7 +169,7 @@ This is a member on each canvas:
   },
 ```
 
-#### Universitätsbibliothek Heidelberg
+### Universitätsbibliothek Heidelberg
 [Missale](http://digi.ub.uni-heidelberg.de/diglit/iiif/codheidnf21_2/manifest.json)
 
 ```
@@ -177,7 +177,7 @@ This is a member on each canvas:
 ```
 
 
-#### University College Dublin
+### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
 
 ```
@@ -207,7 +207,7 @@ This is a member on each canvas:
 ```
 
 
-#### Wellcome Library
+### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 ```
   "seeAlso": [
@@ -229,9 +229,9 @@ This is a member on each canvas:
   ],
 ```
 
-## service
+## Use of `service`
 
-#### e-codices
+### e-codices
 [Bulle, Mus\u00e9e gru\u00e9rien, 383](http://www.e-codices.unifr.ch/metadata/iiif/mgb-0383/manifest.json)
 
 ```
@@ -245,7 +245,7 @@ This is a member on each canvas:
    ],
 ```
 
-#### Wellcome Library
+### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 ```
   "service": [
