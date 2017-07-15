@@ -34,6 +34,15 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
     },
 ```
 
+#### Yale University
+[New Haven, Beinecke Rare Book and Manuscript Library, Yale University, Beinecke MS 310](http://manifests.ydc2.yale.edu/manifest/BeineckeMS310)
+```
+   "related":{
+      "@id":"http://brbl-net.library.yale.edu/pre1600ms/docs/pre1600.ms310.htm",
+      "label":"Beinecke Rare Book and Manuscript Library, Yale University catalog entry"
+   }
+```
+
 
 ## rendering
 
