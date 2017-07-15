@@ -3,6 +3,8 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 ## No linking attributes
 
 * Qatar Digital Library
+* [Harvard University Library](https://iiif.lib.harvard.edu/manifests/drs:6131694)
+* [National Library of Wales](http://dams.llgc.org.uk/iiif/2.0/4387112/manifest.json)
 
 ## related
 
@@ -34,6 +36,16 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 
 
 ## rendering
+
+#### Harvard Art Museums
+[http://iiif.harvardartmuseums.org/manifests/object/299843](http://iiif.harvardartmuseums.org/manifests/object/299843)
+```
+   "rendering":{
+      "label":"Full record view",
+      "@id":"http://harvardartmuseums.org/collections/object/299843",
+      "format":"text/html"
+   },
+```
 
 #### National Library of Scotland
 [Travels of Cyrus](https://view.nls.uk/manifest/1075/1745/107517454/manifest.json)
@@ -130,6 +142,14 @@ This is a member on each canvas:
    ],
 ```
 
+#### e-codices
+[Bulle, Mus\u00e9e gru\u00e9rien, 383](http://www.e-codices.unifr.ch/metadata/iiif/mgb-0383/manifest.json)
+
+```
+   "seeAlso":"http://www.e-codices.unifr.ch/en/list/one/mgb/0383",
+```
+
+
 #### Stanford
 [Fragment of Laudes?](https://purl.stanford.edu/rh991sr7828/iiif/manifest.json)
 
@@ -139,6 +159,14 @@ This is a member on each canvas:
     "format": "application/mods+xml"
   },
 ```
+
+#### Universitätsbibliothek Heidelberg
+[Missale](http://digi.ub.uni-heidelberg.de/diglit/iiif/codheidnf21_2/manifest.json)
+
+```
+   "seeAlso" : "http://digi.ub.uni-heidelberg.de/diglit/codheidnf21_2/mets",
+```
+
 
 #### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
@@ -193,6 +221,21 @@ This is a member on each canvas:
 ```
 
 ## service
+
+#### e-codices
+[Bulle, Mus\u00e9e gru\u00e9rien, 383](http://www.e-codices.unifr.ch/metadata/iiif/mgb-0383/manifest.json)
+
+```
+   "service":[
+      {
+         "@context":"https://www.w3.org/TR/webmention/",
+         "@id":"http://www.e-codices.unifr.ch/webmention/receive",
+         "profile":"http://w3.org/TR/webmention",
+         "label":"e-codices Webmention Service"
+      }
+   ],
+```
+
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 ```
