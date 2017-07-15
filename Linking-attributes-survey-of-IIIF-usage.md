@@ -15,6 +15,9 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
+
+*Note that this is a member of the default sequence, not the manifest*
+
 ```
   "related": {
     "@id": "https://wellcomelibrary.org/item/b21051951",
@@ -22,7 +25,21 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
   },
 ```
 
+
 ## rendering
+
+#### University College Dublin
+[The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
+
+```
+   "rendering": {
+         "@id": "https://digital.ucd.ie/get/ivrla:2622/content",
+         "format": "application/pdf",
+         "label": "Download as PDF"
+   },
+```
+
+## service
 
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
