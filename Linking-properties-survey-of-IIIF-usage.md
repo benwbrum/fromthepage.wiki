@@ -1,4 +1,10 @@
-A survey of linking attribute usage among IIIF content providers on 2017-07-15
+A survey of linking property usage among IIIF content providers, conducted on most providers with top-level repositories listed at the [IIIF Top-level Collections Spreadsheet](https://docs.google.com/spreadsheets/d/1apQKFkfBV89BvycaBPN6v-LjeaKaVVMaMUsY6L4KRJo/edit#gid=0) on 2017-07-15.
+
+# Background
+The IIIF Presentation API lists linking properties for pointing to external content, including web pages listing catalog records, PDF files containing text, machine-readable information services, and many other things.  The properties provided for this are `related`, `rendering`, `seeAlso`, and `service`.  See the relevant section of the [IIIF Presentation API 2.1.1](http://iiif.io/api/presentation/2.1/#linking-properties).
+
+# Survey Results
+Not all content providers are using linking properties, of of those which are, not all are using them consistently.
 
 ## Content providers not using linking attributes
 
@@ -12,7 +18,7 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 [George Washington, lettre au comte Louis-Marie de Noaillesau comte de Noailles, Princeton,](http://gallica.bnf.fr/iiif/ark:/12148/btv1b105243418/manifest.json)
 
 ```
-  "related" : "http://gallica.bnf.fr/ark:/12148/btv1b105243418",
+  "related" : "[http://gallica.bnf.fr/ark:/12148/btv1b105243418](http://gallica.bnf.fr/ark:/12148/btv1b105243418)",
 ```
 
 ### Wellcome Library
