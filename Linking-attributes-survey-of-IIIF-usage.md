@@ -1,0 +1,126 @@
+A survey of linking attribute usage among IIIF content providers on 2017-07-15
+
+## No linking attributes
+
+* Qatar Digital Library
+
+## related
+
+#### Biblissima
+[George Washington, lettre au comte Louis-Marie de Noaillesau comte de Noailles, Princeton,](http://gallica.bnf.fr/iiif/ark:/12148/btv1b105243418/manifest.json)
+
+```
+  "related" : "http://gallica.bnf.fr/ark:/12148/btv1b105243418",
+```
+
+#### Wellcome Library
+[Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
+```
+  "related": {
+    "@id": "https://wellcomelibrary.org/item/b21051951",
+    "format": "text/html"
+  },
+```
+
+## rendering
+
+#### Wellcome Library
+[Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
+```
+  "service": [
+    {
+      "@context": "http://wellcomelibrary.org/ld/iiif-ext/0/context.json",
+      "@id": "https://wellcomelibrary.org/iiif/b21051951-0/access-control-hints-service",
+      "profile": "http://wellcomelibrary.org/ld/iiif-ext/access-control-hints",
+      "accessHint": "open"
+    },
+    {
+      "@context": "http://iiif.io/api/search/0/context.json",
+      "@id": "https://wellcomelibrary.org/annoservices/search/b21051951",
+      "profile": "http://iiif.io/api/search/0/search",
+      "label": "Search within this manifest",
+      "service": {
+        "@id": "https://wellcomelibrary.org/annoservices/autocomplete/b21051951",
+        "profile": "http://iiif.io/api/search/0/autocomplete",
+        "label": "Get suggested words in this manifest"
+      }
+    },
+    {
+      "@context": "http://universalviewer.io/context.json",
+      "@id": "http://wellcomelibrary.org/service/trackingLabels/b21051951",
+      "profile": "http://universalviewer.io/tracking-extensions-profile",
+      "trackingLabel": "Format: monograph, Institution: Francis A. Countway Library of Medicine, Identifier: b21051951, Digicode: digmhl(francis), Collection code: n/a"
+    }
+  ],
+```
+
+## seeAlso
+
+#### Biblissima
+[George Washington, lettre au comte Louis-Marie de Noaillesau comte de Noailles, Princeton,](http://gallica.bnf.fr/iiif/ark:/12148/btv1b105243418/manifest.json)
+
+```
+  "seeAlso" : [ "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418" ],
+```
+
+#### BSB
+[Livre des Assises de la baisse Court, c'est de la Court dou Visconte dou Reaume de Chipre - BSB Cod.gall. 51](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00076118/manifest)
+```
+   "seeAlso":[
+      {
+         "@id":"https://opacplus.bsb-muenchen.de/title/BV037443140"
+      }
+   ],
+```
+#### Wellcome Library
+[Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
+```
+  "seeAlso": [
+    {
+      "@id": "https://wellcomelibrary.org/data/b21051951.json",
+      "format": "application/json",
+      "profile": "http://wellcomelibrary.org/profiles/res"
+    },
+    {
+      "@id": "https://wellcomelibrary.org/resource/schemaorg/b21051951",
+      "format": "application/ld+json",
+      "profile": "http://iiif.io/community/profiles/discovery/schema"
+    },
+    {
+      "@id": "https://wellcomelibrary.org/resource/dublincore/b21051951",
+      "format": "application/ld+json",
+      "profile": "http://iiif.io/community/profiles/discovery/dc"
+    }
+  ],
+```
+
+## service
+#### Wellcome Library
+[Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
+```
+  "service": [
+    {
+      "@context": "http://wellcomelibrary.org/ld/iiif-ext/0/context.json",
+      "@id": "https://wellcomelibrary.org/iiif/b21051951-0/access-control-hints-service",
+      "profile": "http://wellcomelibrary.org/ld/iiif-ext/access-control-hints",
+      "accessHint": "open"
+    },
+    {
+      "@context": "http://iiif.io/api/search/0/context.json",
+      "@id": "https://wellcomelibrary.org/annoservices/search/b21051951",
+      "profile": "http://iiif.io/api/search/0/search",
+      "label": "Search within this manifest",
+      "service": {
+        "@id": "https://wellcomelibrary.org/annoservices/autocomplete/b21051951",
+        "profile": "http://iiif.io/api/search/0/autocomplete",
+        "label": "Get suggested words in this manifest"
+      }
+    },
+    {
+      "@context": "http://universalviewer.io/context.json",
+      "@id": "http://wellcomelibrary.org/service/trackingLabels/b21051951",
+      "profile": "http://universalviewer.io/tracking-extensions-profile",
+      "trackingLabel": "Format: monograph, Institution: Francis A. Countway Library of Medicine, Identifier: b21051951, Digicode: digmhl(francis), Collection code: n/a"
+    }
+  ],
+```
