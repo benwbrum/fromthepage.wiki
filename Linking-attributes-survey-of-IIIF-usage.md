@@ -16,13 +16,20 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 
-*Note that this is a member of the default sequence, not the manifest*
-
 ```
   "related": {
     "@id": "https://wellcomelibrary.org/item/b21051951",
     "format": "text/html"
   },
+```
+
+#### Villanova University
+[Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
+```
+    "related": {
+        "@id": "https://digital.library.villanova.edu/Item/vudl:482844",
+        "format": "text/html"
+    },
 ```
 
 
@@ -40,10 +47,40 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
 ```
 
 
+
+#### Villanova University
+[Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
+This is a member of the default sequence:
+```
+            "rendering": [],
+```
+
+This is a member on each canvas:
+```
+                    "rendering": [
+                        {
+                            "@id": "https://digital.library.villanova.edu/files/vudl:482873/MASTER",
+                            "format": "image/tiff",
+                            "label": "Original source file - 148.38 MB"
+                        },
+                        {
+                            "@id": "https://digital.library.villanova.edu/files/vudl:482873/OCR-DIRTY",
+                            "format": "text/plain",
+                            "label": "Raw OCR Data"
+                        },
+                        {
+                            "@id": "https://digital.library.villanova.edu/files/vudl:482873/MASTER-MD",
+                            "format": "application/xml",
+                            "label": "Technical Metadata"
+                        }
+                    ],
+```
+
 #### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
 
-* The Wellcome's `rendering` element is a member of the default `sequence` rather than the manifest itself. *
+*Note that this is a member of the default sequence, not the manifest*
+
 
 ```
       "rendering": [
@@ -77,6 +114,16 @@ A survey of linking attribute usage among IIIF content providers on 2017-07-15
          "@id":"https://opacplus.bsb-muenchen.de/title/BV037443140"
       }
    ],
+```
+
+#### Stanford
+[Fragment of Laudes?](https://purl.stanford.edu/rh991sr7828/iiif/manifest.json)
+
+```
+  "seeAlso": {
+    "@id": "https://purl.stanford.edu/rh991sr7828.mods",
+    "format": "application/mods+xml"
+  },
 ```
 
 #### University College Dublin
