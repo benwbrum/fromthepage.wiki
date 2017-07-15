@@ -18,8 +18,10 @@ Not all content providers are using linking properties, of of those which are, n
 [George Washington, lettre au comte Louis-Marie de Noaillesau comte de Noailles, Princeton,](http://gallica.bnf.fr/iiif/ark:/12148/btv1b105243418/manifest.json)
 
 ```
-  "related" : "[http://gallica.bnf.fr/ark:/12148/btv1b105243418](http://gallica.bnf.fr/ark:/12148/btv1b105243418)",
+  "related" : "http://gallica.bnf.fr/ark:/12148/btv1b105243418",
 ```
+[Target](http://gallica.bnf.fr/ark:/12148/btv1b105243418) is
+
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -30,6 +32,7 @@ Not all content providers are using linking properties, of of those which are, n
     "format": "text/html"
   },
 ```
+[Target](https://wellcomelibrary.org/item/b21051951) is
 
 ### Villanova University
 [Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
@@ -39,6 +42,8 @@ Not all content providers are using linking properties, of of those which are, n
         "format": "text/html"
     },
 ```
+[Target](https://digital.library.villanova.edu/Item/vudl:482844) is
+
 
 ### Yale University
 [New Haven, Beinecke Rare Book and Manuscript Library, Yale University, Beinecke MS 310](http://manifests.ydc2.yale.edu/manifest/BeineckeMS310)
@@ -48,7 +53,7 @@ Not all content providers are using linking properties, of of those which are, n
       "label":"Beinecke Rare Book and Manuscript Library, Yale University catalog entry"
    }
 ```
-
+[Target](http://brbl-net.library.yale.edu/pre1600ms/docs/pre1600.ms310.htm) is
 
 ## Use of `rendering`
 
@@ -61,6 +66,7 @@ Not all content providers are using linking properties, of of those which are, n
       "format":"text/html"
    },
 ```
+[Target](http://harvardartmuseums.org/collections/object/299843) is
 
 ### National Library of Scotland
 [Travels of Cyrus](https://view.nls.uk/manifest/1075/1745/107517454/manifest.json)
@@ -74,7 +80,7 @@ Not all content providers are using linking properties, of of those which are, n
                 }
             ],
 ```
-
+[Target](https://deriv.nls.uk/dcn23/1188/7314/118873148.23.pdf) is
 
 ### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
@@ -86,7 +92,7 @@ Not all content providers are using linking properties, of of those which are, n
          "label": "Download as PDF"
    },
 ```
-
+[Target](https://digital.ucd.ie/get/ivrla:2622/content) is
 
 
 ### Villanova University
