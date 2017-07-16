@@ -1,12 +1,12 @@
-A survey of linking property usage among IIIF content providers, conducted on most providers with top-level repositories listed at the [IIIF Top-level Collections Spreadsheet](https://docs.google.com/spreadsheets/d/1apQKFkfBV89BvycaBPN6v-LjeaKaVVMaMUsY6L4KRJo/edit#gid=0) on 2017-07-15.
+*A survey of linking property usage among IIIF content providers, conducted on most providers with top-level repositories listed at the [IIIF Top-level Collections Spreadsheet](https://docs.google.com/spreadsheets/d/1apQKFkfBV89BvycaBPN6v-LjeaKaVVMaMUsY6L4KRJo/edit#gid=0) on 2017-07-15.*
 
 # Background
-The IIIF Presentation API lists linking properties for pointing to external content, including web pages listing catalog records, PDF files containing text, machine-readable information services, and many other things.  The properties provided for this are `related`, `rendering`, `seeAlso`, and `service`.  See the relevant section of the [IIIF Presentation API 2.1.1](http://iiif.io/api/presentation/2.1/#linking-properties).
+The IIIF Presentation API lists linking properties for pointing to external content, including web pages listing catalog records, PDF files containing text, machine-readable information services, and many other things.  The properties provided for this are `related`, `rendering`, `seeAlso`, and `service`.  See the relevant section of the [IIIF Presentation API 2.1.1](http://iiif.io/api/presentation/2.1/#linking-properties).  Other linking properties (like `within`) are provided but were not surveyed.
 
 # Survey Results
 Not all content providers are using linking properties, of of those which are, not all are using them consistently.
 
-## Content providers not using linking attributes
+## Content providers not using linking properties
 
 * Qatar Digital Library
 * [Harvard University Library](https://iiif.lib.harvard.edu/manifests/drs:6131694)
@@ -122,6 +122,9 @@ This is a member on each canvas:
                         }
                     ],
 ```
+[Target 1](https://digital.library.villanova.edu/files/vudl:482873/MASTER) is
+[Target 2](https://digital.library.villanova.edu/files/vudl:482873/OCR-DIRTY)
+[Target 3](https://digital.library.villanova.edu/files/vudl:482873/MASTER-MD)
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -143,6 +146,9 @@ This is a member on each canvas:
         }
       ],
 ```
+[Target 1](https://dlcs.io/pdf/wellcome/pdf-item/b21051951/0) is
+[Target 2](https://wellcomelibrary.org/service/fulltext/b21051951/0?raw=true) is
+
 
 ## Use of `seeAlso`
 
@@ -152,6 +158,8 @@ This is a member on each canvas:
 ```
   "seeAlso" : [ "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418" ],
 ```
+[Target](http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418) is
+
 
 ### BSB
 [Livre des Assises de la baisse Court, c'est de la Court dou Visconte dou Reaume de Chipre - BSB Cod.gall. 51](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00076118/manifest)
@@ -162,6 +170,8 @@ This is a member on each canvas:
       }
    ],
 ```
+[Target](https://opacplus.bsb-muenchen.de/title/BV037443140) is
+
 
 ### e-codices
 [Bulle, Mus\u00e9e gru\u00e9rien, 383](http://www.e-codices.unifr.ch/metadata/iiif/mgb-0383/manifest.json)
@@ -169,7 +179,7 @@ This is a member on each canvas:
 ```
    "seeAlso":"http://www.e-codices.unifr.ch/en/list/one/mgb/0383",
 ```
-
+[Target](http://www.e-codices.unifr.ch/en/list/one/mgb/0383) is
 
 ### Stanford
 [Fragment of Laudes?](https://purl.stanford.edu/rh991sr7828/iiif/manifest.json)
@@ -180,6 +190,7 @@ This is a member on each canvas:
     "format": "application/mods+xml"
   },
 ```
+[Target](https://purl.stanford.edu/rh991sr7828.mods) is
 
 ### Universitätsbibliothek Heidelberg
 [Missale](http://digi.ub.uni-heidelberg.de/diglit/iiif/codheidnf21_2/manifest.json)
@@ -187,7 +198,7 @@ This is a member on each canvas:
 ```
    "seeAlso" : "http://digi.ub.uni-heidelberg.de/diglit/codheidnf21_2/mets",
 ```
-
+[Target](http://digi.ub.uni-heidelberg.de/diglit/codheidnf21_2/mets) is
 
 ### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
@@ -217,7 +228,10 @@ This is a member on each canvas:
          "label": "RDF-XML metadata describing this object"
       }   ],
 ```
-
+[Target 1](https://digital.ucd.ie/view/ivrla:2622.xml) is
+[Target 2](https://digital.ucd.ie/view/ivrla:2622.n3) is
+[Target 3](https://data.ucd.ie/api/edm/v1/ivrla:2622) is
+[Target 4](https://digital.ucd.ie/view/ivrla:2622.rdf) is
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -240,6 +254,9 @@ This is a member on each canvas:
     }
   ],
 ```
+[Target 1](https://wellcomelibrary.org/data/b21051951.json) is
+[Target 2](https://wellcomelibrary.org/resource/schemaorg/b21051951) is
+[Target 3](https://wellcomelibrary.org/resource/dublincore/b21051951) is
 
 ## Use of `service`
 
@@ -256,6 +273,7 @@ This is a member on each canvas:
       }
    ],
 ```
+[Target](http://www.e-codices.unifr.ch/webmention/receive) is
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -286,3 +304,7 @@ This is a member on each canvas:
     }
   ],
 ```
+[Target 1](https://wellcomelibrary.org/iiif/b21051951-0/access-control-hints-service) is
+[Target 2](https://wellcomelibrary.org/annoservices/search/b21051951) is
+[Service embedded within target 2](https://wellcomelibrary.org/annoservices/autocomplete/b21051951) is
+[Target 3](http://wellcomelibrary.org/service/trackingLabels/b21051951) is
