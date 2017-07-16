@@ -1,10 +1,10 @@
-*A survey of linking property usage among IIIF content providers, conducted on most providers with top-level repositories listed at the [IIIF Top-level Collections Spreadsheet](https://docs.google.com/spreadsheets/d/1apQKFkfBV89BvycaBPN6v-LjeaKaVVMaMUsY6L4KRJo/edit#gid=0) on 2017-07-15.*
+*A survey of linking property usage among IIIF content providers, conducted on most providers with top-level repositories listed at the [IIIF Top-level Collections Spreadsheet](https://docs.google.com/spreadsheets/d/1apQKFkfBV89BvycaBPN6v-LjeaKaVVMaMUsY6L4KRJo/edit#gid=0) on 2017-07-15 as research for the next version of FromThePage's IIIF Presentation API service.*
 
 # Background
 The IIIF Presentation API lists linking properties for pointing to external content, including web pages listing catalog records, PDF files containing text, machine-readable information services, and many other things.  The properties provided for this are `related`, `rendering`, `seeAlso`, and `service`.  See the relevant section of the [IIIF Presentation API 2.1.1](http://iiif.io/api/presentation/2.1/#linking-properties).  Other linking properties (like `within`) are provided but were not surveyed.
 
 # Survey Results
-Not all content providers are using linking properties, of of those which are, not all are using them consistently.
+Not all content providers are using linking properties, and of those which are, not all are using them consistently.
 
 ## Content providers not using linking properties
 
@@ -20,8 +20,18 @@ Not all content providers are using linking properties, of of those which are, n
 ```
   "related" : "http://gallica.bnf.fr/ark:/12148/btv1b105243418",
 ```
-[Target](http://gallica.bnf.fr/ark:/12148/btv1b105243418) is
+[Target](http://gallica.bnf.fr/ark:/12148/btv1b105243418) is the Gallica page viewer for this item.
 
+
+### Villanova University
+[Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
+```
+    "related": {
+        "@id": "https://digital.library.villanova.edu/Item/vudl:482844",
+        "format": "text/html"
+    },
+```
+[Target](https://digital.library.villanova.edu/Item/vudl:482844) is the Villanova Digital Library viewer with the item loaded.
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -32,17 +42,7 @@ Not all content providers are using linking properties, of of those which are, n
     "format": "text/html"
   },
 ```
-[Target](https://wellcomelibrary.org/item/b21051951) is
-
-### Villanova University
-[Francis Bolton Elwell Scrapbook: 1917-1919.](https://digital.library.villanova.edu/Item/vudl:482844/Manifest)
-```
-    "related": {
-        "@id": "https://digital.library.villanova.edu/Item/vudl:482844",
-        "format": "text/html"
-    },
-```
-[Target](https://digital.library.villanova.edu/Item/vudl:482844) is
+[Target](https://wellcomelibrary.org/item/b21051951) is Wellcome's instance of the Universal Viewer with this item loaded
 
 
 ### Yale University
@@ -53,7 +53,7 @@ Not all content providers are using linking properties, of of those which are, n
       "label":"Beinecke Rare Book and Manuscript Library, Yale University catalog entry"
    }
 ```
-[Target](http://brbl-net.library.yale.edu/pre1600ms/docs/pre1600.ms310.htm) is
+[Target](http://brbl-net.library.yale.edu/pre1600ms/docs/pre1600.ms310.htm) did not load
 
 ## Use of `rendering`
 
@@ -66,7 +66,7 @@ Not all content providers are using linking properties, of of those which are, n
       "format":"text/html"
    },
 ```
-[Target](http://harvardartmuseums.org/collections/object/299843) is
+[Target](http://harvardartmuseums.org/collections/object/299843) is the catalog record webpage and viewer for this item.
 
 ### National Library of Scotland
 [Travels of Cyrus](https://view.nls.uk/manifest/1075/1745/107517454/manifest.json)
@@ -80,7 +80,7 @@ Not all content providers are using linking properties, of of those which are, n
                 }
             ],
 ```
-[Target](https://deriv.nls.uk/dcn23/1188/7314/118873148.23.pdf) is
+[Target](https://deriv.nls.uk/dcn23/1188/7314/118873148.23.pdf) is a direct link to a PDF of the scanned images, with a text layer supporting search-within on OCR.
 
 ### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
@@ -92,7 +92,7 @@ Not all content providers are using linking properties, of of those which are, n
          "label": "Download as PDF"
    },
 ```
-[Target](https://digital.ucd.ie/get/ivrla:2622/content) is
+[Target](https://digital.ucd.ie/get/ivrla:2622/content) is a direct link to a PDF of the scanned images, with no text layer.
 
 
 ### Villanova University
@@ -122,9 +122,9 @@ This is a member on each canvas:
                         }
                     ],
 ```
-[Target 1](https://digital.library.villanova.edu/files/vudl:482873/MASTER) is
-[Target 2](https://digital.library.villanova.edu/files/vudl:482873/OCR-DIRTY)
-[Target 3](https://digital.library.villanova.edu/files/vudl:482873/MASTER-MD)
+* [Target 1](https://digital.library.villanova.edu/files/vudl:482873/MASTER) is a direct link to a TIFF of the page image.
+* [Target 2](https://digital.library.villanova.edu/files/vudl:482873/OCR-DIRTY) is uncorrected, plain-text OCR output for this page.
+* [Target 3](https://digital.library.villanova.edu/files/vudl:482873/MASTER-MD) is a "FITS Output" XML file containing information about image size, sampling/scanning parameters, tools used, etc.
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -146,8 +146,8 @@ This is a member on each canvas:
         }
       ],
 ```
-[Target 1](https://dlcs.io/pdf/wellcome/pdf-item/b21051951/0) is
-[Target 2](https://wellcomelibrary.org/service/fulltext/b21051951/0?raw=true) is
+* [Target 1](https://dlcs.io/pdf/wellcome/pdf-item/b21051951/0) is a direct link to a PDF of the entire work, apparently with a text layer only on the cover page, but not on the work contents itself.
+* [Target 2](https://wellcomelibrary.org/service/fulltext/b21051951/0?raw=true) is a plaintext file containing OCR output for the entire work, without page or line-break formatting.
 
 
 ## Use of `seeAlso`
@@ -158,7 +158,7 @@ This is a member on each canvas:
 ```
   "seeAlso" : [ "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418" ],
 ```
-[Target](http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418) is
+[Target](http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418) is an XML response to an OAI-PMH query for this item.
 
 
 ### BSB
@@ -170,7 +170,7 @@ This is a member on each canvas:
       }
    ],
 ```
-[Target](https://opacplus.bsb-muenchen.de/title/BV037443140) is
+[Target](https://opacplus.bsb-muenchen.de/title/BV037443140) is a web page for the catalog record for this item, with links to viewers.
 
 
 ### e-codices
@@ -179,7 +179,7 @@ This is a member on each canvas:
 ```
    "seeAlso":"http://www.e-codices.unifr.ch/en/list/one/mgb/0383",
 ```
-[Target](http://www.e-codices.unifr.ch/en/list/one/mgb/0383) is
+[Target](http://www.e-codices.unifr.ch/en/list/one/mgb/0383) is a web page for the catalog record for this item, including a thumbnail, link to a viewer, list of annotations, IIIF manifest icon, and reference images.
 
 ### Stanford
 [Fragment of Laudes?](https://purl.stanford.edu/rh991sr7828/iiif/manifest.json)
@@ -190,7 +190,7 @@ This is a member on each canvas:
     "format": "application/mods+xml"
   },
 ```
-[Target](https://purl.stanford.edu/rh991sr7828.mods) is
+[Target](https://purl.stanford.edu/rh991sr7828.mods) is an XML MODS record.
 
 ### Universitätsbibliothek Heidelberg
 [Missale](http://digi.ub.uni-heidelberg.de/diglit/iiif/codheidnf21_2/manifest.json)
@@ -198,7 +198,7 @@ This is a member on each canvas:
 ```
    "seeAlso" : "http://digi.ub.uni-heidelberg.de/diglit/codheidnf21_2/mets",
 ```
-[Target](http://digi.ub.uni-heidelberg.de/diglit/codheidnf21_2/mets) is
+[Target](http://digi.ub.uni-heidelberg.de/diglit/codheidnf21_2/mets) is an XML METS record.
 
 ### University College Dublin
 [The Re-Conquest of Ireland, A. D. 1895.](https://data.ucd.ie/api/img/manifests/ivrla:2622)
@@ -228,10 +228,10 @@ This is a member on each canvas:
          "label": "RDF-XML metadata describing this object"
       }   ],
 ```
-[Target 1](https://digital.ucd.ie/view/ivrla:2622.xml) is
-[Target 2](https://digital.ucd.ie/view/ivrla:2622.n3) is
-[Target 3](https://data.ucd.ie/api/edm/v1/ivrla:2622) is
-[Target 4](https://digital.ucd.ie/view/ivrla:2622.rdf) is
+* [Target 1](https://digital.ucd.ie/view/ivrla:2622.xml) is XML metadata in MODS. 
+* [Target 2](https://digital.ucd.ie/view/ivrla:2622.n3) is item metadata in RDF N3.
+* [Target 3](https://data.ucd.ie/api/edm/v1/ivrla:2622) is item metadata in EDM RDF.
+* [Target 4](https://digital.ucd.ie/view/ivrla:2622.rdf) is XML metadata in RDF.
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -254,9 +254,9 @@ This is a member on each canvas:
     }
   ],
 ```
-[Target 1](https://wellcomelibrary.org/data/b21051951.json) is
-[Target 2](https://wellcomelibrary.org/resource/schemaorg/b21051951) is
-[Target 3](https://wellcomelibrary.org/resource/dublincore/b21051951) is
+* [Target 1](https://wellcomelibrary.org/data/b21051951.json) is item metadata in a Wellcome-specific JSON format.
+* [Target 2](https://wellcomelibrary.org/resource/schemaorg/b21051951) is item metadata in Schema.org JSON-LD.
+* [Target 3](https://wellcomelibrary.org/resource/dublincore/b21051951) is item metadata in Dublin Core JSON-LD.
 
 ## Use of `service`
 
@@ -273,7 +273,7 @@ This is a member on each canvas:
       }
    ],
 ```
-[Target](http://www.e-codices.unifr.ch/webmention/receive) is
+[Target](http://www.e-codices.unifr.ch/webmention/receive) is a REST endpoint for posting webmentions
 
 ### Wellcome Library
 [Fermented liquors : a treatise on brewing, distilling, rectifying, and manufacturing of sugars, wines, spirits, and all known liquors, including cider and vinegar. Also, hundreds of valuable directions in medicine, metallurgy, pyrotechny, and the arts in general](https://wellcomelibrary.org/iiif/b21051951/manifest)
@@ -304,7 +304,7 @@ This is a member on each canvas:
     }
   ],
 ```
-[Target 1](https://wellcomelibrary.org/iiif/b21051951-0/access-control-hints-service) is
-[Target 2](https://wellcomelibrary.org/annoservices/search/b21051951) is
-[Service embedded within target 2](https://wellcomelibrary.org/annoservices/autocomplete/b21051951) is
-[Target 3](http://wellcomelibrary.org/service/trackingLabels/b21051951) is
+* [Target 1](https://wellcomelibrary.org/iiif/b21051951-0/access-control-hints-service) returned a 404 error
+* [Target 2](https://wellcomelibrary.org/annoservices/search/b21051951) is a IIIF Search API response
+* [Service embedded within target 2](https://wellcomelibrary.org/annoservices/autocomplete/b21051951) returned a server exception.
+* [Target 3](http://wellcomelibrary.org/service/trackingLabels/b21051951) returned a 404 error.
