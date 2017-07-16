@@ -4,7 +4,7 @@
 The IIIF Presentation API lists linking properties for pointing to external content, including web pages listing catalog records, PDF files containing text, machine-readable information services, and many other things.  The properties provided for this are `related`, `rendering`, `seeAlso`, and `service`.  See the relevant section of the [IIIF Presentation API 2.1.1](http://iiif.io/api/presentation/2.1/#linking-properties).  Other linking properties (like `within`) are provided but were not surveyed.
 
 # Survey Results
-Not all content providers are using linking properties, and of those which are, not all are using them consistently.
+Not all content providers are using linking properties, and of those which are, not all are using them consistently.  (Note that no effort was made to evaluate which version of the Presentation API was implemented at each provider.)
 
 ## Content providers not using linking properties
 
