@@ -55,7 +55,7 @@ Not all content providers are using linking properties, and of those which are, 
       "format":"text/html"
    },
 ```
-[Target](http://collections.britishart.yale.edu/vufind/Record/1667702) is
+[Target](http://collections.britishart.yale.edu/vufind/Record/1667702) is a web page for the catalog record, featuring a thumbnail and links to viewers.
 
 ## Use of `rendering`
 
@@ -328,5 +328,5 @@ This is a member on each canvas:
       }
    ],
 ```
-* [Target 1](http://collection.britishart.yale.edu/id/data/object/340) is
-* [Target 2](https://manifests.britishart.yale.edu/xml/340.xml) is
+* [Target 1](http://collection.britishart.yale.edu/id/data/object/340) is RDF+N3
+* [Target 2](https://manifests.britishart.yale.edu/xml/340.xml) is a LIDO XML file
