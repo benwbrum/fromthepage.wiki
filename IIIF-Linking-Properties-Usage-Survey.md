@@ -45,15 +45,17 @@ Not all content providers are using linking properties, and of those which are, 
 [Target](https://wellcomelibrary.org/item/b21051951) is Wellcome's instance of the Universal Viewer with this item loaded
 
 
-### Yale University
-[New Haven, Beinecke Rare Book and Manuscript Library, Yale University, Beinecke MS 310](http://manifests.ydc2.yale.edu/manifest/BeineckeMS310)
+### Yale British Art Collections
+*Added 2017-07-17*
+[Joseph Farington, 1747–1821, British, Caernarvon Castle, ca. 1780, Oil on canvas, Yale Center for British Art, B1976.7.118, Paintings and Sculpture](https://manifests.britishart.yale.edu/manifest/340)
 ```
    "related":{
-      "@id":"http://brbl-net.library.yale.edu/pre1600ms/docs/pre1600.ms310.htm",
-      "label":"Beinecke Rare Book and Manuscript Library, Yale University catalog entry"
-   }
+      "@id":"http://collections.britishart.yale.edu/vufind/Record/1667702",
+      "label":"catalog entry at the Yale Center for British Art",
+      "format":"text/html"
+   },
 ```
-[Target](http://brbl-net.library.yale.edu/pre1600ms/docs/pre1600.ms310.htm) did not load
+[Target](http://collections.britishart.yale.edu/vufind/Record/1667702) is
 
 ## Use of `rendering`
 
@@ -308,3 +310,23 @@ This is a member on each canvas:
 * [Target 2](https://wellcomelibrary.org/annoservices/search/b21051951) is a IIIF Search API response
 * [Service embedded within target 2](https://wellcomelibrary.org/annoservices/autocomplete/b21051951) returned a server exception.
 * [Target 3](http://wellcomelibrary.org/service/trackingLabels/b21051951) returned a 404 error.
+
+
+### Yale British Art Collections
+*Added 2017-07-17*
+[Joseph Farington, 1747–1821, British, Caernarvon Castle, ca. 1780, Oil on canvas, Yale Center for British Art, B1976.7.118, Paintings and Sculpture](https://manifests.britishart.yale.edu/manifest/340)
+```
+
+   "seeAlso":[
+      {
+         "@id":"http://collection.britishart.yale.edu/id/data/object/340",
+         "format":"text/rdf+n3"
+      },
+      {
+         "@id":"https://manifests.britishart.yale.edu/xml/340.xml",
+         "format":"text/xml"
+      }
+   ],
+```
+* [Target 1](http://collection.britishart.yale.edu/id/data/object/340) is
+* [Target 2](https://manifests.britishart.yale.edu/xml/340.xml) is
