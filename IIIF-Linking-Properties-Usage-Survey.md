@@ -168,7 +168,7 @@ This is a member on each canvas:
 ```
   "seeAlso": "http://digital.bodleian.ox.ac.uk/inquire/p/eba7435d-673e-449b-8a8f-bd644ee88ea4", 
 ```
-[Target](http://digital.bodleian.ox.ac.uk/inquire/p/eba7435d-673e-449b-8a8f-bd644ee88ea4) is 
+[Target](http://digital.bodleian.ox.ac.uk/inquire/p/eba7435d-673e-449b-8a8f-bd644ee88ea4) is the catalog entry web page, containing the item in an embedded viewer.
 
 ### BSB
 [Livre des Assises de la baisse Court, c'est de la Court dou Visconte dou Reaume de Chipre - BSB Cod.gall. 51](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00076118/manifest)
