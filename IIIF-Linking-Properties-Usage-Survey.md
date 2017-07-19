@@ -337,3 +337,26 @@ This is a member on each canvas:
 ```
 * [Target 1](http://collection.britishart.yale.edu/id/data/object/340) is RDF+N3
 * [Target 2](https://manifests.britishart.yale.edu/xml/340.xml) is a LIDO XML file
+
+# Client Survey
+After discussion on the IIIF Community Call on 2017-07-19, I surveyed how viewers present the linking properties covered by this survey.  To my knowledge, only Mirador, the Universal Viewer, the Bodleian Manifest Editor, and FromThePage are clients which consume IIIF manifests, although individual customizations of clients may present links differently, as with the Harry Ransom Center's change to place related links above metadata in their installation of Mirador.
+
+
+## Bodleian Manifest Editor
+The Manifest Editor prompts users to change `related` and `seeAlso` if they are present in the manifest, but it is unclear whether this functionality is fully supported.  It does not expose `rendering` in the sequence metadata editor.
+
+## FromThePage
+FromThePage does nothing at all with any linking properties.
+
+## Mirador
+Mirador presents `seeAlso` and `related` links under the metadata block in the information pane.  It does not appear to filter out links based on human-readability.
+
+No support for `rendering` or `service` (at least the Search API) was visible.
+
+## Universal Viewer
+The Universal Viewer does not appear to display `related` properties.  
+
+The `rendering` property is displayed on the pop-up a user sees when they click on the *Download* icon:
+
+The `service` property is supported for the Search API:
+
