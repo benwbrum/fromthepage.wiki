@@ -361,6 +361,7 @@ No support for `rendering` or `service` (at least the Search API) was visible.
 The Universal Viewer does not appear to display `related` properties.  
 
 The `rendering` property for a sequence is displayed on the pop-up a user sees when they click on the *Download* icon:
+
 ![Download pop-up in the Universal Viewer](http://imgur.com/8pdAGxD.png)  
 No support for the `rendering` at the canvas level was apparent. 
 
