@@ -345,13 +345,15 @@ After discussion on the IIIF Community Call on 2017-07-19, I surveyed how viewer
 ## Bodleian Manifest Editor
 The Manifest Editor prompts users to change `related` and `seeAlso` if they are present in the manifest, but it is unclear whether this functionality is fully supported.  It does not expose `rendering` in the sequence metadata editor.
 
-![Editor displaying related/seeAlso properties](http://imgur.com/uxoBo4N)
+![Editor displaying related/seeAlso properties](http://imgur.com/uxoBo4N.png)
 
 ## FromThePage
 FromThePage does nothing at all with any linking properties.
 
 ## Mirador
-Mirador presents `seeAlso` and `related` links under the metadata block in the information pane.  It does not appear to filter out links based on human-readability.
+Mirador presents `seeAlso` and `related` links under the metadata block in the information pane.  
+![Mirador's information view](http://imgur.com/3ZPfrgH)
+It does not appear to filter out links based on human readability.
 
 No support for `rendering` or `service` (at least the Search API) was visible.
 
@@ -359,6 +361,8 @@ No support for `rendering` or `service` (at least the Search API) was visible.
 The Universal Viewer does not appear to display `related` properties.  
 
 The `rendering` property is displayed on the pop-up a user sees when they click on the *Download* icon:
+![Download pop-up in the Universal Viewer](http://imgur.com/8pdAGxD)
 
 The `service` property is supported for the Search API:
+![Search field](http://imgur.com/acrmoJ9)
 
