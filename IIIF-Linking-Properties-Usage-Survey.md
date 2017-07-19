@@ -352,7 +352,7 @@ FromThePage does nothing at all with any linking properties.
 
 ## Mirador
 Mirador presents `seeAlso` and `related` links under the metadata block in the information pane.  
-![Mirador's information view](http://imgur.com/3ZPfrgH)
+![Mirador's information view](http://imgur.com/3ZPfrgH.png)
 It does not appear to filter out links based on human readability.
 
 No support for `rendering` or `service` (at least the Search API) was visible.
@@ -360,9 +360,9 @@ No support for `rendering` or `service` (at least the Search API) was visible.
 ## Universal Viewer
 The Universal Viewer does not appear to display `related` properties.  
 
-The `rendering` property is displayed on the pop-up a user sees when they click on the *Download* icon:
-![Download pop-up in the Universal Viewer](http://imgur.com/8pdAGxD)
+The `rendering` property for a sequence is displayed on the pop-up a user sees when they click on the *Download* icon:
+![Download pop-up in the Universal Viewer](http://imgur.com/8pdAGxD.png)  No support for the `rendering` at the canvas level was apparent. 
 
 The `service` property is supported for the Search API:
-![Search field](http://imgur.com/acrmoJ9)
+![Search field](http://imgur.com/acrmoJ9.png)
 
