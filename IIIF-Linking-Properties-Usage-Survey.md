@@ -162,6 +162,13 @@ This is a member on each canvas:
 ```
 [Target](http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b105243418) is an XML response to an OAI-PMH query for this item.
 
+### Bodleian Library
+*Added 2017-07-29*
+[MS. Barocci 197](http://iiif.bodleian.ox.ac.uk/iiif/manifest/eba7435d-673e-449b-8a8f-bd644ee88ea4.json)
+```
+  "seeAlso": "http://digital.bodleian.ox.ac.uk/inquire/p/eba7435d-673e-449b-8a8f-bd644ee88ea4", 
+```
+[Target](http://digital.bodleian.ox.ac.uk/inquire/p/eba7435d-673e-449b-8a8f-bd644ee88ea4) is 
 
 ### BSB
 [Livre des Assises de la baisse Court, c'est de la Court dou Visconte dou Reaume de Chipre - BSB Cod.gall. 51](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00076118/manifest)
