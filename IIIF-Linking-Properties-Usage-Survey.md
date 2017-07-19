@@ -348,7 +348,7 @@ The Manifest Editor prompts users to change `related` and `seeAlso` if they are 
 ![Editor displaying related/seeAlso properties](http://imgur.com/uxoBo4N.png)
 
 ## FromThePage
-FromThePage does nothing at all with any linking properties.
+FromThePage does nothing at all with the four linking properties surveyed.
 
 ## Mirador
 Mirador presents `seeAlso` and `related` links under the metadata block in the information pane.  
@@ -361,7 +361,8 @@ No support for `rendering` or `service` (at least the Search API) was visible.
 The Universal Viewer does not appear to display `related` properties.  
 
 The `rendering` property for a sequence is displayed on the pop-up a user sees when they click on the *Download* icon:
-![Download pop-up in the Universal Viewer](http://imgur.com/8pdAGxD.png)  No support for the `rendering` at the canvas level was apparent. 
+![Download pop-up in the Universal Viewer](http://imgur.com/8pdAGxD.png)  
+No support for the `rendering` at the canvas level was apparent. 
 
 The `service` property is supported for the Search API:
 ![Search field](http://imgur.com/acrmoJ9.png)
