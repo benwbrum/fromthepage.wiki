@@ -345,6 +345,8 @@ After discussion on the IIIF Community Call on 2017-07-19, I surveyed how viewer
 ## Bodleian Manifest Editor
 The Manifest Editor prompts users to change `related` and `seeAlso` if they are present in the manifest, but it is unclear whether this functionality is fully supported.  It does not expose `rendering` in the sequence metadata editor.
 
+![Editor displaying related/seeAlso properties](http://imgur.com/uxoBo4N)
+
 ## FromThePage
 FromThePage does nothing at all with any linking properties.
 
