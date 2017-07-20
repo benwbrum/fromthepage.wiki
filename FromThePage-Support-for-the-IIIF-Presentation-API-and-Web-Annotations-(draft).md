@@ -1,4 +1,4 @@
-*This is a draft document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.*
+*This is a draft document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.  All other features described are current functionality.*
 
 # IIIF Collections
 
@@ -356,3 +356,26 @@ TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider addin
 **[Proposed]**
 
 ## Notes
+Page notes are rendered as an AnnotationList
+
+```
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://fromthepage.com/iiif/4532/notes",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "@id": "https://fromthepage.com/iiif/4532/note/1",
+      "@type": "oa:Annotation",
+      "motivation": "sc:painting",
+      "on": "https://fromthepage.com/iiif/99/canvas/4532#xywh=0,0,2397,2997",
+      "resource": {
+        "@id": "note_1_for_4532",
+        "@type": "cnt:ContentAsText",
+        "format": "text/plain",
+        "chars": "Sam Houston urges Colonel Morgan to have Joseph Baker publish a book, titled \"Truth.\"  Baker known as Don Jose' was the man who established the \"Telegraph and Texas Register,\" in Oct, of 1835, and fought at the Battle of San Jacinto, on April 21, 1836. "
+      }
+    }
+  ]
+}
+```
