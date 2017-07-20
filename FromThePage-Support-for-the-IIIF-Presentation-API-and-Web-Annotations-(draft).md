@@ -53,30 +53,80 @@ A pointer to the IIIF collection manifest for the FromThePage collection this wo
     }, 
 ```
 ## `related`
+**[Proposed]** 
 
 ### Read Work URL
+**[Proposed]** 
+A link to the work's main reader view on FromThePage.
+```
+      {
+         "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841",
+         "format": "text/html",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Work",
+         "label": "Read this work."
+      },
+```
 
 ### Table of Contents URL
+**[Proposed]** 
+A link to the work's table of contents on FromThePage.
+```
+      {
+         "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841/contents",
+         "format": "text/html",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Table-of-Contents",
+         "label": "Table of Contents"
+      },
+```
 
 ### Originating `related` Properties
+**[Proposed]** 
 If a work has been imported from a IIIF manifest, any `related` properties from that manifest will be re-presented here.  The contents of these properties will reflect the originating manifest's state when it was imported.
 
 
 ## Sequence-level `rendering`
-**[Proposed]** *The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
+**[Proposed]** 
+*The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
 
 ### Verbatim Plaintext
+**[Proposed]** 
+A verbatim plaintext version of the work will be available at this URL.  This plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It will contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
+```
+      {
+         "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=verbatim",
+         "format": "text/plain",
+         "profile": "https://tools.ietf.org/html/rfc6129",
+         "label": "Verbatim Plaintext"
+      },
+```
+ 
 ### TEI-XML
+**[Proposed]** 
+```
+      {
+         "@id": "https://fromthepage.com/export/tei?work_id=11",
+         "format": "application/tei+xml",
+         "profile": "https://tools.ietf.org/html/rfc6129",
+         "label": "TEI XML"
+      },
+```
+
+A TEI-XML export of the work will be available at this URL, identical to that available in the FromThePage UI under the Export tab.
+
 
 ## `seeAlso`
 ### Verbatim Plaintext
+**[Proposed]**
 ### Emended Plaintext
+**[Proposed]**
 ### Plaintext for full-text search
+**[Proposed]**
 ### TEI-XML
+**[Proposed]**
 
 
-### TEI-XML
 ## `service`
+### TEI-XML
 
 ## `canvas`
 For works directly uploaded to FromThePage, each canvas refers to the FromThePgae Image API service and uses a dereferenceable FromThePage canvas `@id`:
@@ -147,25 +197,25 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
       {
          "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841/display/4532",
          "format": "text/html",
-         "profile": "benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Page",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Page",
          "label": "Read this page."
       },
       {
          "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841/transcribe/4532",
          "format": "text/html",
-         "profile": "benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Page",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Page",
          "label": "Transcribe this page."
       },
       {
          "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841/transcribe/4532",
          "format": "text/html",
-         "profile": "benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Page",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Correct-Page",
          "label": "Correct this page."
       },
       {
          "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841/translate/4532",
          "format": "text/html",
-         "profile": "benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Page",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Translate-Page",
          "label": "Translate this page."
       },
 ```
@@ -176,8 +226,56 @@ At present the only
 
 ## Transcripts
 ### Verbatim plaintext
+A verbatim plaintext version of the page.  The annotation body represents line breaks with single newline and paragraph breaks with a double newline.  It contains the verbatim text, with all formatting, emendation, and subject linking stripped out.
+**[Deprecated]**
+```
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://fromthepage.com/iiif/4532/list/transcription",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "@type": "oa:Annotation",
+      "motivation": "sc:painting",
+      "on": "https://fromthepage.com/iiif/99/canvas/4532#xywh=0,0,2397,2997",
+      "resource": {
+        "@id": "plaintext_export_for_4532",
+        "@type": "cnt:ContentAsText",
+        "format": "text/plain",
+        "chars": "\n        Cedar Point\n 30th July 1841\n\n\n My dear Colonel\n\n\n We felt the most painful\n anxiety for Mrs Lee on your voyage\n up yesterday, aware as we were of\n her great timidity on water.  I thought\n Mother and Mrs Houston would have\n gone into fits to see the Boat top and\n dive in the breakers.  Of course you\n reached home safe with your preci\n -ous charge.  Don't let it deter the\n Madam from coming to see us in\n future.  The Ladies salute Mrs Lee\n and the dear little Lee, with their\n best respects, to Col Morgan!\n\n\n I send you No 2, of \"Truth,\" and\n as it is interlined so much, I hope\n you will have it copied, corrected\n and if you can, hand it to Baker\n\n\n      "
+      }
+    }
+  ]
+}
+```
+
+**[Proposed]**
+```
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://fromthepage.com/iiif/4532/list/transcription",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "@type": "oa:Annotation",
+      "motivation": "TODO",
+      "on": "https://fromthepage.com/iiif/99/canvas/4532",
+      "resource": {
+        "@id": "plaintext_export_for_4532",
+        "@type": "cnt:ContentAsText",
+        "format": "text/plain",
+        "chars": "\n        Cedar Point\n 30th July 1841\n\n\n My dear Colonel\n\n\n We felt the most painful\n anxiety for Mrs Lee on your voyage\n up yesterday, aware as we were of\n her great timidity on water.  I thought\n Mother and Mrs Houston would have\n gone into fits to see the Boat top and\n dive in the breakers.  Of course you\n reached home safe with your preci\n -ous charge.  Don't let it deter the\n Madam from coming to see us in\n future.  The Ladies salute Mrs Lee\n and the dear little Lee, with their\n best respects, to Col Morgan!\n\n\n I send you No 2, of \"Truth,\" and\n as it is interlined so much, I hope\n you will have it copied, corrected\n and if you can, hand it to Baker\n\n\n      "
+      }
+    }
+  ]
+}
+```
+
 ### HTML
+**[Proposed]**
 ### TEI Snippet
+**[Proposed]**
 ## Translations
+**[Proposed]**
 
 ## Notes
