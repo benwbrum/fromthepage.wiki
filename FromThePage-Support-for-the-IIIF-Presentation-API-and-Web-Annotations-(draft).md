@@ -225,6 +225,8 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
 At present the only 
 
 ## Transcripts
+A page transcript is presented as an AnnotationList targeting the canvas.  
+
 ### Verbatim plaintext
 A verbatim plaintext version of the page.  The annotation body represents line breaks with single newline and paragraph breaks with a double newline.  It contains the verbatim text, with all formatting, emendation, and subject linking stripped out.
 **[Deprecated]**
@@ -273,8 +275,77 @@ A verbatim plaintext version of the page.  The annotation body represents line b
 
 ### HTML
 **[Proposed]**
+In addition to the plaintext transcript, an HTML export of the page will be added to the transcript annotationList:
+```
+    {
+      "@type": "oa:Annotation",
+      "motivation": "TODO",
+      "on": "https://fromthepage.com/iiif/99/canvas/4532",
+      "resource": {
+        "@id": "plaintext_export_for_4532",
+        "@type": "cnt:ContentAsText",
+        "format": "text/html",
+        "chars": "<div class="page-preview"><p><a data-tooltip='/article/tooltip?article_id=8881&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8881' title='Cedar Point,Chambers,Texas'>Cedar Point</a><br/>
+ 30th July 1841</p>
+
+<p> My dear <a data-tooltip='/article/tooltip?article_id=8858&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8858' title='Colonel James Morgan'>Colonel</a></p>
+
+<p> We felt the most painful<br/>
+ anxiety for <a data-tooltip='/article/tooltip?article_id=8935&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8935' title='Caroline Ophelia (Morgan) Lee'>Mrs Lee</a> on your voyage<br/>
+ up yesterday, aware as we were of<br/>
+ her great timidity on water.  I thought<br/>
+ <a data-tooltip='/article/tooltip?article_id=8936&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8936' title='Nancy (Moffett) Lea'>Mother</a> and <a data-tooltip='/article/tooltip?article_id=8937&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8937' title='Margaret Moffett (Lea) Houston'>Mrs Houston</a> would have<br/>
+ gone into fits to see the Boat top and<br/>
+ dive in the breakers.  Of course you<br/>
+ reached home safe with your preci<br/>
+ -ous charge.  Don't let it deter the<br/>
+ Madam from coming to see us in<br/>
+ future.  The Ladies salute <a data-tooltip='/article/tooltip?article_id=8935&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8935' title='Caroline Ophelia (Morgan) Lee'>Mrs Lee</a><br/>
+ and the dear little <a data-tooltip='/article/tooltip?article_id=8938&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8938' title='Ellen Lee'>Lee</a>, with their<br/>
+ best respects, to <a data-tooltip='/article/tooltip?article_id=8858&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8858' title='Colonel James Morgan'>Col Morgan</a>!</p>
+
+<p> I send you No 2, of "Truth," and<br/>
+ as it is interlined so much, I hope<br/>
+ you will have it <u>copied</u>, <u>corrected</u><br/>
+ and if you can, hand it to <a data-tooltip='/article/tooltip?article_id=8996&amp;collection_id=utsa-james-morgan-papers' href='/nlthomas/utsa-james-morgan-papers/article/8996' title='Joseph Baker,known as Don Jose&apos;'>Baker</a></p></div></div></div>"
+      }
+    }
+```
+TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider adding stylesheet links.
+
 ### TEI Snippet
 **[Proposed]**
+
+```
+    {
+      "@type": "oa:Annotation",
+      "motivation": "TODO",
+      "on": "https://fromthepage.com/iiif/99/canvas/4532",
+      "resource": {
+        "@id": "plaintext_export_for_4532",
+        "@type": "cnt:ContentAsXml",
+        "format": "application/xml+tei",
+        "chars": "<pb xml:id="F4532" n="1" facs="/home/fromthepage/fromthepage/releases/20130808013424/public/images/working/95/txsau_ms00278_00098.jpg"/><div xml:id="OTP4532"><fw type="pageNum">Page 1</fw><p corresp="TTP4532P0" xml:id="OTP4532P0"><rs ref="#S8881">Cedar Point</rs><lb/>
+ 30th July 1841<lb/></p><p corresp="TTP4532P1" xml:id="OTP4532P1"> My dear <rs ref="#S8858">Colonel</rs><lb/></p><p corresp="TTP4532P2" xml:id="OTP4532P2"> We felt the most painful<lb/>
+ anxiety for <rs ref="#S8935">Mrs Lee</rs> on your voyage<lb/>
+ up yesterday, aware as we were of<lb/>
+ her great timidity on water.  I thought<lb/><rs ref="#S8936">Mother</rs> and <rs ref="#S8937">Mrs Houston</rs> would have<lb/>
+ gone into fits to see the Boat top and<lb/>
+ dive in the breakers.  Of course you<lb/>
+ reached home safe with your preci<lb/>
+ -ous charge.  Don't let it deter the<lb/>
+ Madam from coming to see us in<lb/>
+ future.  The Ladies salute <rs ref="#S8935">Mrs Lee</rs><lb/>
+ and the dear little <rs ref="#S8938">Lee</rs>, with their<lb/>
+ best respects, to <rs ref="#S8858">Col Morgan</rs>!<lb/></p><p corresp="TTP4532P3" xml:id="OTP4532P3"> I send you No 2, of "Truth," and<lb/>
+ as it is interlined so much, I hope<lb/>
+ you will have it <hi rend="underline">copied</hi>, <hi rend="underline">corrected</hi><lb/>
+ and if you can, hand it to <rs ref="#S8996">Baker</rs></p><note resp="#U93">Sam Houston urges Colonel Morgan to have Joseph Baker publish a book, titled "Truth."  Baker known as Don Jose' was the man who established the "Telegraph and Texas Register," in Oct, of 1835, and fought at the Battle of San Jacinto, on April 21, 1836. </note></div>"
+      }
+    }
+```
+
+
 ## Translations
 **[Proposed]**
 
