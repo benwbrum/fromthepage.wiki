@@ -113,6 +113,9 @@ A verbatim plaintext version of the work will be available at this URL.  This pl
 
 A TEI-XML export of the work will be available at this URL, identical to that available in the FromThePage UI under the Export tab.
 
+### XHTML
+**[Proposed]**
+
 
 ## `seeAlso`
 ### Verbatim Plaintext
@@ -121,9 +124,12 @@ A TEI-XML export of the work will be available at this URL, identical to that av
 **[Proposed]**
 ### Plaintext for full-text search
 **[Proposed]**
+### XHTML
+**[Proposed]**
 ### TEI-XML
 **[Proposed]**
-
+### Subject CSV
+**[Proposed]**
 
 ## `service`
 ### TEI-XML
