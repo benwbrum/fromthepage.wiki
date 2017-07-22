@@ -120,16 +120,35 @@ A TEI-XML export of the work will be available at this URL, identical to that av
 ## `seeAlso`
 ### Verbatim Plaintext
 **[Proposed]**
+Identical to the sequence-level verbatim plaintext `rendering`.
+
 ### Emended Plaintext
 **[Proposed]**
+An emended plaintext version of the work will be available at this URL.  Like the verbatim plaintext, this plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It differs from the verbatim text, in that normalization will be applied to all subjects mentioned, so that while the verbatim text may read `"I greeted Mr. Jones and his wife this morning."`, the emended plaintext will read `"I greeted James Jones and Elizabeth Smith Jones this morning"`.  This artificial text is useful for programmatic analysis, but is not meant to be read by humans.
+
+
 ### Plaintext for full-text search
 **[Proposed]**
+A plaintext version of the work optimized for full-text search will be available at this URL.  This version contains a verbatim plaintext transcript of each page (as described above), except that words broken by hyphenated newlines are joined together, and a list of the canonical names mentioned within each page is appended to the end of the page.  The example text would be rendered as 
+```
+I greeted Mr. Jones and his wife this morning.
+
+James Jones
+Elizabeth Smith Jones
+``` 
+
 ### XHTML
 **[Proposed]**
+The existing XHTML export of the work will be accessible at this link.
+
 ### TEI-XML
 **[Proposed]**
+The existing XHTML export of the work will be accessible at this link.
+
+
 ### Subject CSV
 **[Proposed]**
+The existing CSV export of subjects mentioned within the work.
 
 ## `service`
 ### TEI-XML
@@ -226,6 +245,17 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
       },
 ```
 *Note that translation is only available if the project owner has set the work to enable translation.  Note also that only one of "Correct this page" or "Transcribe this page" will be present, depending on whether a work is set for OCR correction versus manuscript transcription.*
+
+## `seeAlso`
+Machine-processable links for this page include page-level representations of texts for consumption into indexing services.
+
+### Verbatim Plaintext
+**[Proposed]**
+### Emended Plaintext
+**[Proposed]**
+### Plaintext for full-text search
+**[Proposed]**
+
 # Web Annotations
 
 At present the only 
