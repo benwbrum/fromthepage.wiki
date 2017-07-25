@@ -143,7 +143,7 @@ The existing XHTML export of the work will be accessible at this link.
 
 ### TEI-XML
 **[Proposed]**
-The existing XHTML export of the work will be accessible at this link.
+The existing TEI-XML export of the work will be accessible at this link.
 
 
 ### Subject CSV
@@ -151,7 +151,6 @@ The existing XHTML export of the work will be accessible at this link.
 The existing CSV export of subjects mentioned within the work.
 
 ## `service`
-### TEI-XML
 
 ## `canvas`
 For works directly uploaded to FromThePage, each canvas refers to the FromThePgae Image API service and uses a dereferenceable FromThePage canvas `@id`:
