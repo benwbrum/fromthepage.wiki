@@ -95,7 +95,7 @@ A verbatim plaintext version of the work will be available at this URL.  This pl
       {
          "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=verbatim",
          "format": "text/plain",
-         "profile": "https://tools.ietf.org/html/rfc6129",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-Plaintext-Verbatim",
          "label": "Verbatim Plaintext"
       },
 ```
@@ -120,11 +120,29 @@ A TEI-XML export of the work will be available at this URL, identical to that av
 ## `seeAlso`
 ### Verbatim Plaintext
 **[Proposed]**
-Identical to the sequence-level verbatim plaintext `rendering`.
+Identical to the sequence-level verbatim plaintext `rendering`.  As `rendering` is designed for human download, but `seeAlso` specifies machine-readable output, the same link target will appear in both places within the manifest.
+contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
+```
+      {
+         "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=verbatim",
+         "format": "text/plain",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-Plaintext-Verbatim",
+         "label": "Verbatim Plaintext"
+      },
+```
 
 ### Emended Plaintext
 **[Proposed]**
 An emended plaintext version of the work will be available at this URL.  Like the verbatim plaintext, this plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It differs from the verbatim text, in that normalization will be applied to all subjects mentioned, so that while the verbatim text may read `"I greeted Mr. Jones and his wife this morning."`, the emended plaintext will read `"I greeted James Jones and Elizabeth Smith Jones this morning"`.  This artificial text is useful for programmatic analysis, but is not meant to be read by humans.
+contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
+```
+      {
+         "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=emended",
+         "format": "text/plain",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-Plaintext-Emended",
+         "label": "Emended Plaintext"
+      },
+```
 
 
 ### Plaintext for full-text search
@@ -137,23 +155,59 @@ James Jones
 Elizabeth Smith Jones
 ``` 
 
+contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
+```
+      {
+         "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=searchable",
+         "format": "text/plain",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-Plaintext-Searchable",
+         "label": "Searchable Plaintext"
+      },
+```
+
 ### XHTML
 **[Proposed]**
 The existing XHTML export of the work will be accessible at this link.
+contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
+```
+      {
+         "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=verbatim",
+         "format": "text/html",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-Plaintext-XHTML",
+         "label": "XHTML Export"
+      },
+```
 
 ### TEI-XML
 **[Proposed]**
-The existing TEI-XML export of the work will be accessible at this link.
+The existing TEI-XML export of the work will be accessible at this link.  Like Verbatim Plaintext, an identical link appears under both sequence-level `rendering` and the manifest's `seeAlso`.
 
+```
+      {
+         "@id": "https://fromthepage.com/export/plaintext?work_id=11&transform=verbatim",
+         "format": "application/tei+xml",
+         "profile": "https://tools.ietf.org/html/rfc6129",
+         "label": "TEI XML"
+      },
+```
 
 ### Subject CSV
 **[Proposed]**
 The existing CSV export of subjects mentioned within the work.
+```
+      {
+         "@id": "https://fromthepage.com/export/csv?work_id=11",
+         "format": "application/csv",
+         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-CSV-Subjects",
+         "label": "CSV export of all subjects tagged within the work"
+      },
+```
 
 ## `service`
+*No services are exposed at the manifest level, so this property is absent.*
 
 ## `canvas`
-For works directly uploaded to FromThePage, each canvas refers to the FromThePgae Image API service and uses a dereferenceable FromThePage canvas `@id`:
+For works directly uploaded to FromThePage, each canvas refers to the FromThePage Image API service and uses a dereferenceable FromThePage canvas `@id`:
 ```
         {
           "@id": "https://fromthepage.com/iiif/99/canvas/4532",
