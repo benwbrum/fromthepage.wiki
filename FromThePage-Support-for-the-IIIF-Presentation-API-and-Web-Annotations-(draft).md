@@ -88,6 +88,8 @@ If a work has been imported from a IIIF manifest, any `related` properties from 
 **[Proposed]** 
 *The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
 
+The following formats will be exposed via `rendering`, with the expectation that clients will allow human users to download them for further editing.  Some formats may also be exposed via `seeAlso` for machine consumption.
+
 ### Verbatim Plaintext
 **[Proposed]** 
 A verbatim plaintext version of the work will be available at this URL.  This plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It will contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
@@ -102,6 +104,7 @@ A verbatim plaintext version of the work will be available at this URL.  This pl
  
 ### TEI-XML
 **[Proposed]** 
+The existing FromThePagez TEI-XML export of the work will be available for download at the link target.  This may be useful to editors who plan to do further mark-up within TEI-XML editors like [Oxygen](https://www.oxygenxml.com/). The TEI-XML export of the work will be identical to that available in the FromThePage UI under the Export tab.
 ```
       {
          "@id": "https://fromthepage.com/export/tei?work_id=11",
@@ -111,11 +114,10 @@ A verbatim plaintext version of the work will be available at this URL.  This pl
       },
 ```
 
-A TEI-XML export of the work will be available at this URL, identical to that available in the FromThePage UI under the Export tab.
 
 ### XHTML
 **[Proposed]**
-
+The existing 
 
 ## `seeAlso`
 ### Verbatim Plaintext
