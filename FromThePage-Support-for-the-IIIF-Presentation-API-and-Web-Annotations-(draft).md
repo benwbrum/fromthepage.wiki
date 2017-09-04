@@ -312,6 +312,12 @@ Machine-processable links for this page include page-level representations of te
 ### Plaintext for full-text search
 **[Proposed]**
 
+## `service`
+**[Proposed]**
+A JSON block status of this page: _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Profile definition to be defined.
+
+
+
 # Web Annotations
 
 At present the only 
