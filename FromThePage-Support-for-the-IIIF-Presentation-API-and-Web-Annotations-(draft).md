@@ -206,7 +206,8 @@ The existing CSV export of subjects mentioned within the work.
 ```
 
 ## `service`
-*No services are exposed at the manifest level, so this property is absent.*
+**[Proposed]**
+A JSON block listing the percentage of pages _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Profile definition to be defined.
 
 ## `canvas`
 For works directly uploaded to FromThePage, each canvas refers to the FromThePage Image API service and uses a dereferenceable FromThePage canvas `@id`:
