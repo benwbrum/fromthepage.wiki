@@ -1,4 +1,4 @@
-*This is a draft document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.  All other features described are current functionality.*
+*This is a draft document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.  Items marked with **[Scheduled]** are under development.  All other features described are current functionality.*
 
 # IIIF Collections
 
@@ -306,11 +306,51 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
 Machine-processable links for this page include page-level representations of texts for consumption into indexing services.
 
 ### Verbatim Plaintext
-**[Proposed]**
+**[Scheduled]**
 ### Emended Plaintext
-**[Proposed]**
+**[Scheduled]**
+### Verbatim Translation Plaintext
+**[Scheduled]**
+### Emended Translation Plaintext
+**[Scheduled]**
 ### Plaintext for full-text search
-**[Proposed]**
+**[Scheduled]**
+Example:
+```
+
+          "seeAlso": [
+            {
+              "label": "Searchable Plaintext",
+              "format": "text/plain",
+              "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Plaintext-Export-Formats#searchable-plaintext",
+              "@id": "http://localhost:3000/jbhoward/ucd-letters-71/note-from-john-henry-newman-to-an-unnamed-recipient-apologising-for-his-inability-to-answer-letters-due-to-old-age-355/export/18252/plaintext/searchable"
+            },
+            {
+              "label": "Verbatim Plaintext",
+              "format": "text/plain",
+              "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Plaintext-Export-Formats#verbatim-plaintext",
+              "@id": "http://localhost:3000/jbhoward/ucd-letters-71/note-from-john-henry-newman-to-an-unnamed-recipient-apologising-for-his-inability-to-answer-letters-due-to-old-age-355/export/18252/plaintext/verbatim"
+            },
+            {
+              "label": "Emended Plaintext",
+              "format": "text/plain",
+              "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Plaintext-Export-Formats#emended-plaintext",
+              "@id": "http://localhost:3000/jbhoward/ucd-letters-71/note-from-john-henry-newman-to-an-unnamed-recipient-apologising-for-his-inability-to-answer-letters-due-to-old-age-355/export/18252/plaintext/emended"
+            },
+            {
+              "label": "Verbatim Translation Plaintext",
+              "format": "text/plain",
+              "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Plaintext-Export-Formats#verbatim-translation-plaintext",
+              "@id": "http://localhost:3000/jbhoward/ucd-letters-71/note-from-john-henry-newman-to-an-unnamed-recipient-apologising-for-his-inability-to-answer-letters-due-to-old-age-355/export/18252/plaintext/translation/verbatim"
+            },
+            {
+              "label": "Emended Translation Plaintext",
+              "format": "text/plain",
+              "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Plaintext-Export-Formats#emended-translation-plaintext",
+              "@id": "http://localhost:3000/jbhoward/ucd-letters-71/note-from-john-henry-newman-to-an-unnamed-recipient-apologising-for-his-inability-to-answer-letters-due-to-old-age-355/export/18252/plaintext/translation/emended"
+            }
+          ],
+```
 
 ## `service`
 **[Proposed]**
