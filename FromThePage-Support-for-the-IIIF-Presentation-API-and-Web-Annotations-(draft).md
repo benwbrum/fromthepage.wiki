@@ -43,7 +43,7 @@ A pointer to the IIIF collection manifest for the FromThePage collection this wo
   "within": "https://fromthepage.com/iiif/collection/93",
 ```
 
-**[Proposed]**
+**[Scheduled]**
 ```
   "within": 
     {
@@ -168,7 +168,7 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 ```
 
 ### XHTML
-**[Proposed]**
+**[Scheduled]**
 The existing XHTML export of the work will be accessible at this link.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
@@ -181,7 +181,7 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 ```
 
 ### TEI-XML
-**[Proposed]**
+**[Scheduled]**
 The existing TEI-XML export of the work will be accessible at this link.  Like Verbatim Plaintext, an identical link appears under both sequence-level `rendering` and the manifest's `seeAlso`.
 
 ```
@@ -360,7 +360,7 @@ A JSON block status of this page: _transcribed or marked blank_, _marked "needs 
 
 # Web Annotations
 
-At present the only 
+At present, web annotations are only used for displaying textual content in viewers like Mirador.
 
 ## Transcripts
 A page transcript is presented as an AnnotationList targeting the canvas.  
