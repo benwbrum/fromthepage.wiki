@@ -83,7 +83,7 @@ A pointer to the IIIF collection manifest for the FromThePage collection this wo
 **[Proposed]** 
 
 ### Read Work URL
-**[Proposed]** 
+**[Scheduled]** 
 A link to the work's main reader view on FromThePage.
 ```
       {
@@ -95,7 +95,7 @@ A link to the work's main reader view on FromThePage.
 ```
 
 ### Table of Contents URL
-**[Proposed]** 
+**[Scheduled]** 
 A link to the work's table of contents on FromThePage.
 ```
       {
@@ -118,7 +118,7 @@ If a work has been imported from a IIIF manifest, any `related` properties from 
 The following formats will be exposed via `rendering`, with the expectation that clients will allow human users to download them for further editing.  Some formats may also be exposed via `seeAlso` for machine consumption.
 
 ### Verbatim Plaintext
-**[Proposed]** 
+**[Scheduled]** 
 A verbatim plaintext version of the work will be available at this URL.  This plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It will contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
       {
@@ -130,7 +130,7 @@ A verbatim plaintext version of the work will be available at this URL.  This pl
 ```
  
 ### TEI-XML
-**[Proposed]** 
+**[Scheduled]** 
 The existing FromThePagez TEI-XML export of the work will be available for download at the link target.  This may be useful to editors who plan to do further mark-up within TEI-XML editors like [Oxygen](https://www.oxygenxml.com/). The TEI-XML export of the work will be identical to that available in the FromThePage UI under the Export tab.
 ```
       {
@@ -143,12 +143,12 @@ The existing FromThePagez TEI-XML export of the work will be available for downl
 
 
 ### XHTML
-**[Proposed]**
+**[Scheduled]**
 The existing 
 
 ## `seeAlso`
 ### Verbatim Plaintext
-**[Proposed]**
+**[Scheduled]**
 Identical to the sequence-level verbatim plaintext `rendering`.  As `rendering` is designed for human download, but `seeAlso` specifies machine-readable output, the same link target will appear in both places within the manifest.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
@@ -161,7 +161,7 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 ```
 
 ### Emended Plaintext
-**[Proposed]**
+**[Scheduled]**
 An emended plaintext version of the work will be available at this URL.  Like the verbatim plaintext, this plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It differs from the verbatim text, in that normalization will be applied to all subjects mentioned, so that while the verbatim text may read `"I greeted Mr. Jones and his wife this morning."`, the emended plaintext will read `"I greeted James Jones and Elizabeth Smith Jones this morning"`.  This artificial text is useful for programmatic analysis, but is not meant to be read by humans.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
@@ -175,7 +175,7 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 
 
 ### Plaintext for full-text search
-**[Proposed]**
+**[Scheduled]**
 A plaintext version of the work optimized for full-text search will be available at this URL.  This version contains a verbatim plaintext transcript of each page (as described above), except that words broken by hyphenated newlines are joined together, and a list of the canonical names mentioned within each page is appended to the end of the page.  The example text would be rendered as 
 ```
 I greeted Mr. Jones and his wife this morning.
