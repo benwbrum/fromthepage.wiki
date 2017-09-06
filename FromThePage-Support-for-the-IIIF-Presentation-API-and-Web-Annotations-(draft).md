@@ -2,7 +2,34 @@
 
 # IIIF Collections
 
-TODO
+## Top-level Collection
+The top-level collection for a FromThePage server lists sub-collections, and is accessible at `{protocol}://{hostname/iiif/collections`
+
+Each IIIF sub-collection represents a FromThePage Collection.  In addition, those collections which have been imported from a corresponding IIIF collection elsewhere include a metadata block with a `dc:source` term referencing the originating collection, so that clients can easily identify the derivative resource that corresponds with their IIIF collection:
+
+```
+    {
+      "@id": "https://fromthepage.com/iiif/collection/163",
+      "@type": "sc:Collection",
+      "label": "UCD Ephemera Collection",
+      "metadata": [
+        {
+          "label": "dc:source",
+          "value": "https://data.ucd.ie/api/img/collection/ivrla:9927"
+        }
+      ]
+    },
+```
+
+## Sub-collections
+Each sub-collection displays the title and description of the underlying FromThePage collection along with manifests that correspond to FromThePage works in the collection.
+
+If the collection has been imported into FromThePage from a IIIF collection hosted elsewhere, the metadata block will include a reference the originating IIIF collection in the `dc:source` field.
+
+Each manifest listed in the sub-collection document includes the standard label/descripion fields in short views of manifests, and omits sequences of canvases.
+
+In addition, the manifest includes a `metadata` block containing the `dc:source` field pointing to an originating manifest, if that work was imported into FromThePage by from a IIIF manifest.  Manifests also include a `service` block containing the transcription status of the work.
+
 
 # IIIF Manifests
 FromThePage generates a IIIF manifest for each work that is publicly visible.  If the work was imported from a content provider's IIIF manifest, the manifest FromThePage serves is a derivative manifest with a new `@id`.
