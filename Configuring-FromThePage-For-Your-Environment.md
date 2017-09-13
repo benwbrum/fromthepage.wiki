@@ -1,6 +1,6 @@
 
 
-##1)  Default URL
+### Default URL
 Edit config/environments/production.rb
 change:
 
@@ -8,12 +8,12 @@ change:
 
 to reflect your server hostname -- URLs in status emails will use this for creating links to your server.
 
-##2)  Securing with SSL
+###  Securing with SSL
 After configuring your web server with an SSL certificate, uncomment the following line in config/environments/production.rb:
 
     config.force_ssl = true
 
-##3)  SMTP configuration
+###  SMTP configuration
 Edit config/environments/production.rb
 and add/change the config.action_mailer.smtp_settings
 
@@ -48,7 +48,7 @@ second:
     :domain => 'fromthepage.com', # your domain to identify your server when connecting
   }
 
-##4)  Managing Guest Users
+###  Managing Guest Users
 Create a user with the login "guest_user".  All "orphaned" guest user interactions get migrated to this account when the rake task runs to clean up guest user accounts.
 
 Rake Task for Guest Account Cleanup (must do to clean up guest accounts for anonymous users) -- run as a cron job:
@@ -58,11 +58,11 @@ Rake Task for Guest Account Cleanup (must do to clean up guest accounts for anon
 If you want to extend the number of "saves" a guest user can do, you'll need to change the code.  See this issue for details:  https://github.com/benwbrum/fromthepage/issues/549
 
 
-##5) Edit config/initializers/01fromthepage.rb
+### Edit config/initializers/01fromthepage.rb
 Change the email address for sending system emails.  
 Add the admin email who should get emails.  The primary stakeholder is the right person to use here.
 
-##6)  cron jobs to be run for email reporting
+###  cron jobs to be run for email reporting
 
 Admin User Email (who is doing what on the system in the last X hours -- 24 here).  This will go to the admin emails set in #3, but we strongly suggest it goes to your primary stakeholder (rather than a system administrator).
 
@@ -72,13 +72,13 @@ Nightly email of activity for a particular collection in FromThePage.  You can s
 
     00 4 * * * /bin/bash -l -c 'cd /home/fromthepage/deployment/current && RAILS_ENV=production bundle exec rake fromthepage:contributor_stats[58,saracarl@gmail.com] >> /tmp/cron_log_file 2>&1'
 
-##7) external dependency configuration
+### external dependency configuration
 
 FromThePage executes a few system commands to do things like run background tasks.  Edit `production.rb` to add constants pointing to RAKE and NEATO, e.g.
 
 `  RAKE = '/usr/bin/env rake'`
 
-##8) branding
+### branding
 
 To use a custom logo in place of the FromThePage logo
 1)  Edit config/initializers/01fromthepage.rb and change USE_PNG_LOGO to true.
