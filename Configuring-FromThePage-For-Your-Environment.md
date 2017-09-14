@@ -84,3 +84,5 @@ To use a custom logo in place of the FromThePage logo
 1)  Edit config/initializers/01fromthepage.rb and change USE_PNG_LOGO to true.
 2)  drop a logo.png file in app/assets/images
 3)  run rake assets:precompile
+
+To use a custom color scheme in place of the FromThePage color scheme, edit the color values in app/assets/stylesheets/base/customer_color_scheme.scss.
