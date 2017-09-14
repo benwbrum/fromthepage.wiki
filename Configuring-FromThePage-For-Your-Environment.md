@@ -86,3 +86,5 @@ To use a custom logo in place of the FromThePage logo
 3)  run rake assets:precompile
 
 To use a custom color scheme in place of the FromThePage color scheme, edit the color values in app/assets/stylesheets/base/customer_color_scheme.scss and restart the server.
+
+To change the name of the Dashboard, change the values in config/locales/customer.en.yml
