@@ -80,7 +80,7 @@ A pointer to the IIIF collection manifest for the FromThePage collection this wo
     }, 
 ```
 ## `related`
-**[Proposed]** 
+**[Scheduled]** 
 
 ### Read Work URL
 **[Scheduled]** 
@@ -112,7 +112,7 @@ If a work has been imported from a IIIF manifest, any `related` properties from 
 
 
 ## Sequence-level `rendering`
-**[Proposed]** 
+**[Scheduled]** 
 *The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
 
 The following formats will be exposed via `rendering`, with the expectation that clients will allow human users to download them for further editing.  Some formats may also be exposed via `seeAlso` for machine consumption.
