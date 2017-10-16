@@ -78,6 +78,10 @@ FromThePage executes a few system commands to do things like run background task
 
 `  RAKE = '/usr/bin/env rake'`
 
+NEATO is a module of Graphviz, which will need to be installed on your system (e.g. `sudo apt-get install graphviz`)
+`  NEATO = '/usr/bin/neato'`
+
+
 ### branding
 
 To use a custom logo in place of the FromThePage logo
