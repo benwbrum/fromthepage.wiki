@@ -381,8 +381,17 @@ Example:
 
 ## `service`
 **[Proposed]**
-A JSON block status of this page: _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Profile definition to be defined.
+A JSON block representing the editorial status of this page.  Since projects vary in their workflows and definitions of "done", FromThePage offers fine-grained flags for variations of status.
 
+Valid status flags are
+* *`needsReview`*: Either a user has intentionally marked this page as needing review, or the project has been configured to automaticaly mark pages as needing review and the page has not yet been un-marked.  This flag probably means that work on the page is either incomplete or problematic; the page is likely not "finished".
+* *`unedited`*: No user has transcribed, corrected or translated this page.  Work on the page has not yet started, so the page is not "finished".
+* *`markedBlank`*: A user has looked at the page and decided that there is nothing to transcribe/translate/correct on it.  The page is likely "finished".
+* *`hasTranscript`*: The page contains text.  For manuscript transcription projects, this implies that a user has at least partially transcribed this page, so the page may be "finished" `needsReview` is not set and projects do not require subject tags.  For OCR correction projects, the text present may be raw OCR, so `unedited` should be consulted for determining whether the page is "finished".
+* *`hasTranslation`*: A translation of the page text has been created by users.  For translation projects, this may indicate that the page is "finished",  modulo `needsReview`.
+* *`hasSubjectTags`*: Subjects within the page text have been tagged, creating index entries.  For more extensive editing projects, this flag indicates that the page is "finished", modulo `needsReview`.
+
+TODO example
 
 
 # Web Annotations
