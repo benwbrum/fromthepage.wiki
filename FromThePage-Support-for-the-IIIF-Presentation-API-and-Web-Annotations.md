@@ -1,4 +1,54 @@
-*This is a draft document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.  Items marked with **[Scheduled]** are under development.  All other features described are current functionality.*
+*This is a working document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.  Items marked with **[Scheduled]** are under development.  All other features described are current functionality.*
+
+Table of Contents
+=================
+
+   * [IIIF Collections](#iiif-collections)
+      * [Top-level Collection](#top-level-collection)
+      * [Sub-collections](#sub-collections)
+   * [IIIF Manifests](#iiif-manifests)
+      * [@id](#id)
+      * [label](#label)
+      * [description](#description)
+      * [metadata](#metadata)
+      * [within](#within)
+      * [related](#related)
+         * [Read Work URL](#read-work-url)
+         * [Table of Contents URL](#table-of-contents-url)
+         * [Originating related Properties](#originating-related-properties)
+      * [Sequence-level rendering](#sequence-level-rendering)
+         * [Verbatim Plaintext](#verbatim-plaintext)
+         * [TEI-XML](#tei-xml)
+         * [XHTML](#xhtml)
+      * [seeAlso](#seealso)
+         * [Verbatim Plaintext](#verbatim-plaintext-1)
+         * [Emended Plaintext](#emended-plaintext)
+         * [Plaintext for full-text search](#plaintext-for-full-text-search)
+         * [XHTML](#xhtml-1)
+         * [TEI-XML](#tei-xml-1)
+         * [Subject CSV](#subject-csv)
+      * [service](#service)
+      * [canvas](#canvas)
+         * [related](#related-1)
+      * [seeAlso](#seealso-1)
+         * [Verbatim Plaintext](#verbatim-plaintext-2)
+         * [Emended Plaintext](#emended-plaintext-1)
+         * [Verbatim Translation Plaintext](#verbatim-translation-plaintext)
+         * [Emended Translation Plaintext](#emended-translation-plaintext)
+         * [Plaintext for full-text search](#plaintext-for-full-text-search-1)
+      * [service](#service-1)
+   * [Web Annotations](#web-annotations)
+      * [Transcripts](#transcripts)
+         * [Verbatim plaintext](#verbatim-plaintext-3)
+         * [HTML](#html)
+         * [TEI Snippet](#tei-snippet)
+      * [Translations](#translations)
+      * [Notes](#notes)
+   * [Additional APIs](#additional-apis)
+      * [iiif/contributions: User Contribution API](#iiifcontributions-user-contribution-api)
+      * [iiif/for: IIIF Content Redirection API](#iiiffor-iiif-content-redirection-api)
+
+
 
 # IIIF Collections
 
