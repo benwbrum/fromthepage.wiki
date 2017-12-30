@@ -23,6 +23,8 @@ Table of Contents
       * [seeAlso](#seealso)
          * [Verbatim Plaintext](#verbatim-plaintext-1)
          * [Emended Plaintext](#emended-plaintext)
+         * [Verbatim Translation Plaintext](#verbatim-translation-plaintext-2)
+         * [Emended Translation Plaintext](#emended-translation-plaintext-1)
          * [Plaintext for full-text search](#plaintext-for-full-text-search)
          * [XHTML](#xhtml-1)
          * [TEI-XML](#tei-xml-1)
@@ -222,7 +224,13 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
          "label": "Emended Plaintext"
       },
 ```
+### Verbatim Translation Plaintext
+**[Scheduled]**
+Identical to the verbatim plaintext in formatting, but containing the text of the translation (rather than the original language) for works which support translation.
 
+### Emended Translation Plaintext
+**[Scheduled]**
+An emended plaintext version (see above) of the translation of the work will be available at this URL.  This element is not included for works that do not have translation enabled.
 
 ### Plaintext for full-text search
 **[Scheduled]**
