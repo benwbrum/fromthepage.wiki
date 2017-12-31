@@ -23,8 +23,8 @@ Table of Contents
       * [seeAlso](#seealso)
          * [Verbatim Plaintext](#verbatim-plaintext-1)
          * [Emended Plaintext](#emended-plaintext)
-         * [Verbatim Translation Plaintext](#verbatim-translation-plaintext-2)
-         * [Emended Translation Plaintext](#emended-translation-plaintext-1)
+         * [Verbatim Translation Plaintext](#verbatim-translation-plaintext)
+         * [Emended Translation Plaintext](#emended-translation-plaintext)
          * [Plaintext for full-text search](#plaintext-for-full-text-search)
          * [XHTML](#xhtml-1)
          * [TEI-XML](#tei-xml-1)
@@ -292,7 +292,25 @@ The existing CSV export of subjects mentioned within the work.
 
 ## `service`
 **[Proposed]**
-A JSON block listing the percentage of pages _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Profile definition to be defined.
+A JSON block listing the percentage of pages _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Example:
+```js
+
+      "service": {
+        "@context": "http://www.fromthepage.org/jsonld/1/context.json",
+        "@id": "http://localhost:3000/iiif/2264/status",
+        "label": "Work Status",
+        "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations-(draft)",
+        "pctHasTranscript": 2.631578947368421,
+        "pctOcrCorrected": 0,
+        "pctHasTranslation": 0,
+        "pctMarkedBlank": 0,
+        "pctNeedsReview": 2.631578947368421,
+        "pctHasTranscriptOrMarkedBlank": 2.631578947368421,
+        "pctHasTranscriptOrMarkedBlankNotNeedsReview": 0,
+        "pctHasTranslationOrMarkedBlank": 0,
+        "pctHasTranslationOrMarkedBlankNotNeedsReview": 0
+      }
+```
 
 ## `canvas`
 For works directly uploaded to FromThePage, each canvas refers to the FromThePage Image API service and uses a dereferenceable FromThePage canvas `@id`:
@@ -449,8 +467,19 @@ Valid status flags are
 * *`hasTranslation`*: A translation of the page text has been created by users.  For translation projects, this may indicate that the page is "finished",  modulo `needsReview`.
 * *`hasSubjectTags`*: Subjects within the page text have been tagged, creating index entries.  For more extensive editing projects, this flag indicates that the page is "finished", modulo `needsReview`.
 
-TODO example
+```js
 
+          "service": {
+            "@context": "http://www.fromthepage.org/jsonld/1/context.json",
+            "@id": "http://localhost:3000/iiif/2264/39168/status",
+            "label": "Page Status",
+            "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service-1",
+            "pageStatus": [
+              "needsReview",
+              "hasTranscript"
+            ]
+          },
+```
 
 # Web Annotations
 
