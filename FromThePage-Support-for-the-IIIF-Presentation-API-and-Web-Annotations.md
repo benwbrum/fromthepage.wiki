@@ -291,7 +291,7 @@ The existing CSV export of subjects mentioned within the work.
 ```
 
 ## `service`
-**[Proposed]**
+**[Scheduled]**
 A JSON block listing the percentage of pages _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Example:
 ```js
 
@@ -374,7 +374,7 @@ For works imported from a IIIF manifest, each canvas retains its original `@id` 
 ```
 
 ### `related`
-**[Proposed]**
+**[Scheduled]**
 Links to the FromThePage application pages to read, transcribe, or (if enabled) translate or correct OCR for this page are added to all canvases as `related` properties:
 ```
    "related": [
@@ -410,14 +410,24 @@ Machine-processable links for this page include page-level representations of te
 
 ### Verbatim Plaintext
 **[Scheduled]**
+Verbatim plaintext export of the text for this page.
+
 ### Emended Plaintext
 **[Scheduled]**
+Emended plaintext export of the text for this page.
+
 ### Verbatim Translation Plaintext
 **[Scheduled]**
+Verbatim plaintext export of the translation text for this page.
+
 ### Emended Translation Plaintext
 **[Scheduled]**
+Emended plaintext export of the translation text for this page.
+
 ### Plaintext for full-text search
 **[Scheduled]**
+Full-text search plaintext export of the text for this page.
+
 Example:
 ```
 
@@ -456,7 +466,7 @@ Example:
 ```
 
 ## `service`
-**[Proposed]**
+**[Scheduled]**
 A JSON block representing the editorial status of this page.  Since projects vary in their workflows and definitions of "done", FromThePage offers fine-grained flags for variations of status.
 
 Valid status flags are
@@ -642,17 +652,19 @@ Since most IIIF clients only work with IIIF manifests (rather than other present
 
 
 ## `iiif/contributions`: User Contribution API
+**[Scheduled]**
 The `iiif/contributions` API allows content providers to find all user-created contributions relating to their content on a FromThePage site.  This can be used by a single institution to integrate crowdsourcing output with its digital library systems, or by multiple institutions to poll FromThePage servers for researcher-driven projects using their content.
 
 Usage: _{FromThePage Server}_`/iiif/contributions/`_{domain}_/_start date_/_end_date_/
 
 * `domain` may be any string like `data.ucd.ie` or `stanford.edu` corresponding to the domain of the imported manifest URI.
-* `start date` is an ISO8601 date/time representing the _terminus a quo_ -- the beginning of a time window for user activity.  Works which were transcribed, translated, or indexed before this time will not be returned by this query.
-* `end date` is an ISO8601 date/time representing the _terminus ad quem_ -- the end of a time window for user activity.  Only works which had user activity between the start date and end date of the window will be returned by this query.
+* `start date` is an ISO8601 date/time representing the _terminus a quo_ -- the beginning of a time window for user activity.  Works which were transcribed, translated, or indexed before this time will not be returned by this query.  This parameter is optional, but must be specified if an `end date` parameter is specified.
+* `end date` is an ISO8601 date/time representing the _terminus ad quem_ -- the end of a time window for user activity.  Only works which had user activity between the start date and end date of the window will be returned by this query.  This parameter is optional.
 
 This API returns a IIIF Presentation Collection listing IIIF Manifests for each FromThePage work that matches the query.  In addition to label and derivative URI, each manifest also lists the `dc:source` and FromThePage Status service for the manifest.
 
 ## `iiif/for`: IIIF Content Redirection API 
+**[Scheduled]**
 The `iiif/for` API allows content providers to query for derivative resources corresponding to their own IIIF presentation collections, manifests, or canvases on a FromThePage server.  Any content derived from the originating manifest will be returned as a `302` redirect.
 
 Usage: _{FromThePage Server}_`/iiif/for/`_{originating URI}_
