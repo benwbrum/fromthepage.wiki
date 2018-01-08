@@ -137,12 +137,6 @@ If the work was imported from a IIIF manifest, the `metadata` property contains 
 ## `within`
 A pointer to the IIIF collection manifest for the FromThePage collection this work has been added to.  Note that the parent collection may not correspond to a IIIF collection, even when works have been imported from IIIF manifests.
 
-**[Deprecated]**
-```
-  "within": "https://fromthepage.com/iiif/collection/93",
-```
-
-**[Scheduled]**
 ```
   "within": 
     {
@@ -152,10 +146,8 @@ A pointer to the IIIF collection manifest for the FromThePage collection this wo
     }, 
 ```
 ## `related`
-**[Scheduled]** 
 
-### Read Work URL
-**[Scheduled]** 
+### Read Work URL 
 A link to the work's main reader view on FromThePage.
 ```
       {
@@ -164,6 +156,11 @@ A link to the work's main reader view on FromThePage.
          "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Work",
          "label": "Read this work."
       },
+      {
+         "format": "text/html",
+         "label": "Read Card from Roger Casement (The Savoy, Denham, Uxbridge) to [Robert] Donovan, requesting a quotation from the 'Freeman's Journal' on the number of Irish in the British Navy in 1797, compared with [1905?]. ✔",
+         "@id": "/jbhoward/ucd-letters-71/card-from-roger-casement-the-savoy-denham-uxbridge-to-robert-donovan-requesting-a-quotation-from-the-freeman-s-journal-on-the-number-of-irish-in-the-british-navy-in-1797-compared-with-1905"
+    },
 ```
 
 ### Table of Contents URL
