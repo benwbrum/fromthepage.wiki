@@ -3,6 +3,9 @@
 Table of Contents
 =================
 
+   * [Query APIs](#query-apis)
+      * [iiif/contributions: User Contribution API](#iiifcontributions-user-contribution-api)
+      * [iiif/for: IIIF Content Redirection API](#iiiffor-iiif-content-redirection-api)
    * [IIIF Collections](#iiif-collections)
       * [Top-level Collection](#top-level-collection)
       * [Sub-collections](#sub-collections)
@@ -46,17 +49,14 @@ Table of Contents
          * [TEI Snippet](#tei-snippet)
       * [Translations](#translations)
       * [Notes](#notes)
-   * [Additional APIs](#additional-apis)
-      * [iiif/contributions: User Contribution API](#iiifcontributions-user-contribution-api)
-      * [iiif/for: IIIF Content Redirection API](#iiiffor-iiif-content-redirection-api)
 
-# Additional APIs
-In addition to the above implementations of the IIIF Presentation API, FromThePage servers also support two non-standard APIs for accessing IIIF content.
+
+# Query APIs
+In addition to the implementations of the IIIF Presentation API, FromThePage servers also support two non-standard APIs for querying IIIF content.
 
 Since most IIIF clients only work with IIIF manifests (rather than other presentation objects like supplementary layers), FromThePage re-presents transcripts, comments, translations and other additions to IIIF content as _derivative manifests_.  Any IIIF item that has been imported into FromThePage will be re-presented on the FromThePage IIIF Presentation API server as a manifest including information from the originating manifest as well as links to resources and annotations authored on by FromThePage users.  Each derivative manifest includes a `metadata` element `dc:source` referencing the original manifest so that these may be correlated.  However, additional APIs are convenient so that content providers do not need to crawl all FromThePage IIIF manifests to find content in use on the crowdsourcing platform.
 
 ## `iiif/contributions`: User Contribution API
-**[Scheduled]**
 The `iiif/contributions` API allows content providers to find all user-created contributions relating to their content on a FromThePage site.  This can be used by a single institution to integrate crowdsourcing output with its digital library systems, or by multiple institutions to poll FromThePage servers for researcher-driven projects using their content.
 
 Usage: _{FromThePage Server}_`/iiif/contributions/`_{domain}_/_start date_/_end_date_/
@@ -68,7 +68,6 @@ Usage: _{FromThePage Server}_`/iiif/contributions/`_{domain}_/_start date_/_end_
 This API returns a IIIF Presentation Collection listing IIIF Manifests for each FromThePage work that matches the query.  In addition to label and derivative URI, each manifest also lists the `dc:source` and FromThePage Status service for the manifest.
 
 ## `iiif/for`: IIIF Content Redirection API 
-**[Scheduled]**
 The `iiif/for` API allows content providers to query for derivative resources corresponding to their own IIIF presentation collections, manifests, or canvases on a FromThePage server.  Any content derived from the originating manifest will be returned as a `302` redirect.
 
 Usage: _{FromThePage Server}_`/iiif/for/`_{originating URI}_
