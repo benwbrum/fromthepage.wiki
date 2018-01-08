@@ -154,13 +154,8 @@ A link to the work's main reader view on FromThePage.
          "@id": "https://fromthepage.com/nlthomas/utsa-james-morgan-papers/1-24-houston-sam-30-july-1841",
          "format": "text/html",
          "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Profiles-Read-Work",
-         "label": "Read this work."
+         "label": ""Read 1.24 Houston, Sam, 30 July 1841",
       },
-      {
-         "format": "text/html",
-         "label": "Read Card from Roger Casement (The Savoy, Denham, Uxbridge) to [Robert] Donovan, requesting a quotation from the 'Freeman's Journal' on the number of Irish in the British Navy in 1797, compared with [1905?]. ✔",
-         "@id": "/jbhoward/ucd-letters-71/card-from-roger-casement-the-savoy-denham-uxbridge-to-robert-donovan-requesting-a-quotation-from-the-freeman-s-journal-on-the-number-of-irish-in-the-british-navy-in-1797-compared-with-1905"
-    },
 ```
 
 ### Table of Contents URL
