@@ -1,4 +1,3 @@
-*This is a working document, laying out the design for FromThePage's server-side implementation of the IIIF Presentation API and Web Annotations.  Items marked with **[Proposed]** are not yet implemented.  Items marked with **[Deprecated]** are currently available but likely to be removed.  Items marked with **[Scheduled]** are under development.  All other features described are current functionality.*
 
 Table of Contents
 =================
