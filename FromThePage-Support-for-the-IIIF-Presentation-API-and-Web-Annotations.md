@@ -587,7 +587,7 @@ TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider addin
 
 
 ## Translations
-TODO
+A page translation is presented as an AnnotationList targeting the canvas.
 
 ## Notes
 Page notes are rendered as an AnnotationList
