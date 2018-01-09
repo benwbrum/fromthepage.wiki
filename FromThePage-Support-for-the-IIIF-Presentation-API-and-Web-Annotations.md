@@ -119,9 +119,7 @@ Label is populated by the work title set in FromThePage.  If the work was import
 ## `description`
 Description is populated by the work description in FromThePage.  
 
-**[Deprecated]** If the work was imported from a IIIF manifest originally, description contains a note pointing the user to the originating manifest.
-
-**[Proposed]** If the work was imported from a IIIF manifest originally, the work description was populated by the description property on the originating manifest.
+If the work was imported from a IIIF manifest originally, the work description was populated by the description property on the originating manifest.
 
 
 ## `metadata`
@@ -159,7 +157,6 @@ A link to the work's main reader view on FromThePage.
 ```
 
 ### Table of Contents URL
-**[Scheduled]** 
 A link to the work's table of contents on FromThePage.
 ```
       {
@@ -171,18 +168,15 @@ A link to the work's table of contents on FromThePage.
 ```
 
 ### Originating `related` Properties
-**[Proposed]** 
 If a work has been imported from a IIIF manifest, any `related` properties from that manifest will be re-presented here.  The contents of these properties will reflect the originating manifest's state when it was imported.
 
 
 ## Sequence-level `rendering`
-**[Scheduled]** 
 *The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
 
 The following formats will be exposed via `rendering`, with the expectation that clients will allow human users to download them for further editing.  Some formats may also be exposed via `seeAlso` for machine consumption.
 
 ### Verbatim Plaintext
-**[Scheduled]** 
 A verbatim plaintext version of the work will be available at this URL.  This plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It will contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
       {
@@ -194,8 +188,7 @@ A verbatim plaintext version of the work will be available at this URL.  This pl
 ```
  
 ### TEI-XML
-**[Scheduled]** 
-The existing FromThePagez TEI-XML export of the work will be available for download at the link target.  This may be useful to editors who plan to do further mark-up within TEI-XML editors like [Oxygen](https://www.oxygenxml.com/). The TEI-XML export of the work will be identical to that available in the FromThePage UI under the Export tab.
+The existing FromThePage TEI-XML export of the work will be available for download at the link target.  This may be useful to editors who plan to do further mark-up within TEI-XML editors like [Oxygen](https://www.oxygenxml.com/). The TEI-XML export of the work will be identical to that available in the FromThePage UI under the Export tab.
 ```
       {
          "@id": "https://fromthepage.com/export/tei?work_id=11",
@@ -207,12 +200,16 @@ The existing FromThePagez TEI-XML export of the work will be available for downl
 
 
 ### XHTML
-**[Scheduled]**
-The existing 
-
+The existing FromThePage XHTML export of the work will be available for download at the link target. This may be useful for preservation in other systems or as a starting point for display on another website. The XHTML export of the work will be identical to that available in the FromThePage UI under the Export tab.
+```
+      {
+          "@id": "https://fromthepage.com/export/show?work_id=365",
+          "label": "XHTML Export",
+          "profile": "XHTML URL"
+        },
+```
 ## `seeAlso`
 ### Verbatim Plaintext
-**[Scheduled]**
 Identical to the sequence-level verbatim plaintext `rendering`.  As `rendering` is designed for human download, but `seeAlso` specifies machine-readable output, the same link target will appear in both places within the manifest.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
@@ -225,7 +222,6 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 ```
 
 ### Emended Plaintext
-**[Scheduled]**
 An emended plaintext version of the work will be available at this URL.  Like the verbatim plaintext, this plaintext file will represent line breaks with single newline, paragraph breaks with a double newline, and page breaks with a triple newline.  It differs from the verbatim text, in that normalization will be applied to all subjects mentioned, so that while the verbatim text may read `"I greeted Mr. Jones and his wife this morning."`, the emended plaintext will read `"I greeted James Jones and Elizabeth Smith Jones this morning"`.  This artificial text is useful for programmatic analysis, but is not meant to be read by humans.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
@@ -237,15 +233,12 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
       },
 ```
 ### Verbatim Translation Plaintext
-**[Scheduled]**
 Identical to the verbatim plaintext in formatting, but containing the text of the translation (rather than the original language) for works which support translation.
 
 ### Emended Translation Plaintext
-**[Scheduled]**
 An emended plaintext version (see above) of the translation of the work will be available at this URL.  This element is not included for works that do not have translation enabled.
 
 ### Plaintext for full-text search
-**[Scheduled]**
 A plaintext version of the work optimized for full-text search will be available at this URL.  This version contains a verbatim plaintext transcript of each page (as described above), except that words broken by hyphenated newlines are joined together, and a list of the canonical names mentioned within each page is appended to the end of the page.  The example text would be rendered as 
 ```
 I greeted Mr. Jones and his wife this morning.
@@ -265,7 +258,6 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 ```
 
 ### XHTML
-**[Scheduled]**
 The existing XHTML export of the work will be accessible at this link.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
 ```
@@ -278,7 +270,6 @@ contain the verbatim text, with all formatting, emendation, and subject linking 
 ```
 
 ### TEI-XML
-**[Scheduled]**
 The existing TEI-XML export of the work will be accessible at this link.  Like Verbatim Plaintext, an identical link appears under both sequence-level `rendering` and the manifest's `seeAlso`.
 
 ```
@@ -291,7 +282,6 @@ The existing TEI-XML export of the work will be accessible at this link.  Like V
 ```
 
 ### Subject CSV
-**[Proposed]**
 The existing CSV export of subjects mentioned within the work.
 ```
       {
@@ -303,7 +293,6 @@ The existing CSV export of subjects mentioned within the work.
 ```
 
 ## `service`
-**[Scheduled]**
 A JSON block listing the percentage of pages _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Example:
 ```js
 
@@ -386,7 +375,6 @@ For works imported from a IIIF manifest, each canvas retains its original `@id` 
 ```
 
 ### `related`
-**[Scheduled]**
 Links to the FromThePage application pages to read, transcribe, or (if enabled) translate or correct OCR for this page are added to all canvases as `related` properties:
 ```
    "related": [
@@ -421,23 +409,18 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
 Machine-processable links for this page include page-level representations of texts for consumption into indexing services.
 
 ### Verbatim Plaintext
-**[Scheduled]**
 Verbatim plaintext export of the text for this page.
 
 ### Emended Plaintext
-**[Scheduled]**
 Emended plaintext export of the text for this page.
 
 ### Verbatim Translation Plaintext
-**[Scheduled]**
 Verbatim plaintext export of the translation text for this page.
 
 ### Emended Translation Plaintext
-**[Scheduled]**
 Emended plaintext export of the translation text for this page.
 
 ### Plaintext for full-text search
-**[Scheduled]**
 Full-text search plaintext export of the text for this page.
 
 Example:
@@ -478,7 +461,6 @@ Example:
 ```
 
 ## `service`
-**[Scheduled]**
 A JSON block representing the editorial status of this page.  Since projects vary in their workflows and definitions of "done", FromThePage offers fine-grained flags for variations of status.
 
 Valid status flags are
@@ -512,29 +494,7 @@ A page transcript is presented as an AnnotationList targeting the canvas.
 
 ### Verbatim plaintext
 A verbatim plaintext version of the page.  The annotation body represents line breaks with single newline and paragraph breaks with a double newline.  It contains the verbatim text, with all formatting, emendation, and subject linking stripped out.
-**[Deprecated]**
-```
-{
-  "@context": "http://iiif.io/api/presentation/2/context.json",
-  "@id": "https://fromthepage.com/iiif/4532/list/transcription",
-  "@type": "sc:AnnotationList",
-  "resources": [
-    {
-      "@type": "oa:Annotation",
-      "motivation": "sc:painting",
-      "on": "https://fromthepage.com/iiif/99/canvas/4532#xywh=0,0,2397,2997",
-      "resource": {
-        "@id": "plaintext_export_for_4532",
-        "@type": "cnt:ContentAsText",
-        "format": "text/plain",
-        "chars": "\n        Cedar Point\n 30th July 1841\n\n\n My dear Colonel\n\n\n We felt the most painful\n anxiety for Mrs Lee on your voyage\n up yesterday, aware as we were of\n her great timidity on water.  I thought\n Mother and Mrs Houston would have\n gone into fits to see the Boat top and\n dive in the breakers.  Of course you\n reached home safe with your preci\n -ous charge.  Don't let it deter the\n Madam from coming to see us in\n future.  The Ladies salute Mrs Lee\n and the dear little Lee, with their\n best respects, to Col Morgan!\n\n\n I send you No 2, of \"Truth,\" and\n as it is interlined so much, I hope\n you will have it copied, corrected\n and if you can, hand it to Baker\n\n\n      "
-      }
-    }
-  ]
-}
-```
 
-**[Proposed]**
 ```
 {
   "@context": "http://iiif.io/api/presentation/2/context.json",
@@ -557,7 +517,6 @@ A verbatim plaintext version of the page.  The annotation body represents line b
 ```
 
 ### HTML
-**[Proposed]**
 In addition to the plaintext transcript, an HTML export of the page will be added to the transcript annotationList:
 ```
     {
@@ -597,7 +556,6 @@ In addition to the plaintext transcript, an HTML export of the page will be adde
 TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider adding stylesheet links.
 
 ### TEI Snippet
-**[Proposed]**
 
 ```
     {
@@ -630,7 +588,7 @@ TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider addin
 
 
 ## Translations
-**[Proposed]**
+TODO
 
 ## Notes
 Page notes are rendered as an AnnotationList
