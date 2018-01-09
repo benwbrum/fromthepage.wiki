@@ -516,6 +516,7 @@ A verbatim plaintext version of the page.  The annotation body represents line b
 ```
 
 ### HTML
+*[Proposed but not implemented]*
 In addition to the plaintext transcript, an HTML export of the page will be added to the transcript annotationList:
 ```
     {
@@ -555,6 +556,7 @@ In addition to the plaintext transcript, an HTML export of the page will be adde
 TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider adding stylesheet links.
 
 ### TEI Snippet
+*[Proposed but not implemented]*
 
 ```
     {
@@ -590,7 +592,7 @@ TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider addin
 A page translation is presented as an AnnotationList targeting the canvas.
 
 ## Notes
-Page notes are rendered as an AnnotationList
+Page notes are rendered as an AnnotationList targeting the canvas
 
 ```
 {
