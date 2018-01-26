@@ -101,7 +101,7 @@ To enable Google OAuth2:
 ENABLE_GOOGLEOAUTH = true
 2)  Set two environment variables with your Google client ID (GOOGLE_CLIENT_ID) and Google Client Secret (GOOGLE_CLIENT_SECRET).
 For more information on this authentication schema, see the [omniauth-google-oauth2 gem documentation](https://github.com/zquestz/omniauth-google-oauth2).
-3)  Add http://your-domain/users/auth/google_oauth2/callback to the Google 
+3)  Add http://your-domain/users/auth/google_oauth2/callback to the Google API credentials Authorized redirect URIs.
 
 To enable SAML based authentication:
 1)  Edit config/initializers/01fromthepage.rb and change 
