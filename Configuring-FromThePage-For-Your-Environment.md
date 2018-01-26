@@ -92,3 +92,21 @@ To use a custom logo in place of the FromThePage logo
 To use a custom color scheme in place of the FromThePage color scheme, edit the color values in app/assets/stylesheets/base/customer_color_scheme.scss and restart the server.
 
 To change the name of the Dashboard, change the values in config/locales/customer.en.yml
+
+### Single Sign On
+
+FromThePage supports Single Sign On via the omniauth gem within devise.
+To enable Google OAuth2:
+1)  Edit config/initializers/01fromthepage.rb and change 
+ENABLE_GOOGLEOAUTH = true
+2)  Set two environment variables with your Google client ID (GOOGLE_CLIENT_ID) and Google Client Secret (GOOGLE_CLIENT_SECRET).
+For more information on this authentication schema, see the [omniauth-google-oauth2 gem documentation](https://github.com/zquestz/omniauth-google-oauth2).
+
+To enable SAML based authentication:
+1)  Edit config/initializers/01fromthepage.rb and change 
+ENABLE_GOOGLEOAUTH = true
+2)  Set the following fields in config/initializers/01fromthepage.rb to match your environment
+IDP_SSO_TARGET_URL = 'your.saml.url'
+IDP_CERT = 
+note:  we expect a "name" and an "email" value to be returned by the SAML server.  See the from_omniauth method in app/models/user.rb.
+For more information on this authentication scheme, see the [omniauth-saml gem documentation](https://github.com/omniauth/omniauth-saml).
