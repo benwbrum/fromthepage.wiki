@@ -292,7 +292,7 @@ The existing CSV export of subjects mentioned within the work.
 ```
 
 ## `service`
-A JSON block listing the percentage of work completed, translation completed, pages _transcribed, corrected, indexed_, _marked blank or "needs review"_, _translated_, _translation indexed_, _translation marked blank or "needs review"_.  Example:
+A JSON block listing the percentage of work completed, translation completed, pages _transcribed, corrected, indexed_, _marked blank or "needs review"_, and pages _translated_, _translation indexed_, _translation marked blank or "needs review"_.  Example:
 ```js
 
       "service": {
