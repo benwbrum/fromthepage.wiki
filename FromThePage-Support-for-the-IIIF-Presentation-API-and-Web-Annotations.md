@@ -292,7 +292,7 @@ The existing CSV export of subjects mentioned within the work.
 ```
 
 ## `service`
-A JSON block listing the percentage of pages _transcribed or marked blank_, _marked "needs review"_, _translated_, _indexed_.  Example:
+A JSON block listing the percentage of work completed, translation completed, pages _transcribed, corrected, indexed, _marked blank or "needs review"_, _translated_, _translation indexed_, _translation marked blank or "needs review"_.  Example:
 ```js
 
       "service": {
@@ -300,15 +300,17 @@ A JSON block listing the percentage of pages _transcribed or marked blank_, _mar
         "@id": "http://localhost:3000/iiif/2264/status",
         "label": "Work Status",
         "profile": "https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations-(draft)",
-        "pctHasTranscript": 2.631578947368421,
-        "pctOcrCorrected": 0,
-        "pctHasTranslation": 0,
-        "pctMarkedBlank": 0,
-        "pctNeedsReview": 2.631578947368421,
-        "pctHasTranscriptOrMarkedBlank": 2.631578947368421,
-        "pctHasTranscriptOrMarkedBlankNotNeedsReview": 0,
-        "pctHasTranslationOrMarkedBlank": 0,
-        "pctHasTranslationOrMarkedBlankNotNeedsReview": 0
+        "pctComplete": 100.0,
+        "pctTranscribed": 100.0,
+        "pctOcrCorrected": 0.0,
+        "pctIndexed": 100.0,
+        "pctMarkedBlank": 0.0,
+        "pctNeedsReview": 0.0,
+        "pctTranslationComplete": 0.0,
+        "pctTranslated": 0.0,
+        "pctTranslationNeedsReview": 0.0,
+        "pctTranslationIndexed": 0.0,
+        "pctTranslationMarkedBlank": 0.0
       }
 ```
 
