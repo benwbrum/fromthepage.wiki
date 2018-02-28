@@ -48,6 +48,10 @@ second:
     :domain => 'fromthepage.com', # your domain to identify your server when connecting
   }
 
+Test your mail config using:
+RAILS_ENV=production rake fromthepage:check_email_config[youremail@domain.com]
+
+
 ###  Managing Guest Users
 Create a user with the login "guest_user".  All "orphaned" guest user interactions get migrated to this account when the rake task runs to clean up guest user accounts.
 
