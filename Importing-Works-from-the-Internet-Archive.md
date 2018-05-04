@@ -1,6 +1,7 @@
 *FromThePage supports transcribing books hosted on the Internet Archive.  This is a great way to explore documents that have already been digitized, and it's actually easier to set up than uploading scans directly to FromThePage.*
 
 <h2>Option 1: URL-based Imports</h2>
+
 1. Log in as a user who is authorized to own works.
 1. Click the Dashboard link (located next to the login link)
 1. On the left side of the screen, you'll see an area called "Owner Actions".
@@ -10,6 +11,7 @@
 
 <h2>Option 2: Navigate the Internet Archive through FromThePage</h2>
 <h3>Find your institution's collection in Archive.org's OAI repository.</h3>
+
 1. Log in as a user who is authorized to own works.
 1. Click the Dashboard link (located next to the login link)
 1. On the left side of the screen, you'll see an area called "Owner Actions".
@@ -20,6 +22,7 @@
 1. This should redirect you to the dashboard again.  There should now be a link in the owner's section saying "List works to import from *your collection*".  
 
 <h3>Find your work in the Archive.org collection.</h3>
+
 1. Click the "List works to import" link.  This will query Archive.org for the works it has in that OAI set. 
 1. Click the Import button beside one of the field notes.  
 
