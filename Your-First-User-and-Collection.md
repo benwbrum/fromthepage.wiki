@@ -1,4 +1,4 @@
-While developing FromThePage, we've tried to concentrate effort on commonly-done tasks.  As a result, reading documents on FromThePage is trivial and transcribing them is straightforward, but uploading them is challenging and creating a site from scratch is beyond perplexing.  This is a guide to the post-installation process, or what you do after FromThePage is up and running.
+This is a guide to the post-installation process, or what you do after FromThePage is up and running on your own server.
 
 ## Creating an Administrative User Account.
 Sign up for an account under a username which will be used for administrative tasks.
@@ -20,10 +20,6 @@ Sign up for an account under a username which will be used to manipulate works w
 
 As an administrative user, go to the user list on the main dashboard and select the user.  Click the "owner" box and hit save.
 
-Alternatively, you can make your admin a owner when you are in the database
-
-
-    mysql> update users set owner=1 where id=100;
 
 ## Starting a Project
 
