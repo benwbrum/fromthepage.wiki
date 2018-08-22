@@ -40,5 +40,7 @@ IIIF Layers are created for transcripts, translations, and comments.
 
 FromThePage-generated manifests for IIIF imported works are "derivative manifests" -- they use the original canvas IDs, but generate new manifest IDs.  The description contains the ID of the original manifest.
 
+See also the [FromThePage IIIF API](https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations) for how to use our IIIF API to pull transcripts, translations, and notes.
+
 ----------------------
 Funded by a IIIF commissioned implementation grant. 
