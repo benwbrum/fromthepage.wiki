@@ -409,11 +409,17 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
 ## `seeAlso`
 Machine-processable links for this page include page-level representations of texts for consumption into indexing services.
 
+### HTML Transcription
+HTML representation of the page text, including formatting and links to subjects.
+
 ### Verbatim Plaintext
 Verbatim plaintext export of the text for this page.
 
 ### Emended Plaintext
 Emended plaintext export of the text for this page.
+
+### HTML Translation
+HTML representation of the translation text of this page, including formatting and links to subjects.
 
 ### Verbatim Translation Plaintext
 Verbatim plaintext export of the translation text for this page.
