@@ -35,8 +35,10 @@ Table of Contents
       * [canvas](#canvas)
          * [related](#related-1)
       * [seeAlso](#seealso-1)
+         * [HTML Transcription](#html-transcription)
          * [Verbatim Plaintext](#verbatim-plaintext-2)
          * [Emended Plaintext](#emended-plaintext-1)
+         * [HTML Translation](#html-translation)
          * [Verbatim Translation Plaintext](#verbatim-translation-plaintext)
          * [Emended Translation Plaintext](#emended-translation-plaintext)
          * [Plaintext for full-text search](#plaintext-for-full-text-search-1)
@@ -524,12 +526,11 @@ A verbatim plaintext version of the page.  The annotation body represents line b
 ```
 
 ### HTML
-*[Proposed but not implemented]*
-In addition to the plaintext transcript, an HTML export of the page will be added to the transcript annotationList:
+A HTML version of the page transcript, including formatting and hyperlinks
 ```
     {
       "@type": "oa:Annotation",
-      "motivation": "TODO",
+      "motivation": "supplementing",
       "on": "https://fromthepage.com/iiif/99/canvas/4532",
       "resource": {
         "@id": "plaintext_export_for_4532",
@@ -561,7 +562,6 @@ In addition to the plaintext transcript, an HTML export of the page will be adde
       }
     }
 ```
-TODO: Change URLs to absolute, remove tooltips to simplify HTML.  Consider adding stylesheet links.
 
 ### TEI Snippet
 *[Proposed but not implemented]*
