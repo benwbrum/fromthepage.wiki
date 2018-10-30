@@ -19,15 +19,17 @@ Check the Gemfile and confirm that the following gems are included:
 **Note**: capybara-webkit depends on Qt version 5 or above, see: https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit for installation instructions.
  
 Run bundle-install.
- 
-Run the following commands to set up the test database with data:  
-            **RAILS_ENV=test rake db:drop db:create db:migrate**  
-            **RAILS_ENV=test rake db:fixtures:load FIXTURES_PATH=spec/fixtures**
 
-**Important note**: Because of the way we have structured our tests, you will need to run these commands and reset the database prior to running the tests each time.
+    bundle-install
+ 
+Since the app has a lot of items that depend on each other, we use fixtures with our test suite. **The fixtures setup needs to be run _every time_ before we run `rspec`.** Run the following commands to set up the test database with data: 
+ 
+    RAILS_ENV=test rake db:drop db:create db:migrate 
+    RAILS_ENV=test rake db:fixtures:load FIXTURES_PATH=spec/fixtures
 
 To run the tests, run the following command:  
-            **rspec spec/features**
+
+    rspec spec/features
  
 **Please note**: there is a 60 second sleep in one of the tests, to make sure the document upload background process has completed, so make sure to give the tests some time to run. 
 
