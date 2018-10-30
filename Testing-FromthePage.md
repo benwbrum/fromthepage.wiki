@@ -33,4 +33,29 @@ To run the tests, run the following command:
  
 **Please note**: there is a 60 second sleep in one of the tests, to make sure the document upload background process has completed, so make sure to give the tests some time to run. 
 
+## Testing the Mailers
+
+When testing mailers, it is important to keep emails from being sent to customers. We have configuration set up to use [MailCatcher](https://mailcatcher.me/) to help with this. MailCatcher will intercept email sent from your development environment and display them in the browser for you.
+
+![MailCatcher Screenshot](https://cloud.githubusercontent.com/assets/14028/14093249/4100f904-f598-11e5-936b-e6a396f18e39.png)
+
+### Using MailCatcher
+
+1. Install the gem locally on your machine. This gem is not in the project Gemfile because the gem authors recommend only installing it locally. 
+
+```
+gem install mailcatcher
+```
+
+2. Run the MailCatcher server locally on your machine
+
+```
+mailcatcher
+```
+
+3. Go to `Go to http://localhost:1080/` in your browser
+
+4. Send mailers as you normally would, and they'll appear in the browser.
+
+5. When you're finished, exit the server by clicking `Quit` in the browser interface.
 
