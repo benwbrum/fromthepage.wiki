@@ -120,7 +120,10 @@ For more information on this authentication scheme, see the [omniauth-saml gem d
 
 ### ReCAPTCHA
 You can set up recaptcha by signing up for a recaptcha account and putting the values from there into environment variables:
+
 RECAPTCHA_SITE_KEY
+
 RECAPTCHA_SECRET_KEY
+
 and then restarting FromThePage.
 
