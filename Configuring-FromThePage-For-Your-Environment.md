@@ -117,3 +117,10 @@ To enable SAML based authentication:
 
 Note:  we expect a "name" and an "email" value to be returned by the SAML server.  See the `from_omniauth` method in app/models/user.rb.
 For more information on this authentication scheme, see the [omniauth-saml gem documentation](https://github.com/omniauth/omniauth-saml).
+
+### ReCAPTCHA
+You can set up recaptcha by signing up for a recaptcha account and putting the values from there into environment variables:
+RECAPTCHA_SITE_KEY
+RECAPTCHA_SECRET_KEY
+and then restarting FromThePage.
+
