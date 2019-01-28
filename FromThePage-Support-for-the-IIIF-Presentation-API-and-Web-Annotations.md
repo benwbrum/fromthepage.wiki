@@ -477,7 +477,8 @@ Valid status flags are
 * *`unedited`*: No user has transcribed, corrected or translated this page.  Work on the page has not yet started, so the page is not "finished".
 * *`markedBlank`*: A user has looked at the page and decided that there is nothing to transcribe/translate/correct on it.  The page is likely "finished".
 * *`hasTranscript`*: The page contains text.  For manuscript transcription projects, this implies that a user has at least partially transcribed this page, so the page may be "finished" `needsReview` is not set and projects do not require subject tags.  For OCR correction projects, the text present may be raw OCR, so `unedited` should be consulted for determining whether the page is "finished".
-* *`hasTranslation`*: A translation of the page text has been created by users.  For translation projects, this may indicate that the page is "finished",  modulo `needsReview`.
+* *`hasTranslation`*: A translation of the page text has been created by users.  For translation projects, this may indicate that the page is "finished",  modulo `translationNeedsReview`.
+* *`translationNeedsReview`*: The translation of the page has been flagged as needing review.
 * *`hasSubjectTags`*: Subjects within the page text have been tagged, creating index entries.  For more extensive editing projects, this flag indicates that the page is "finished", modulo `needsReview`.
 
 ```js
