@@ -53,6 +53,9 @@ Test your mail config using:
 
 
 ###  Managing Guest Users
+To disable guest user transcriptions, add
+`GUEST_TRANSCRIPTION_ENABLED = false`
+to the 01fromthepage.rb initializer
 
 Create a user with the login "guest_user".  All "orphaned" guest user interactions get migrated to this account when the rake task runs to clean up guest user accounts.
 
@@ -67,6 +70,7 @@ If you want to extend the number of "saves" a guest user can do, you'll need to 
 
 Change the email address for sending system emails.  
 Add the admin email who should get emails.  The primary stakeholder is the right person to use here.
+If you would like to disable guest user transcriptions, add `GUEST_TRANSCRIPTION_ENABLED = false` 
 
 ###  cron jobs to be run for email reporting
 
