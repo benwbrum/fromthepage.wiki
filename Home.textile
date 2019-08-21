@@ -18,7 +18,7 @@ FromThePage is currently issued under the Affero GPL.  This license remains cont
 
 h2. Platform
 
-FromThePage has been run successfully under both Linux and Windows.  It currently requires Ruby on Rails version 2.3.5 and the RMagick, hpricot, will_paginate, and OAI gems.  
+FromThePage has been run successfully under both Linux and Windows.  It currently requires Ruby on Rails version 4.2.1 and the RMagick, hpricot, will_paginate, and OAI gems.  
 
 h2. Installation
 
