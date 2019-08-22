@@ -115,12 +115,31 @@ For more information on this authentication schema, see the [omniauth-google-oau
 
 To enable SAML based authentication:
 1)  Edit config/initializers/01fromthepage.rb and set `ENABLE_SAML = true`
-2)  Set the following fields in config/initializers/01fromthepage.rb to match your environment
-    1. `IDP_SSO_TARGET_URL = 'your.saml.url'`
-    1. `IDP_CERT = ENV['IDP_CERT']`
+2)  Set the following fields in config/initializers/devise.rb:
+```if ENABLE_SAML then
 
-Note:  we expect a "name" and an "email" value to be returned by the SAML server.  See the `from_omniauth` method in app/models/user.rb.
-For more information on this authentication scheme, see the [omniauth-saml gem documentation](https://github.com/omniauth/omniauth-saml).
+    Devise.setup do |config|
+
+      config.omniauth :saml,
+
+        issuer: 'https://yourdomain/users/auth/saml/metadata',
+
+        idp_cert: ENV['IDP_CERT'],
+
+        idp_sso_target_url: 'https://yourdomain/idp/profile/SAML2/Redirect/SSO',
+
+        attribute_statements: { email: ['urn:oid:0.9.2342.19200300.100.1.3'], name: ['urn:oid:2.16.840.1.113730.3.1.241'] }
+
+    end
+```
+
+Note:  You will need to match "name" and "email" to the values returned by the SAML server.  For details see the [omniauth-saml gem documentation](https://github.com/omniauth/omniauth-saml#options).
+
+After configuring your single sign on, we strongly recommend you modify your landing page to say "LOG IN HERE" by 
+* going to: https://yourserver/page_block/list (as admin)
+* Edit "Splash Page Left Block" with:
+
+`<h2><a href="/users/auth/saml"><b>Log in with your INSTITUTION ID</b></a></h2>`
 
 ### ReCAPTCHA
 You can set up recaptcha by signing up for a recaptcha account and putting the values from there into environment variables:
