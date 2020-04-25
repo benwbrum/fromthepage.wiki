@@ -11,7 +11,7 @@ Query OK, 0 rows affected (0.00 sec)
 MariaDB [(none)]> set password for rails = PASSWORD('rails');
 Query OK, 0 rows affected (0.00 sec)
 
-MariaDB [(none)]> create database fromthepage_development character_set='utf8' collate='utf8_general_ci';
+MariaDB [(none)]> create database fromthepage_development character set='utf8' collate='utf8_general_ci';
 
 Query OK, 1 row affected (0.00 sec)
 
