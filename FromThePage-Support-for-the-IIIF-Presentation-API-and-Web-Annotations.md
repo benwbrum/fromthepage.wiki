@@ -60,9 +60,9 @@ Since most IIIF clients only work with IIIF manifests (rather than other present
 ## `iiif/contributions`: User Contribution API
 The `iiif/contributions` API allows content providers to find all user-created contributions relating to their content on a FromThePage site.  This can be used by a single institution to integrate crowdsourcing output with its digital library systems, or by multiple institutions to poll FromThePage servers for researcher-driven projects using their content.
 
-Usage: _{FromThePage Server}_`/iiif/contributions/`_{domain}_/_start date_/_end_date_/
+Usage: _{FromThePage Server}_`/iiif/contributions/`_{domain or user slug}_/_start date_/_end_date_/
 
-* `domain` may be any string like `data.ucd.ie` or `stanford.edu` corresponding to the domain of the imported manifest URI.
+* `domain or user slug` may be a slug for a project owner user account or a string like `data.ucd.ie` or `stanford.edu` corresponding to the domain of the imported manifest URI.
 * `start date` is an ISO8601 date/time representing the _terminus a quo_ -- the beginning of a time window for user activity.  Works which were transcribed, translated, or indexed before this time will not be returned by this query.  This parameter is optional, but must be specified if an `end date` parameter is specified.
 * `end date` is an ISO8601 date/time representing the _terminus ad quem_ -- the end of a time window for user activity.  Only works which had user activity between the start date and end date of the window will be returned by this query.  This parameter is optional.
 
@@ -103,6 +103,10 @@ Each manifest listed in the sub-collection document includes the standard label/
 
 In addition, the manifest includes a `metadata` block containing the `dc:source` field pointing to an originating manifest, if that work was imported into FromThePage by from a IIIF manifest.  Manifests also include a `service` block containing the transcription status of the work.
 
+## User Collections
+The top-level collection for each project owner user account is accessible at `{protocol}://{hostname/iiif/collections`_{user slug}_
+
+Each IIIF sub-collection represents a FromThePage Collection or Document Set owned by the user with that slug.
 
 # IIIF Manifests
 FromThePage generates a IIIF manifest for each work that is publicly visible.  If the work was imported from a content provider's IIIF manifest, the manifest FromThePage serves is a derivative manifest with a new `@id`.
