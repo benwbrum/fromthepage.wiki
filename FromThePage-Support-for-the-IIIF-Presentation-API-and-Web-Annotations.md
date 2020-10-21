@@ -8,6 +8,7 @@ Table of Contents
    * [IIIF Collections](#iiif-collections)
       * [Top-level Collection](#top-level-collection)
       * [Sub-collections](#sub-collections)
+      * [User Collection](#user-collections)
    * [IIIF Manifests](#iiif-manifests)
       * [@id](#id)
       * [label](#label)
