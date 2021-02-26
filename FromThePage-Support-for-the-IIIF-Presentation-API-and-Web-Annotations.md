@@ -31,7 +31,6 @@ Table of Contents
          * [Plaintext for full-text search](#plaintext-for-full-text-search)
          * [XHTML](#xhtml-1)
          * [TEI-XML](#tei-xml-1)
-         * [Subject CSV](#subject-csv)
       * [service](#service)
       * [canvas](#canvas)
          * [related](#related-1)
@@ -284,17 +283,6 @@ The existing TEI-XML export of the work will be accessible at this link.  Like V
          "format": "application/tei+xml",
          "profile": "https://tools.ietf.org/html/rfc6129",
          "label": "TEI XML"
-      },
-```
-
-### Subject CSV
-The existing CSV export of subjects mentioned within the work.
-```
-      {
-         "@id": "https://fromthepage.com/export/csv?work_id=11",
-         "format": "application/csv",
-         "profile": "https://github.com/benwbrum/fromthepage/wiki/IIIF-Export-CSV-Subjects",
-         "label": "CSV export of all subjects tagged within the work"
       },
 ```
 
