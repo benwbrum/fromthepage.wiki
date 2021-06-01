@@ -26,6 +26,10 @@ h3. Install Ruby, rubygems, Apache, ImageMagick and MySQL
 
 These should be fairly standard unless you're using Fedora, in which case see [[Installing Rails on Fedora 13]].  Most hosting providers (like hostingrails.com) will have these installed already.
 
+Install pandoc 2.13 or later.  
+
+sudo apt-get install texlive-generic-extra texlive-math-extra
+
 h3. Install required gems
 
 ```console
