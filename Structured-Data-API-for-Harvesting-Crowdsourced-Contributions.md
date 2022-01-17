@@ -17,6 +17,36 @@ Exposing this data helps institutions evaluate quality and make the data usable,
 
 ## Structured Data Endpoint Response
 
+The response contains the following elements:
+### Contributors
+The `contributors` stanza contains an unordered array of users who have made substantial edits to the data (including edits and transcriptions but excluding approvals or notes).  Each user element will contain a `user_name` containing the pseudonym displayed on the system.  User elements may contain `real_name` and `orcid` elements for contributor credit if those have been provided by the user.
+
+### Configuration
+The `configuration` stanza of the response represents the project configuration as an array of field configurations.  Each field configuration element contains
+* `label` The label for the field presented to contributors
+* `row` The row on the data entry form on which this field should appear
+* `position` The position within the row on which this field should appear
+* `page` (optional) For multi-page forms, the page on which this row/field should appear
+* `input_type` The type of the field input; input types supported (as of 2022-01-17) include `"text", "select", "date", "textarea", "description", "instruction", "spreadsheet","multiselect"`
+  * Fields of input type `select` or `multiselect` may contain an element `options` containing an array of possible options for user selection.  (Note that users may override the option list in some cases.) 
+  * Fields configured as spreadsheets will contain an additional stanza `spreadsheet_columns`, an array of `label`, `input_type`, `position` and optional `options` elements, defining how each spreadsheet column is configured.
+
+### Data
+The `data` stanza of the response contains the actual data contributed by the users who have edited this page.  
+
+### Notes
+The `notes` stanza embeds any notes left on by users creating the data.
+
+### On
+The `on` stanza indicates the canvas or manifest corresponding to the page or work the data was created from.  Canvas stanzas will contain a `within` element with the `@id` of the manifest containing the canvas.
+
+### Other Elements
+The the `context`, `profile`, `label` and `@id` elements work as normal in IIIF-based APIs
+
+
+### On
+The `
+
 ```json
 {
    "contributors":[
