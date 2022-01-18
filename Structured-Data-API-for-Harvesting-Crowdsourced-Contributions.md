@@ -44,14 +44,21 @@ The `on` stanza indicates the canvas or manifest corresponding to the page or wo
 The the `context`, `profile`, `label` and `@id` elements work as normal in IIIF-based APIs
 
 
-### On
-The `
+### Example
+TODO: embed screenshot or image
 
 ```json
 {
    "contributors":[
       {
+         "user_name":"Guest User"
+      },
+      {
          "user_name":"geni"
+      },
+      {
+         "user_name":"29445",
+         "real_name":"Tom York"
       }
    ],
    "configuration":[
@@ -148,22 +155,22 @@ The `
       {
          "row":1,
          "label":"Last Name",
-         "value":"Gilbert"
+         "value":"Gilb"
       },
       {
          "row":1,
          "label":"First Name",
-         "value":"Clifford"
+         "value":"Edward"
       },
       {
          "row":1,
          "label":"Middle Name",
-         "value":"O"
+         "value":""
       },
       {
          "row":1,
          "label":"Serial Number",
-         "value":"782884"
+         "value":"2010916"
       },
       {
          "row":1,
@@ -178,27 +185,27 @@ The `
       {
          "row":1,
          "label":"Town or City of Residence",
-         "value":"Peru, Indiana"
+         "value":"Fort Wayne"
       },
       {
          "row":1,
          "label":"County of Residence",
-         "value":""
+         "value":"Allen"
       },
       {
          "row":1,
          "label":"Place of Birth",
-         "value":"Peru, Indiana"
+         "value":"Connersville, Indiana"
       },
       {
          "row":1,
          "label":"Date of Birth",
-         "value":""
+         "value":"09/22/1886"
       },
       {
          "row":1,
          "label":"Age",
-         "value":"23 8/12"
+         "value":""
       },
       {
          "row":1,
@@ -206,14 +213,39 @@ The `
          "value":"no"
       }
    ],
-   "notes":null,
    "on":{
       "@type":"sc:Canvas",
-      "@id":"http://localhost:3000/iiif/52679/canvas/1742382",
+      "@id":"http://localhost:3000/iiif/52679/canvas/1742373",
       "within":"http://localhost:3000/iiif/52679/manifest"
    },
-   "@id":"http://localhost:3000/iiif/52679/structured/1742382",
-   "label":"Structured data (field-based or spreadsheet transcriptions) for canvas"
+   "@id":"http://localhost:3000/iiif/52679/structured/1742373",
+   "label":"Structured data (field-based or spreadsheet transcriptions) for canvas",
+   "page_status":{
+      "@context":"http://www.fromthepage.org/jsonld/1/context.json",
+      "@id":"http://localhost:3000/iiif/52679/1742373/status",
+      "label":"Page Status",
+      "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service-1",
+      "pageStatus":[
+         "hasTranscript"
+      ]
+   },
+   "work_status":{
+      "@context":"http://www.fromthepage.org/jsonld/1/context.json",
+      "@id":"http://localhost:3000/iiif/52679/status",
+      "label":"Work Status",
+      "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service",
+      "pctComplete":100.0,
+      "pctTranscribed":100.0,
+      "pctOcrCorrected":0.0,
+      "pctIndexed":0,
+      "pctMarkedBlank":0,
+      "pctNeedsReview":0,
+      "pctTranslationComplete":0,
+      "pctTranslated":0,
+      "pctTranslationNeedsReview":0,
+      "pctTranslationIndexed":0,
+      "pctTranslationMarkedBlank":0
+   }
 }
 ```
 
