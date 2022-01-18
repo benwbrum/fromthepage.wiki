@@ -45,20 +45,15 @@ The the `context`, `profile`, `label` and `@id` elements work as normal in IIIF-
 
 
 ### Example
-TODO: embed screenshot or image
+
+![Example image](https://fromthepage.com/image-service/1742382/full/full/0/default.jpg)
+The above image was transcribed as part of the Indiana WWI Service Cards project, producing the following data:
 
 ```json
 {
    "contributors":[
       {
-         "user_name":"Guest User"
-      },
-      {
          "user_name":"geni"
-      },
-      {
-         "user_name":"29445",
-         "real_name":"Tom York"
       }
    ],
    "configuration":[
@@ -155,22 +150,22 @@ TODO: embed screenshot or image
       {
          "row":1,
          "label":"Last Name",
-         "value":"Gilb"
+         "value":"Gilbert"
       },
       {
          "row":1,
          "label":"First Name",
-         "value":"Edward"
+         "value":"Clifford"
       },
       {
          "row":1,
          "label":"Middle Name",
-         "value":""
+         "value":"O"
       },
       {
          "row":1,
          "label":"Serial Number",
-         "value":"2010916"
+         "value":"782884"
       },
       {
          "row":1,
@@ -185,27 +180,27 @@ TODO: embed screenshot or image
       {
          "row":1,
          "label":"Town or City of Residence",
-         "value":"Fort Wayne"
+         "value":"Peru, Indiana"
       },
       {
          "row":1,
          "label":"County of Residence",
-         "value":"Allen"
+         "value":""
       },
       {
          "row":1,
          "label":"Place of Birth",
-         "value":"Connersville, Indiana"
+         "value":"Peru, Indiana"
       },
       {
          "row":1,
          "label":"Date of Birth",
-         "value":"09/22/1886"
+         "value":""
       },
       {
          "row":1,
          "label":"Age",
-         "value":""
+         "value":"23 8/12"
       },
       {
          "row":1,
@@ -215,14 +210,15 @@ TODO: embed screenshot or image
    ],
    "on":{
       "@type":"sc:Canvas",
-      "@id":"http://localhost:3000/iiif/52679/canvas/1742373",
+      "@id":"http://localhost:3000/iiif/52679/canvas/1742382",
       "within":"http://localhost:3000/iiif/52679/manifest"
    },
-   "@id":"http://localhost:3000/iiif/52679/structured/1742373",
+   "@id":"http://localhost:3000/iiif/52679/structured/1742382",
    "label":"Structured data (field-based or spreadsheet transcriptions) for canvas",
+   "notes":"http://localhost:3000/iiif/1742382/list/notes",
    "page_status":{
       "@context":"http://www.fromthepage.org/jsonld/1/context.json",
-      "@id":"http://localhost:3000/iiif/52679/1742373/status",
+      "@id":"http://localhost:3000/iiif/52679/1742382/status",
       "label":"Page Status",
       "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service-1",
       "pageStatus":[
