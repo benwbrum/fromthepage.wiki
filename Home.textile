@@ -18,24 +18,31 @@ FromThePage is currently issued under the Affero GPL.  This license remains cont
 
 h2. Platform
 
-FromThePage has been run successfully under both Linux and Windows.  It currently requires Ruby on Rails version 4.2.1 and the RMagick, hpricot, will_paginate, and OAI gems.  
+We recommend you run FromThePage on a Linux operating system.  It currently requires Ruby on Rails version 4.2.1 and the RMagick, hpricot, will_paginate, and OAI gems.  
 
 h2. Installation
 
-h3. Install Ruby, rubygems, Apache, ImageMagick and MySQL
+h3. Install required packages & gems
 
-These should be fairly standard unless you're using Fedora, in which case see [[Installing Rails on Fedora 13]].  Most hosting providers (like hostingrails.com) will have these installed already.
+Install Ruby, RubyGems, Bundler, ImageMagick, MySQL and Git
 
 Install pandoc 2.13 or later.  
 
 sudo apt-get install texlive-generic-extra texlive-math-extra
 
-h3. Install required gems
+Install Graphviz
+
+    apt-get install graphviz (or see the graphviz documentation at http://www.graphviz.org/)
 
 ```console
 gem install hpricot oai will_paginate rmagick
 gem install -v 2.3.5 rails
 ```
+
+If you wish to use latex formulas in your transcriptions, you'll need to install "pdflatex" and "pdfcrop".
+You can usually install them by typing:
+sudo apt-get install texlive-latex-base texlive-extra-utils
+
 
 h3. Configure MySQL
 
@@ -43,11 +50,33 @@ Create a database and user account for FromThePage to use.
 
 h3. Install FromThePage
 
-First install git.
-Then ```git clone git://github.com/benwbrum/fromthepage.git```
-Next, point the DocumentRoot of your webserver to the public subdirectory of the FromThePage installation you just checked out.  
-Then update the ```config/database.yml``` file to point to the MySQL user account and database you created above.
-Finally, run ```rake db:migrate``` to load the schema definition into the database account.
+
+Clone the repository
+
+    git clone git://github.com/benwbrum/fromthepage.git
+
+Install required gems
+
+    bundle install
+
+
+Configure MySQL
+
+Create a database and user account for FromThePage to use.
+
+Then update the config/database.yml file to point to the MySQL user account and database you created above.
+
+Run
+    rake db:migrate
+to load the schema definition into the database account.
+
+Modify the configuration parameters in config/initializers/01fromthepage.rb.
+
+Modify the config/environments/production.rb (or development.rb) file to configure your mailer.  (Search for "action_mailer".)
+
+Finally, start the application
+
+    rails server
 
 h3.  Docker
 
