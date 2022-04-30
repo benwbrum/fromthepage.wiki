@@ -946,38 +946,142 @@ Example AnnotationList: https://exist.scta.info/exist/apps/scta-app/folio-annota
 AnnotationList is by line, and contains the text contents rather than referencing them.
 
 
-## Provider
+## BSB
 
-Sample manifest: https://iiif.europeana.eu/presentation/9200396/BibliographicResource_3000118436165/manifest
+Sample manifest: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11558331/manifest 
 Presentation standard: 2
 
 ### References within manifest
-Manifests link to text by using annotations referenced by `otherContent` elements
+Manifests link to text by using hocr referenced by `seeAlso` elements
 
 ```json
+{
+   "@id":"https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11558331/canvas/17",
+   "@type":"sc:Canvas",
+   "label":"7 (0017)",
+   "images":[
+      {
+         "@type":"oa:Annotation",
+         "motivation":"sc:painting",
+         "resource":{
+            "@id":"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11558331_00017/full/full/0/default.jpg",
+            "@type":"dctypes:Image",
+            "service":{
+               "@context":"http://iiif.io/api/image/2/context.json",
+               "@id":"https://api.digitale-sammlungen.de/iiif/image/v2/bsb11558331_00017",
+               "profile":"http://iiif.io/api/image/2/level2.json",
+               "protocol":"http://iiif.io/api/image"
+            },
+            "format":"image/jpeg",
+            "width":2158,
+            "height":3032
+         },
+         "on":"https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11558331/canvas/17"
+      }
+   ],
+   "width":2158,
+   "height":3032,
+   "seeAlso":{
+      "@id":"https://api.digitale-sammlungen.de/ocr/bsb11558331/17",
+      "profile":"http://kba.cloud/hocr-spec/1.2/"
+   }
+}
 ```
 
 #### Analysis
-All canvases contain an `otherContent` element; some links return 404 codes (presumably for canvases containing no text).
+All canvases contain a `seeAlso` element pointing to HOCR text, profile element defining what kind of text will be found.
 
 
 
-### AnnotationList contents
+### HOCR contents
 #### Example
-Example AnnotationList: 
+Example HOCR: https://api.digitale-sammlungen.de/ocr/bsb11558331/7 
 
-```json
+```xml
+<html
+	xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>bsb11558331_00007</title>
+		<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+		<meta name="ocr-capabilities"
+          content="ocr_line ocr_page ocr_par ocrp_lang ocrx_block ocrx_word x_source x_wconf"/>
+	</head>
+	<body>
+		<div class='ocr_page' title='bbox 0 0 2112 3027;x_wconf 95;ppageno 7;x_source bsb11558331_00007;ocrp_lang de'>
+			<div class='ocrx_block' title='bbox 884 613 1160 672;x_wconf 91'>
+				<p class='ocr_par' title='bbox 884 613 1160 672;x_wconf 91' style='font-size:13pt;font-family:"Times";font-style:normal'>
+					<span class='ocr_line' title='bbox 884 614 1160 671;x_wconf 89'>
+						<span class='ocrx_word' title='bbox 884 614 900 670;x_wconf 99'>I</span>
+						<span class='ocrx_word' title='bbox 928 614 944 670;x_wconf 97'>n</span>
+						<span class='ocrx_word' title='bbox 976 614 1010 670;x_wconf 98'>h</span>
+						<span class='ocrx_word' title='bbox 1032 614 1146 671;x_wconf 96'>alt</span>
+						<span class='ocrx_word' title='bbox 1150 615 1160 671;x_wconf 58'>.</span>
+					</span>
+				</p>
+			</div>
+			<div class='ocrx_block' title='bbox 924 824 985 847;x_wconf 99'>
+				<p class='ocr_par' title='bbox 924 824 985 847;x_wconf 99' style='font-size:6pt;font-family:"Times";font-style:bold'>
+					<span class='ocr_line' title='bbox 924 824 985 847;x_wconf 100'>
+						<span class='ocrx_word' title='bbox 924 824 985 847;x_wconf 100'>Seite</span>
+					</span>
+				</p>
+			</div>
+			<div class='ocrx_block' title='bbox 1778 824 1840 847;x_wconf 99'>
+				<p class='ocr_par' title='bbox 1778 824 1840 847;x_wconf 99' style='font-size:6pt;font-family:"Times";font-style:bold'>
+					<span class='ocr_line' title='bbox 1778 824 1840 847;x_wconf 100'>
+						<span class='ocrx_word' title='bbox 1778 824 1840 847;x_wconf 100'>Seite</span>
+					</span>
+				</p>
+			</div>
+			<div class='ocrx_block' title='bbox 1492 1128 1497 1134;x_wconf 30'>
+				<p class='ocr_par' title='bbox 1492 1128 1497 1134;x_wconf 30' style='font-size:1pt;font-family:"Times";font-style:bold'>
+					<span class='ocr_line' title='bbox 1492 1128 1497 1134;x_wconf 30'>
+						<span class='ocrx_word' title='bbox 1492 1128 1497 1134;x_wconf 30'>.</span>
+					</span>
+				</p>
+			</div>
+			<div class='ocrx_block' title='bbox 746 1523 752 1536;x_wconf 10'>
+				<p class='ocr_par' title='bbox 746 1523 752 1536;x_wconf 10' style='font-size:3pt;font-family:"Times";font-style:bold'>
+					<span class='ocr_line' title='bbox 746 1523 752 1536;x_wconf 10'>
+						<span class='ocrx_word' title='bbox 746 1523 752 1536;x_wconf 10'>&gt;</span>
+					</span>
+				</p>
+			</div>
+			<div class='ocrx_block' title='bbox 184 855 989 2865;x_wconf 96'>
+				<p class='ocr_par' title='bbox 184 855 913 934;x_wconf 96' style='font-size:10pt;font-family:"Times";font-style:normal'>
+					<span class='ocr_line' title='bbox 184 855 913 897;x_wconf 98'>
+						<span class='ocrx_word' title='bbox 184 855 214 897;x_wconf 99'>F.</span>
+						<span class='ocrx_word' title='bbox 228 855 420 897;x_wconf 100'>Beyschlag</span>
+						<span class='ocrx_word' title='bbox 422 855 433 897;x_wconf 99'>:</span>
+						<span class='ocrx_word' title='bbox 448 855 500 897;x_wconf 99'>Die</span>
+						<span class='ocrx_word' title='bbox 518 855 723 897;x_wconf 94'>internationale</span>
+						<span class='ocrx_word' title='bbox 743 855 913 897;x_wconf 100'>geologische</span>
+					</span>
+					<span class='ocr_line' title='bbox 236 890 690 934;x_wconf 91'>
+						<span class='ocrx_word' title='bbox 236 890 320 931;x_wconf 100'>Karte</span>
+						<span class='ocrx_word' title='bbox 336 890 392 932;x_wconf 100'>von</span>
+						<span class='ocrx_word' title='bbox 399 891 522 932;x_wconf 100'>Europa</span>
+						<span class='ocrx_word' title='bbox 541 892 549 933;x_wconf 99'>(</span>
+						<span class='ocrx_word' title='bbox 555 892 602 933;x_wconf 100'>Fig</span>
+						<span class='ocrx_word' title='bbox 605 892 609 933;x_wconf 100'>.</span>
+						<span class='ocrx_word' title='bbox 625 892 637 933;x_wconf 99'>1</span>
+						<span class='ocrx_word' title='bbox 641 892 652 933;x_wconf 100'>)</span>
+						<span class='ocrx_word' title='bbox 679 893 690 934;x_wconf 28'>.</span>
+					</span>
+				</p>
+...
+			<div class='ocrx_block' title='bbox 856 2425 987 2469;x_wconf 97'>
+				<p class='ocr_par' title='bbox 856 2425 987 2469;x_wconf 97' style='font-size:9pt;font-family:"Times";font-style:normal'>
+					<span class='ocr_line' title='bbox 856 2425 987 2469;x_wconf 97'>
+						<span class='ocrx_word' title='bbox 856 2429 908 2469;x_wconf 99'>145</span>
+						<span class='ocrx_word' title='bbox 907 2429 915 2466;x_wconf 97'>,</span>
+						<span class='ocrx_word' title='bbox 934 2425 987 2465;x_wconf 97'>479</span>
+					</span>
+				</p>
+			</div>
+		</div>
+	</body>
+</html>
 ```
 #### Analysis
-
-
-### Text Contents
-#### Examples
-
-Example: 
-```json
-
-```
-#### Analysis
-
-
+HOCR is pretty typical, laying out the text using HTML elements, and containing bounding box information in attributes.
