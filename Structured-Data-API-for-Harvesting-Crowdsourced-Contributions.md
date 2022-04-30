@@ -159,6 +159,114 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 ## Structured Data Configuration Response
 
+```json
+{
+   "@id":"http://localhost:3000/iiif/246/structured/config/page",
+   "label":"Transcription field configuration for Indiana World War I Service Record Cards",
+   "config":[
+      {
+         "label":"Last Name",
+         "input_type":"text",
+         "position":1,
+         "line":1,
+         "@id":"http://localhost:3000/iiif/structured/config/field/460"
+      },
+      {
+         "label":"First Name",
+         "input_type":"text",
+         "position":2,
+         "line":1,
+         "@id":"http://localhost:3000/iiif/structured/config/field/461"
+      },
+      {
+         "label":"Middle Name",
+         "input_type":"text",
+         "position":3,
+         "line":1,
+         "@id":"http://localhost:3000/iiif/structured/config/field/462"
+      },
+      {
+         "label":"Serial Number",
+         "input_type":"text",
+         "position":4,
+         "line":2,
+         "@id":"http://localhost:3000/iiif/structured/config/field/463"
+      },
+      {
+         "label":"Race",
+         "input_type":"select",
+         "position":5,
+         "line":2,
+         "@id":"http://localhost:3000/iiif/structured/config/field/466",
+         "options":[
+            "Caucasian",
+            "African American",
+            "Other",
+            "Not Given"
+         ]
+      },
+      {
+         "label":"Town or City of Residence",
+         "input_type":"text",
+         "position":7,
+         "line":3,
+         "@id":"http://localhost:3000/iiif/structured/config/field/467"
+      },
+      {
+         "label":"Place of Birth",
+         "input_type":"text",
+         "position":9,
+         "line":4,
+         "@id":"http://localhost:3000/iiif/structured/config/field/468"
+      },
+      {
+         "label":"Date of Birth",
+         "input_type":"text",
+         "position":10,
+         "line":4,
+         "@id":"http://localhost:3000/iiif/structured/config/field/469"
+      },
+      {
+         "label":"Age",
+         "input_type":"text",
+         "position":11,
+         "line":4,
+         "@id":"http://localhost:3000/iiif/structured/config/field/470"
+      },
+      {
+         "label":"Branch",
+         "input_type":"select",
+         "position":6,
+         "line":2,
+         "@id":"http://localhost:3000/iiif/structured/config/field/471",
+         "options":[
+            "Army or Marines",
+            "Navy",
+            "Coast Guard",
+            "Nurse"
+         ]
+      },
+      {
+         "label":"Is this card a reverse side? (Indicated by \"-B\")",
+         "input_type":"select",
+         "position":12,
+         "line":5,
+         "@id":"http://localhost:3000/iiif/structured/config/field/472",
+         "options":[
+            "no",
+            "yes"
+         ]
+      },
+      {
+         "label":"County of Residence",
+         "input_type":"text",
+         "position":8,
+         "line":3,
+         "@id":"http://localhost:3000/iiif/structured/config/field/473"
+      }
+   ],
+   "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-configuration-response"
+}
 
 
 ## Structured Data Field Configuration Response
