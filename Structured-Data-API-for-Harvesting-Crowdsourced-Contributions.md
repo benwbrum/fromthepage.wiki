@@ -272,6 +272,8 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 ## Structured Data Field Configuration Response
 
+## Structured Data Spreadsheet Column Configuration Response
+
 
 
 ## Structured Data Endpoint Reference
