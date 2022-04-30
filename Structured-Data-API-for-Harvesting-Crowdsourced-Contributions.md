@@ -119,6 +119,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
       }
    ],
    "config":"http://localhost:3000/iiif/246/structured/config/page",
+   "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-response",
    "on":{
       "@type":"sc:Canvas",
       "@id":"http://localhost:3000/iiif/52679/canvas/1742382",
@@ -169,6 +170,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":1,
          "line":1,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/460"
       },
       {
@@ -176,6 +178,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":2,
          "line":1,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/461"
       },
       {
@@ -183,6 +186,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":3,
          "line":1,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/462"
       },
       {
@@ -190,6 +194,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":4,
          "line":2,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/463"
       },
       {
@@ -197,6 +202,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"select",
          "position":5,
          "line":2,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/466",
          "options":[
             "Caucasian",
@@ -210,6 +216,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":7,
          "line":3,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/467"
       },
       {
@@ -217,6 +224,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":9,
          "line":4,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/468"
       },
       {
@@ -224,6 +232,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":10,
          "line":4,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/469"
       },
       {
@@ -231,6 +240,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":11,
          "line":4,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/470"
       },
       {
@@ -238,6 +248,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"select",
          "position":6,
          "line":2,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/471",
          "options":[
             "Army or Marines",
@@ -251,6 +262,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"select",
          "position":12,
          "line":5,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/472",
          "options":[
             "no",
@@ -262,6 +274,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "input_type":"text",
          "position":8,
          "line":3,
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
          "@id":"http://localhost:3000/iiif/structured/config/field/473"
       }
    ],
@@ -271,6 +284,24 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 
 ## Structured Data Field Configuration Response
+```json
+{
+   "label":"Branch",
+   "input_type":"select",
+   "position":6,
+   "line":2,
+   "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-field-configuration-response",
+   "@id":"http://localhost:3000/iiif/structured/config/field/471",
+   "options":[
+      "Army or Marines",
+      "Navy",
+      "Coast Guard",
+      "Nurse"
+   ],
+   "within":"http://localhost:3000/iiif/246/structured/config/page"
+}
+```
+
 
 ## Structured Data Spreadsheet Column Configuration Response
 
