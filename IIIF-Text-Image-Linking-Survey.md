@@ -1085,3 +1085,132 @@ Example HOCR: https://api.digitale-sammlungen.de/ocr/bsb11558331/7
 ```
 #### Analysis
 HOCR is pretty typical, laying out the text using HTML elements, and containing bounding box information in attributes.
+
+
+## FromThePage
+
+### References Within Manifest
+#### Example
+Sample manifest: https://fromthepage.com/iiif/12/manifest
+Presentation API Version: 2
+
+```json
+{
+   "@id":"https://fromthepage.com/iiif/12/canvas/1871",
+   "@type":"sc:Canvas",
+   "label":"Letter Front",
+   "width":2400,
+   "height":3446,
+   "images":[
+      {
+         "@id":"https://fromthepage.com/image-service/1871",
+         "@type":"oa:Annotation",
+         "motivation":"sc:painting",
+         "resource":{
+            "@id":"https://fromthepage.com/image-service/1871/full/full/0/default.jpg",
+            "@type":"dctypes:Image",
+            "format":"image/jpeg",
+            "width":2400,
+            "height":3446,
+            "service":{
+               "@context":"https://iiif.io/api/image/2/context.json",
+               "@id":"https://fromthepage.com/image-service/1871",
+               "profile":"https://iiif.io/api/image/2/level1.json"
+            }
+         },
+         "on":"https://fromthepage.com/iiif/12/canvas/1871"
+      }
+   ],
+   "related":[
+      {
+         "label":"Read this page",
+         "format":"text/html",
+         "@id":"https://fromthepage.com/display/display_page?page_id=1871"
+      },
+      {
+         "label":"Transcribe this page",
+         "format":"text/html",
+         "@id":"https://fromthepage.com/transcribe/display_page?page_id=1871"
+      }
+   ],
+   "seeAlso":[
+      {
+         "label":"HTML Transcription",
+         "format":"text/html",
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#html-transcription",
+         "@id":"https://fromthepage.com/benwbrum/east-civil-war-letters/shemi-watson-to-mary-farthing-shackleford-watson/annotation/1871/html/transcription"
+      },
+      {
+         "label":"Searchable Plaintext",
+         "format":"text/plain",
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#plaintext-for-full-text-search-1",
+         "@id":"https://fromthepage.com/iiif/12/export/1871/plaintext/searchable"
+      },
+      {
+         "label":"Verbatim Plaintext",
+         "format":"text/plain",
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#verbatim-plaintext-2",
+         "@id":"https://fromthepage.com/iiif/12/export/1871/plaintext/verbatim"
+      },
+      {
+         "label":"Emended Plaintext",
+         "format":"text/plain",
+         "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#emended-plaintext-1",
+         "@id":"https://fromthepage.com/iiif/12/export/1871/plaintext/emended"
+      }
+   ],
+   "service":{
+      "@context":"http://www.fromthepage.org/jsonld/1/context.json",
+      "@id":"https://fromthepage.com/iiif/12/1871/status",
+      "label":"Page Status",
+      "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service-1",
+      "pageStatus":[
+         "hasTranscript"
+      ]
+   },
+   "otherContent":[
+      {
+         "@id":"https://fromthepage.com/iiif/1871/list/transcription",
+         "@type":"sc:AnnotationList",
+         "label":"Transcription"
+      }
+   ]
+}
+
+```
+#### Analysis
+
+### AnnotationList Contents
+
+#### Example
+```json
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://fromthepage.com/iiif/1871/list/transcription",
+  "@type": "sc:AnnotationList",
+  "resources": [
+    {
+      "@type": "oa:Annotation",
+      "motivation": "sc:painting",
+      "on": "https://fromthepage.com/iiif/12/canvas/1871#xywh=0,0,2400,3446",
+      "resource": {
+        "@id": "https://fromthepage.com/benwbrum/east-civil-war-letters/shemi-watson-to-mary-farthing-shackleford-watson/annotation/1871/html/transcription",
+        "@type": "cnt:ContentAsText",
+        "format": "text/html",
+        "chars": "<p>Point Lookout, Md<br/>\n Sept 27th 1864<br/>\n</p>\n\n<p> Dear Mother,<br/>\n It is with much pleasure that<br/>\n I seat myself for the purpose of<br/>\n writing you a few lines to inform<br/>\n you that I am well and truly<br/>\n hope it may find you all in<br/>\n good helth.  I would have writen<br/>\n sooner but had not the means.<br/>\n Cousin George East is ded he died February<br/>\n 6th.  I am getting on very well<br/>\n for a prisoner but tiard of confinement<br/>\n I hope we will soon be exchange<br/>\n so I can come home.  Write soon.<br/>\n Give my love to all the<br/>\n family.  Direct to me prisoner<br/>\n of war Company F 7th<br/>\n Division      Point Lookout Maryland<br/>\n</p>\n\n<p>         from your affectionate<br/>\n          Son Shem J Watson</p>",
+        "annotatedBy": [
+          {
+            "name": "Ben W. Brumfield"
+          },
+          {
+            "name": "Mary Ann Brumfield"
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+#### Analysis
+AnnotationLists contain a single annotation with the HTML text for an entire page.
