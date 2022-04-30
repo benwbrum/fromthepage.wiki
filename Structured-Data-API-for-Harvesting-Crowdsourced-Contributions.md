@@ -1,4 +1,4 @@
-# Structured Data API for Harvesting Crowdsourced Contributions (Draft)
+# Structured Data API for Harvesting Crowdsourced Contributions
 
 The following API supports harvesting crowdsourced contributions of structured data from FromThePage for integration with library, archive, museum and publishing systems.  
 
