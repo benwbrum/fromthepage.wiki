@@ -53,161 +53,72 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 {
    "contributors":[
       {
-         "user_name":"geni"
-      }
-   ],
-   "configuration":[
-      {
-         "label":"Last Name",
-         "input_type":"text",
-         "position":1,
-         "line":1
-      },
-      {
-         "label":"First Name",
-         "input_type":"text",
-         "position":2,
-         "line":1
-      },
-      {
-         "label":"Middle Name",
-         "input_type":"text",
-         "position":3,
-         "line":1
-      },
-      {
-         "label":"Serial Number",
-         "input_type":"text",
-         "position":4,
-         "line":2
-      },
-      {
-         "label":"Race",
-         "input_type":"select",
-         "position":5,
-         "line":2,
-         "options":[
-            "Caucasian",
-            "African American",
-            "Other",
-            "Not Given"
-         ]
-      },
-      {
-         "label":"Town or City of Residence",
-         "input_type":"text",
-         "position":7,
-         "line":3
-      },
-      {
-         "label":"Place of Birth",
-         "input_type":"text",
-         "position":9,
-         "line":4
-      },
-      {
-         "label":"Date of Birth",
-         "input_type":"text",
-         "position":10,
-         "line":4
-      },
-      {
-         "label":"Age",
-         "input_type":"text",
-         "position":11,
-         "line":4
-      },
-      {
-         "label":"Branch",
-         "input_type":"select",
-         "position":6,
-         "line":2,
-         "options":[
-            "Army or Marines",
-            "Navy",
-            "Coast Guard",
-            "Nurse"
-         ]
-      },
-      {
-         "label":"Is this card a reverse side? (Indicated by \"-B\")",
-         "input_type":"select",
-         "position":12,
-         "line":5,
-         "options":[
-            "no",
-            "yes"
-         ]
-      },
-      {
-         "label":"County of Residence",
-         "input_type":"text",
-         "position":8,
-         "line":3
+         "userName":"geni"
       }
    ],
    "data":[
       {
-         "row":1,
          "label":"Last Name",
-         "value":"Gilbert"
+         "value":"Gilbert",
+         "config":"http://localhost:3000/iiif/structured/config/field/460"
       },
       {
-         "row":1,
          "label":"First Name",
-         "value":"Clifford"
+         "value":"Clifford",
+         "config":"http://localhost:3000/iiif/structured/config/field/461"
       },
       {
-         "row":1,
          "label":"Middle Name",
-         "value":"O"
+         "value":"O",
+         "config":"http://localhost:3000/iiif/structured/config/field/462"
       },
       {
-         "row":1,
          "label":"Serial Number",
-         "value":"782884"
+         "value":"782884",
+         "config":"http://localhost:3000/iiif/structured/config/field/463"
       },
       {
-         "row":1,
          "label":"Race",
-         "value":"Caucasian"
+         "value":"Caucasian",
+         "config":"http://localhost:3000/iiif/structured/config/field/466"
       },
       {
-         "row":1,
          "label":"Branch",
-         "value":"Army or Marines"
+         "value":"Army or Marines",
+         "config":"http://localhost:3000/iiif/structured/config/field/471"
       },
       {
-         "row":1,
          "label":"Town or City of Residence",
-         "value":"Peru, Indiana"
+         "value":"Peru, Indiana",
+         "config":"http://localhost:3000/iiif/structured/config/field/467"
       },
       {
-         "row":1,
          "label":"County of Residence",
-         "value":""
+         "value":"",
+         "config":"http://localhost:3000/iiif/structured/config/field/473"
       },
       {
-         "row":1,
          "label":"Place of Birth",
-         "value":"Peru, Indiana"
+         "value":"Peru, Indiana",
+         "config":"http://localhost:3000/iiif/structured/config/field/468"
       },
       {
-         "row":1,
          "label":"Date of Birth",
-         "value":""
+         "value":"",
+         "config":"http://localhost:3000/iiif/structured/config/field/469"
       },
       {
-         "row":1,
          "label":"Age",
-         "value":"23 8/12"
+         "value":"23 8/12",
+         "config":"http://localhost:3000/iiif/structured/config/field/470"
       },
       {
-         "row":1,
          "label":"Is this card a reverse side? (Indicated by \"-B\")",
-         "value":"no"
+         "value":"no",
+         "config":"http://localhost:3000/iiif/structured/config/field/472"
       }
    ],
+   "config":"http://localhost:3000/iiif/246/structured/config/page",
    "on":{
       "@type":"sc:Canvas",
       "@id":"http://localhost:3000/iiif/52679/canvas/1742382",
@@ -216,7 +127,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
    "@id":"http://localhost:3000/iiif/52679/structured/1742382",
    "label":"Structured data (field-based or spreadsheet transcriptions) for canvas",
    "notes":"http://localhost:3000/iiif/1742382/list/notes",
-   "page_status":{
+   "pageStatus":{
       "@context":"http://www.fromthepage.org/jsonld/1/context.json",
       "@id":"http://localhost:3000/iiif/52679/1742382/status",
       "label":"Page Status",
@@ -225,7 +136,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
          "hasTranscript"
       ]
    },
-   "work_status":{
+   "workStatus":{
       "@context":"http://www.fromthepage.org/jsonld/1/context.json",
       "@id":"http://localhost:3000/iiif/52679/status",
       "label":"Work Status",
@@ -240,10 +151,19 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
       "pctTranslated":0,
       "pctTranslationNeedsReview":0,
       "pctTranslationIndexed":0,
-      "pctTranslationMarkedBlank":0
+      "pctTranslationMarkedBlank":0,
+      "metadataStatus":"undescribed"
    }
 }
 ```
+
+## Structured Data Configuration Response
+
+
+
+## Structured Data Field Configuration Response
+
+
 
 ## Structured Data Endpoint Reference
 References to the structured data response are embedded within 
