@@ -304,7 +304,16 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 
 ## Structured Data Spreadsheet Column Configuration Response
-
+```json
+{
+   "label":"Persons Names (LN,FN)",
+   "input_type":"text",
+   "position":1,
+   "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-spreadsheet-column-configuration-response",
+   "@id":"http://localhost:3000/iiif/structured/config/column/6",
+   "within":"http://localhost:3000/iiif/structured/config/field/3060"
+}
+```
 
 
 ## Structured Data Endpoint Reference
@@ -340,4 +349,159 @@ References to the structured data response are embedded within
             }
           ],
 ```
+## Spreadsheet example
+Spreadsheet-based transcription projects are a subset of structured data projects.  Their data response is slightly more complex than field-based projects.
 
+![Screenshot from 2022-04-30 12-34-51](https://user-images.githubusercontent.com/199961/166116259-3ae960a9-67dc-4a85-94be-588766c8b0f2.png)
+
+Structured Data Endpoint Response(subset)
+```json
+{
+   "contributors":[
+      {
+         "userName":"heidimarie"
+      }
+   ],
+   "data":[
+      {
+         "label":"County",
+         "value":"Pasquotank County",
+         "config":"http://localhost:3000/iiif/structured/config/field/3056"
+      },
+      {
+         "label":"Day",
+         "value":"",
+         "config":"http://localhost:3000/iiif/structured/config/field/3057"
+      },
+      {
+         "label":"Month",
+         "value":"",
+         "config":"http://localhost:3000/iiif/structured/config/field/3058"
+      },
+      {
+         "label":"Year",
+         "value":"1769",
+         "config":"http://localhost:3000/iiif/structured/config/field/3059"
+      },
+      {
+         "data":[
+            [
+               {
+                  "label":"Persons Names (LN,FN)",
+                  "value":"Brought Forward",
+                  "config":"http://localhost:3000/iiif/structured/config/column/6"
+               },
+               {
+                  "label":"Whites",
+                  "value":"940",
+                  "config":"http://localhost:3000/iiif/structured/config/column/7"
+               },
+               {
+                  "label":"Black Males",
+                  "value":"506",
+                  "config":"http://localhost:3000/iiif/structured/config/column/8"
+               },
+               {
+                  "label":"Black Females",
+                  "value":"249",
+                  "config":"http://localhost:3000/iiif/structured/config/column/9"
+               },
+               {
+                  "label":"Total",
+                  "value":"1695",
+                  "config":"http://localhost:3000/iiif/structured/config/column/10"
+               }
+            ],
+            [
+               {
+                  "label":"Persons Names (LN,FN)",
+                  "value":"Williams, Williss",
+                  "config":"http://localhost:3000/iiif/structured/config/column/6"
+               },
+               {
+                  "label":"Whites",
+                  "value":"3",
+                  "config":"http://localhost:3000/iiif/structured/config/column/7"
+               },
+               {
+                  "label":"Total",
+                  "value":"3",
+                  "config":"http://localhost:3000/iiif/structured/config/column/10"
+               }
+            ],
+            [
+               {
+                  "label":"Persons Names (LN,FN)",
+                  "value":"Williams, [Elhmey?]",
+                  "config":"http://localhost:3000/iiif/structured/config/column/6"
+               },
+               {
+                  "label":"Whites",
+                  "value":"1",
+                  "config":"http://localhost:3000/iiif/structured/config/column/7"
+               },
+               {
+                  "label":"Total",
+                  "value":"1",
+                  "config":"http://localhost:3000/iiif/structured/config/column/10"
+               }
+            ],
+            [
+               {
+                  "label":"Persons Names (LN,FN)",
+                  "value":"[Wooldudge?], John",
+                  "config":"http://localhost:3000/iiif/structured/config/column/6"
+               },
+               {
+                  "label":"Whites",
+                  "value":"1",
+                  "config":"http://localhost:3000/iiif/structured/config/column/7"
+               },
+               {
+                  "label":"Total",
+                  "value":"1",
+                  "config":"http://localhost:3000/iiif/structured/config/column/10"
+               }
+            ],
+         "config":"http://localhost:3000/iiif/structured/config/field/3060"
+      }
+   ],
+   "config":"http://localhost:3000/iiif/1195/structured/config/page",
+   "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-response",
+   "on":{
+      "@type":"sc:Canvas",
+      "@id":"http://localhost:3000/iiif/57901/canvas/1832940",
+      "within":"http://localhost:3000/iiif/57901/manifest"
+   },
+   "@id":"http://localhost:3000/iiif/57901/structured/1832940",
+   "label":"Structured data (field-based or spreadsheet transcriptions) for canvas",
+   "pageStatus":{
+      "@context":"http://www.fromthepage.org/jsonld/1/context.json",
+      "@id":"http://localhost:3000/iiif/57901/1832940/status",
+      "label":"Page Status",
+      "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service-1",
+      "pageStatus":[
+         "needsReview",
+         "hasTranscript"
+      ]
+   },
+   "workStatus":{
+      "@context":"http://www.fromthepage.org/jsonld/1/context.json",
+      "@id":"http://localhost:3000/iiif/57901/status",
+      "label":"Work Status",
+      "profile":"https://github.com/benwbrum/fromthepage/wiki/FromThePage-Support-for-the-IIIF-Presentation-API-and-Web-Annotations#service",
+      "pctComplete":0,
+      "pctTranscribed":0,
+      "pctOcrCorrected":0.0,
+      "pctIndexed":0,
+      "pctMarkedBlank":0,
+      "pctNeedsReview":100.0,
+      "pctTranslationComplete":0,
+      "pctTranslated":0,
+      "pctTranslationNeedsReview":0,
+      "pctTranslationIndexed":0,
+      "pctTranslationMarkedBlank":0,
+      "metadataStatus":"undescribed"
+   }
+}
+```
