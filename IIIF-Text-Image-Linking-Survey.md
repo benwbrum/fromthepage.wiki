@@ -3,46 +3,55 @@
 # Background
 The IIIF Presentation API lists several ways to refer users to textual content, including `rendering` elements, `seeAlso` blocks, and annotation on canvases.  But how are content providers actually implementing these properties to expose human-transcribed text, ALTO OCR, or other formats?
 
+This survey was conducted during the process of building a text importing function into FromThePage's IIIF client features in order to allow for OCR correction projects to be run using a IIIF-based work-flow.  Some commentary and suggestions will reflect that perspective.
+
 # Survey Results
 
 ### Formats exposed
+Text may be exposed in several formats.  Which ones do these providers support?
 
 | Provider | ALTO XML | HOCR | Plaintext | HTML |
 | --- | --- | --- | --- | --- |
-| *Europeana* | 
-| *Wellcome* |
-| *BSB* |
-| *SCTA* |
-| *FromThePage* |
+| *Europeana* |   |  | :heavy_check_mark: |  |
+| *Wellcome* | :heavy_check_mark: |  | :heavy_check_mark: |   |
+| *BSB* |  | :heavy_check_mark: |  |  |
+| *SCTA* |  |  |  | :heavy_check_mark: |
+| *FromThePage* |  |  | :heavy_check_mark: | :heavy_check_mark: |
 
 ### Location of Reference on Canvas
+Canvases may point to text either as annotations or as external resources via `seeAlso` elements.
 
 | Provider | `otherContent` | `seeAlso` | 
 | --- | --- | --- |
-| *Europeana* | 
-| *Wellcome* |
-| *BSB* |
+| *Europeana* | :heavy_check_mark: |  |
+| *Wellcome* | :heavy_check_mark: | :heavy_check_mark: |
+| *BSB* |  | :heavy_check_mark: |
 | *SCTA* |
-| *FromThePage* |
+| *FromThePage* | :heavy_check_mark: | :heavy_check_mark: |
 
 ### Granularity of Text
+Text may be exposed as a page at a time, an individual glyph on a portion of a canvas, or any level in between.  The [Text Granularity Extension](https://iiif.io/api/extension/text-granularity/) defines six levels of granularity. 
 
 | Provider | page | block | paragraph | line | word | glyph |
 | --- | --- | --- | --- | --- | --- | --- |
-| *Europeana* | 
-| *Wellcome* |
-| *BSB* |
-| *SCTA* |
-| *FromThePage* |
+| *Europeana* | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: | :heavy_check_mark: | |
+| *Wellcome* | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_check_mark: |  |  |
+| *BSB* | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  
+| *SCTA* |  |  |  | :heavy_check_mark: |
+| *FromThePage* | :heavy_check_mark: |
+
+(Note that XML formats like ALTO may support multiple levels of granularity at the same time through nested elements.  Higher levels may be derived from the lower levels; indicated by a white check mark.)
 
 ### Contextual Elements
-| Provider | profile | format | label | textGranularity | dcType | glyph |
+Clients rely on contextual elements to determine what kind of content resource they're are looking at.  Is it plaintext or HTML?  Does it represent text at the line level or page level?  Is the referenced XML file ALTO or hOCR?  If these elements are added to references (like `seeAlso` stanzas), these contextual elements can help a client decide whether or not to fetch a resource.
+
+| Provider | `profile` | `format` | `label` | `textGranularity` | `dcType` | `language` | `edmRights` | `type` |  
 | --- | --- | --- | --- | --- | --- | --- |
-| *Europeana* | 
-| *Wellcome* |
-| *BSB* |
-| *SCTA* |
-| *FromThePage* |
+| *Europeana* |  |  |  |  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+| *Wellcome* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+| *BSB* | :heavy_check_mark: |  
+| *SCTA* |  |   | :heavy_check_mark: | 
+| *FromThePage* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 
 
