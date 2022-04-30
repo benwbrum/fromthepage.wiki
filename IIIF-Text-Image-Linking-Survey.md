@@ -46,7 +46,7 @@ Text may be exposed as a page at a time, an individual glyph on a portion of a c
 Clients rely on contextual elements to determine what kind of content resource they're are looking at.  Is it plaintext or HTML?  Does it represent text at the line level or page level?  Is the referenced XML file ALTO or hOCR?  If these elements are added to references (like `seeAlso` stanzas), these contextual elements can help a client decide whether or not to fetch a resource.
 
 | Provider | profile | format | label | textGranularity | dcType | language | edmRights | type |  
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Europeana* |  |  |  |  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 | *Wellcome* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 | *BSB* | :heavy_check_mark: |  
@@ -54,7 +54,15 @@ Clients rely on contextual elements to determine what kind of content resource t
 | *FromThePage* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 
+# Recommendations
+When exposing textual content, these practices would be helpful to clients:
+1. Include `format`, `label`, and `profile` in any `seeAlso` blocks to help clients decide whether to fetch the referenced resource
+2. Include `format` on each annotation or annotation body to help clients understand whether treat the contents as plaintext, HTML, or something else.
+3. Include a `textGranularity` element on annotations, especially when multiple granularities are available.
 
+
+
+# Survey
 
 ## Europeana
 
