@@ -267,6 +267,7 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
    ],
    "profile":"https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-configuration-response"
 }
+```
 
 
 ## Structured Data Field Configuration Response
