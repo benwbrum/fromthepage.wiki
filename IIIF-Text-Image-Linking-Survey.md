@@ -45,7 +45,7 @@ Text may be exposed as a page at a time, an individual glyph on a portion of a c
 ### Contextual Elements
 Clients rely on contextual elements to determine what kind of content resource they're are looking at.  Is it plaintext or HTML?  Does it represent text at the line level or page level?  Is the referenced XML file ALTO or hOCR?  If these elements are added to references (like `seeAlso` stanzas), these contextual elements can help a client decide whether or not to fetch a resource.
 
-| Provider | `profile` | `format` | `label` | `textGranularity` | `dcType` | `language` | `edmRights` | `type` |  
+| Provider | profile | format | label | textGranularity | dcType | language | edmRights | type |  
 | --- | --- | --- | --- | --- | --- | --- |
 | *Europeana* |  |  |  |  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 | *Wellcome* | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
