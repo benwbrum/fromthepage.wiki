@@ -5,6 +5,48 @@ The IIIF Presentation API lists several ways to refer users to textual content, 
 
 # Survey Results
 
+### Formats exposed
+
+| Provider | ALTO XML | HOCR | Plaintext | HTML |
+| --- | --- | --- | --- | --- |
+| *Europeana* | 
+| *Wellcome* |
+| *BSB* |
+| *SCTA* |
+| *FromThePage* |
+
+### Location of Reference on Canvas
+
+| Provider | `otherContent` | `seeAlso` | 
+| --- | --- | --- |
+| *Europeana* | 
+| *Wellcome* |
+| *BSB* |
+| *SCTA* |
+| *FromThePage* |
+
+### Granularity of Text
+
+| Provider | page | block | paragraph | line | word | glyph |
+| --- | --- | --- | --- | --- | --- | --- |
+| *Europeana* | 
+| *Wellcome* |
+| *BSB* |
+| *SCTA* |
+| *FromThePage* |
+
+### Contextual Elements
+| Provider | profile | format | label | textGranularity | dcType | glyph |
+| --- | --- | --- | --- | --- | --- | --- |
+| *Europeana* | 
+| *Wellcome* |
+| *BSB* |
+| *SCTA* |
+| *FromThePage* |
+
+
+
+
 ## Europeana
 
 Sample manifest: https://iiif.europeana.eu/presentation/9200396/BibliographicResource_3000118436165/manifest
