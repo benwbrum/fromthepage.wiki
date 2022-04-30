@@ -1,4 +1,4 @@
-*A survey of providers exposing text in their IIIF manifests conducted April 29, 2022 based on manifests included in Johannes Baiter's (@jbaiter)'s [Mirador Text Overlay code](https://github.com/dbmdz/mirador-textoverlay/blob/main/demo/src/index.js#L5-L11)
+*A survey of providers exposing text in their IIIF manifests conducted April 29, 2022 based on manifests included in Johannes Baiter's (@jbaiter)'s [Mirador Text Overlay code](https://github.com/dbmdz/mirador-textoverlay/blob/main/demo/src/index.js#L5-L11)*
 
 # Background
 The IIIF Presentation API lists several ways to refer users to textual content, including `rendering` elements, `seeAlso` blocks, and annotation on canvases.  But how are content providers actually implementing these properties to expose human-transcribed text, ALTO OCR, or other formats?
