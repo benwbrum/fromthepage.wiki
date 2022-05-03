@@ -22,26 +22,28 @@ The response contains the following elements:
 The `contributors` stanza contains an unordered array of users who have made substantial edits to the data (including edits and transcriptions but excluding approvals or notes).  Each user element will contain a `user_name` containing the pseudonym displayed on the system.  User elements may contain `real_name` and `orcid` elements for contributor credit if those have been provided by the user.
 
 ### Configuration
-The `configuration` stanza of the response represents the project configuration as an array of field configurations.  Each field configuration element contains
-* `label` The label for the field presented to contributors
-* `row` The row on the data entry form on which this field should appear
-* `position` The position within the row on which this field should appear
-* `page` (optional) For multi-page forms, the page on which this row/field should appear
-* `input_type` The type of the field input; input types supported (as of 2022-01-17) include `"text", "select", "date", "textarea", "description", "instruction", "spreadsheet","multiselect"`
-  * Fields of input type `select` or `multiselect` may contain an element `options` containing an array of possible options for user selection.  (Note that users may override the option list in some cases.) 
-  * Fields configured as spreadsheets will contain an additional stanza `spreadsheet_columns`, an array of `label`, `input_type`, `position` and optional `options` elements, defining how each spreadsheet column is configured.
+The `config` element of the top-level structured data response contains a URI which will fetch the project configuration used to create this data.
 
 ### Data
 The `data` stanza of the response contains the actual data contributed by the users who have edited this page.  
 
+Each element of the `data` array contains
+* `label`: The human-readable label presented to the person who transcribed the field
+* `value`: The string value of the data
+* `config`: A URI representing the configuration for this particular field.  (This can be used as an ID to map fields in a target system to fields in the FromThePage structured data response.)
+
 ### Notes
-The `notes` stanza embeds any notes left on by users creating the data.
+The `notes` stanza embeds any comments left by users creating the data.  This element should not appear if no notes exist.
 
 ### On
 The `on` stanza indicates the canvas or manifest corresponding to the page or work the data was created from.  Canvas stanzas will contain a `within` element with the `@id` of the manifest containing the canvas.
 
+### Status
+The `pageStatus` and `workStatus` elements reflect the status of the work and page being fetched.
+
 ### Other Elements
 The the `context`, `profile`, `label` and `@id` elements work as normal in IIIF-based APIs
+
 
 
 ### Example
@@ -159,6 +161,19 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 ```
 
 ## Structured Data Configuration Response
+
+### Configuration
+The configuration response returned from the `config` URI of the structured data response represents the project configuration as an array of field configurations.  Each field configuration element contains
+* `@id` URI identifying the field.  This URI is dereferenceable, and will fetch the configuration for the particular field.
+* `label` The label for the field presented to contributors
+* `row` The row on the data entry form on which this field should appear
+* `position` The position within the row on which this field should appear
+* `page` (optional) For multi-page forms, the page on which this row/field should appear
+* `input_type` The type of the field input; input types supported (as of 2022-01-17) include `"text", "select", "date", "textarea", "description", "instruction", "spreadsheet","multiselect"`
+  * Fields of input type `select` or `multiselect` may contain an element `options` containing an array of possible options for user selection.  (Note that users may override the option list in some cases.) 
+  * Fields configured as spreadsheets will contain an additional stanza `spreadsheet_columns`, an array of `label`, `input_type`, `position` and optional `options` elements, defining how each spreadsheet column is configured.
+
+
 
 ```json
 {
@@ -284,6 +299,8 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 
 ## Structured Data Field Configuration Response
+Dereferencing an individual field configuration will fetch an object identical to the object appearing in the project-wide configuration response, with the addition of a `within` element containing the project configuration URI.
+
 ```json
 {
    "label":"Branch",
@@ -317,8 +334,9 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 
 ## Structured Data Endpoint Reference
-References to the structured data response are embedded within 
+References to the structured data response are embedded within a manifest in a `seeAlso` block in the canvas (for field-based/spreadsheet transcription projects) or in the manifest itself (for item metadata creation projects).
 
+### Example
 ```json
 {
   "@context": "http://iiif.io/api/presentation/2/context.json",
