@@ -24,7 +24,7 @@ The response contains the following elements:
 The `contributors` stanza contains an unordered array of users who have made substantial edits to the data (including edits and transcriptions but excluding approvals or notes).  Each user element will contain a `user_name` containing the pseudonym displayed on the system.  User elements may contain `real_name` and `orcid` elements for contributor credit if those have been provided by the user.
 
 ### Configuration
-The `config` element of the top-level structured data response contains a URI which will fetch the project configuration used to create this data.
+The `config` element of the top-level structured data response contains a URI which will fetch the project configuration used to create this data.  This includes the types of data fields, their labels, any controlled vocabularies, and layout information.
 
 ### Data
 The `data` stanza of the response contains the actual data contributed by the users who have edited this page.  
