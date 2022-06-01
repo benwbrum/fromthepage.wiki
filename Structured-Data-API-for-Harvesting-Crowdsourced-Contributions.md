@@ -17,6 +17,8 @@ Exposing this data helps institutions evaluate quality and make the data usable,
 
 ## Structured Data Endpoint Response
 
+Usage: `{protocol}://{domain}/iiif/{work id}/structured/{page id}`
+
 The response contains the following elements:
 ### Contributors
 The `contributors` stanza contains an unordered array of users who have made substantial edits to the data (including edits and transcriptions but excluding approvals or notes).  Each user element will contain a `user_name` containing the pseudonym displayed on the system.  User elements may contain `real_name` and `orcid` elements for contributor credit if those have been provided by the user.
@@ -162,6 +164,8 @@ The above image was transcribed as part of the Indiana WWI Service Cards project
 
 ## Structured Data Configuration Response
 
+Usage: `{protocol}://{domain}/iiif/{collection id}/structured/config/{level}`
+
 ### Configuration
 The configuration response returned from the `config` URI of the structured data response represents the project configuration as an array of field configurations.  Each field configuration element contains
 * `@id` URI identifying the field.  This URI is dereferenceable, and will fetch the configuration for the particular field.
@@ -300,6 +304,8 @@ The configuration response returned from the `config` URI of the structured data
 
 ## Structured Data Field Configuration Response
 Dereferencing an individual field configuration will fetch an object identical to the object appearing in the project-wide configuration response, with the addition of a `within` element containing the project configuration URI.
+
+Usage: `{protocol}://{domain}/iiif/structured/config/field/{field id}`
 
 ```json
 {
