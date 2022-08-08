@@ -79,7 +79,7 @@ If you're doing this, make sure you also get messages in helpers and in `en.yml`
 
 To make sure you don't lose any translations, always redirect the output of a call to `translate-missing` to append to a log file. If you accidentally overwrite a translated file or somehow else lose translations, you won't have to re-translate anything ($$) as you have the translations in this file.
 
-To make this data usable, make sure to add `-f yaml`. So, `i18n-tasks translate-missing -l it -f yaml >> ~/dev/log.txt`
+To make this data usable, make sure to add `--format yaml`. So, `i18n-tasks translate-missing -l it --format yaml >> ~/dev/log.txt`
 
 ## 5. Review
 
