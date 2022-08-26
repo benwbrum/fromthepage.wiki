@@ -4,7 +4,17 @@ When you add new user-facing features or any new wording in the UI, you'll need 
 
 ### 1. Add your new message(s) in the base locale (English)
 
-After adding these messages, you should be able to see the new key(s) are missing in the non-base locales by running `i18n-tasks missing`.
+This is the most important step! Make sure that you're adding a key to the locales, _not_ just writing plaintext into the view/controller.
+
+#### If you're editing a message
+
+`i18n-tasks rm "controller.view.key"`
+
+If you're editing a message (but not its key), you'll need to re-translate it to all of the non-base locales. To do this automatically, first _remove_ the translations of this message, then add the edited message back in the base locale. 
+
+#### Result
+
+After adding and/or editing these messages, you should be able to see the new/edited key(s) are missing in the non-base locales by running `i18n-tasks missing`.
 
 ### 2. Translate your new message into the non-base locales
 
