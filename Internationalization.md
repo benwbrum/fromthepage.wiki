@@ -30,6 +30,12 @@ If you want to translate only one locale or translate one locale at a time, use 
 
 Make sure the locales are still healthy after you added these messages. This means that everything is normalized, there's no unused messages (did you remove some messages but forget to remove them in the locales?), and all of your locale variables are consistent. If `i18n-tasks health` doesn't return clean, you won't pass tests!
 
+### 4. Fix some common robot French mistakes
+
+There are some consistent ways in which Google Translate messes up translations for FromThePage. If any of these words are included in your new messages, please edit the French translations as so:
+
+- "Work" incorrectly translates as "travaille", it should be "œuvre"
+
 ## Pricing
 
 Because `i18n-tasks` [uses Google Translate v2, not v3](https://github.com/glebm/i18n-tasks/issues/334), the pricing is [$20 per 1 million characters](https://download.huihoo.com/google/gdgdevkit/DVD1/developers.google.com/translate/v2/pricing.html
@@ -104,3 +110,5 @@ To make this data usable, make sure to add `--format yaml`. So, `i18n-tasks tran
 After you add all of the translations for the new language, `i18n-tasks missing -l it` should be empty. You should be able to start rails, change your language, and see all of the new messages. 
 
 There'll probably be places where the new translations don't fit the UI or the wording is weird. Make sure to look over all of the translations before deploying.
+
+See [#3232](https://github.com/benwbrum/fromthepage/issues/3232) for how we did this with French.
