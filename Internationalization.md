@@ -4,7 +4,7 @@ When you add new user-facing features or any new wording in the UI, you'll need 
 
 ### 1. Add your new message(s) in the base locale (English)
 
-After this, you should be able to see these key(s) are missing in the non-base locales by running `i18n-tasks missing`.
+After adding these messages, you should be able to see the new key(s) are missing in the non-base locales by running `i18n-tasks missing`.
 
 ### 2. Translate your new message into the non-base locales
 
@@ -13,6 +13,12 @@ After this, you should be able to see these key(s) are missing in the non-base l
 The `-p` option specifies a pattern, so that if there are more missing keys than the one(s) you just added, only the one(s) you just added are translated. For a group of keys, you could use a pattern like `"controller.view.*"` to translate all of that view's missing keys instead of specifying one key directly.
 
 If you want to translate only one locale or translate one locale at a time, use the `-l` option.
+
+### 3. Check health
+
+`i18n-tasks health`
+
+Make sure the locales are still healthy after you added these messages. This means that everything is normalized, there's no unused messages (did you remove some messages but forget to remove them in the locales?), and all of your locale variables are consistent. If `i18n-tasks health` doesn't return clean, you won't pass tests!
 
 ## Pricing
 
@@ -32,6 +38,8 @@ Because `i18n-tasks` [uses Google Translate v2, not v3](https://github.com/glebm
 The first step to adding a new language is making sure that your locales are totally healthy & happy. If you have unused keys in your locales when translating, you'll spend extra $$ for no reason. If you have keys missing in your base locale when translating, you'll have to go back and translate all of those keys once you add them. Same goes for string literals in your views.
 
 `i18n-tasks health` gives an overview of your locale's health, including: missing keys/messages, unused keys, inconsistent interpolations, and unnormalized data.
+
+Since we've [added tests for locale health](https://github.com/benwbrum/fromthepage/pull/3257), this step is much easier! These tests include everything in `i18n-tasks health`, so the only thing left to check for this step is _string literals_, as `i18n-tasks` can't check for that. [Slimkeyfy](https://github.com/phrase/slimkeyfy) can help with this, but it won't get everything.
 
 See [#3169](https://github.com/benwbrum/fromthepage/pull/3169) for my log of improving FTP locales before adding French.
 
