@@ -4,4 +4,4 @@ Accessibility enhancements for FromThePage were funded by the University of Texa
 
 The extent to which FromThePage meets WCAG 2.1 and Section 508 of the U.S. Rehabilitation Act is measured and reported in FromThePage's Voluntary Product Accessibility Template (VPAT) Version 2.3.
 
-Our VPAT (Voluntary Product Accessibility Template), completed September 16, 2019 on version 19.9.1 of FromThePage, is available for [download as a PDF](https://drive.google.com/file/d/1DRRvKESZYZXkLS__hLuNpmzNUYPZdlqi/view?usp=sharing).
+Our VPAT (Voluntary Product Accessibility Template), completed December 23, 2021 on version 19.9.1 of FromThePage, is available for [download as a PDF](https://drive.google.com/file/d/1DRRvKESZYZXkLS__hLuNpmzNUYPZdlqi/view?usp=sharing).
