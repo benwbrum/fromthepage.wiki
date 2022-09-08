@@ -175,6 +175,10 @@ A link to the work's table of contents on FromThePage.
 ### Originating `related` Properties
 If a work has been imported from a IIIF manifest, any `related` properties from that manifest will be re-presented here.  The contents of these properties will reflect the originating manifest's state when it was imported.
 
+## seeAlso
+
+### Structured Data
+For projects configured to support item-level metadata creation, each manifest will contain a `seeAlso` element with a link to the [FromThePage Structured Data API](https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-reference)
 
 ## Sequence-level `rendering`
 *The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
@@ -403,6 +407,9 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
 
 ## `seeAlso`
 Machine-processable links for this page include page-level representations of texts for consumption into indexing services.
+
+### Structured Data
+For projects configured to support field-based transcription or spreadsheet transcription, each canvas will contain a link to the [FromThePage Structured Data API](https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-reference)
 
 ### HTML Transcription
 HTML representation of the page text, including formatting and links to subjects.
