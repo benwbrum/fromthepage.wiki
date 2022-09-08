@@ -175,10 +175,6 @@ A link to the work's table of contents on FromThePage.
 ### Originating `related` Properties
 If a work has been imported from a IIIF manifest, any `related` properties from that manifest will be re-presented here.  The contents of these properties will reflect the originating manifest's state when it was imported.
 
-## seeAlso
-
-### Structured Data
-For projects configured to support item-level metadata creation, each manifest will contain a `seeAlso` element with a link to the [FromThePage Structured Data API](https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-reference)
 
 ## Sequence-level `rendering`
 *The `rendering` property is placed under the default `sequence`, not directly under the manifest.*
@@ -218,6 +214,8 @@ The existing FromThePage XHTML export of the work will be available for download
         },
 ```
 ## `seeAlso`
+### Structured Data
+For projects configured to support item-level metadata creation, each manifest will contain a `seeAlso` element with a link to the [FromThePage Structured Data API](https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-reference)
 ### Verbatim Plaintext
 Identical to the sequence-level verbatim plaintext `rendering`.  As `rendering` is designed for human download, but `seeAlso` specifies machine-readable output, the same link target will appear in both places within the manifest.
 contain the verbatim text, with all formatting, emendation, and subject linking stripped out.
