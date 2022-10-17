@@ -30,6 +30,14 @@ Install pandoc 2.13 or later.
 
 sudo apt-get install texlive-generic-extra texlive-math-extra
 
+Install ImageMagick
+
+sudo apt-get install libmagickwand-dev imagemagick
+sudo apt-get install libmagickcore-dev
+
+dev libraries:
+ sudo apt-get install libmysqlclient-dev libmysqlclient20 ruby-dev
+
 Install Graphviz
 
     apt-get install graphviz (or see the graphviz documentation at http://www.graphviz.org/)
