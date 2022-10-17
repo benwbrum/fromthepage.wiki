@@ -34,11 +34,6 @@ Install Graphviz
 
     apt-get install graphviz (or see the graphviz documentation at http://www.graphviz.org/)
 
-```console
-gem install hpricot oai will_paginate rmagick
-gem install -v 2.3.5 rails
-```
-
 If you wish to use latex formulas in your transcriptions, you'll need to install "pdflatex" and "pdfcrop".
 You can usually install them by typing:
 sudo apt-get install texlive-latex-base texlive-extra-utils
