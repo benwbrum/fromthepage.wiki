@@ -529,3 +529,6 @@ Structured Data Endpoint Response(subset)
    }
 }
 ```
+
+# Credits
+This work would not have been possible without the collaboration of Nicholas ver Steegh (Ohio University)
