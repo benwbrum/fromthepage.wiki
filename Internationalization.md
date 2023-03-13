@@ -71,6 +71,8 @@ Add the symbol for the new language (i.e. `:fr`, `:it`, `:ru`) to the list. This
 
 Add the symbol for the new language (i.e. `:fr`, `:it`, `:ru`) to the list. This allows you to use `i18n-tasks` with the new language.
 
+You'll also want to add the new language to `ignore_missing` and `ignore_unused` in that file.
+
 3. [`en.yml`](https://github.com/benwbrum/fromthepage/blob/main/config/locales/en.yml)
 
 Add the name of the new language here to be displayed in the FTP language pickers. 
