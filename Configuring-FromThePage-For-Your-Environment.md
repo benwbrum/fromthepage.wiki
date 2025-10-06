@@ -150,3 +150,43 @@ RECAPTCHA_SECRET_KEY
 
 and then restarting FromThePage.
 
+### Enable Solid Queue
+
+1. **Open Environment Configuration**
+
+   Go to: `config/environments/#{RAILS_ENV}.rb`
+   
+2. **Add the following lines:**
+```ruby
+config.active_job.queue_adapter = :solid_queue
+config.solid_queue.logger = ActiveSupport::Logger.new(Rails.root.join('log/queue.log'))
+```
+3. Restart the server
+4. Start the Solid Queue worker.
+Once the server is running, open a new terminal and run:
+```
+bundle exec rake solid_queue:start
+```
+This starts a background worker. Keep this terminal open.
+
+Alternatively, run it as a background process:
+```
+nohup bundle exec rake solid_queue:start >> log/worker.log 2>&1 &
+```
+⚠️ This will detach the process, so it won’t block the terminal.
+You’ll need to manually stop and restart it when needed.
+
+5. (Production Only)
+It’s recommended to create a systemd service file (e.g., solid_queue.service) to manage worker restarts automatically during deploys.
+
+#### Verification
+
+To confirm the setup:
+
+- Visit the /solid_queue route in your running application.
+
+- Log in as an admin.
+
+- Go to the Workers tab.
+
+- You should see one running worker with a PID.
