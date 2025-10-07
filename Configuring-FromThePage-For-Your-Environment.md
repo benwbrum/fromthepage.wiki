@@ -150,7 +150,8 @@ RECAPTCHA_SECRET_KEY
 
 and then restarting FromThePage.
 
-### Enable Solid Queue
+### Enable Solid Queue (Optional)
+By default, rails will use `async` adapter for active_job, which runs in-memory. Solid Queue allows for async job records to persist via DB, which provides more control and better logging. 
 
 1. **Open Environment Configuration**
 
