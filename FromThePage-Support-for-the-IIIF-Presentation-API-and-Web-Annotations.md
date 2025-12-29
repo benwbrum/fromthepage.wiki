@@ -405,32 +405,43 @@ Links to the FromThePage application pages to read, transcribe, or (if enabled) 
 ```
 *Note that translation is only available if the project owner has set the work to enable translation.  Note also that only one of "Correct this page" or "Transcribe this page" will be present, depending on whether a work is set for OCR correction versus manuscript transcription.*
 
-## `seeAlso`
+### `rendering`
+If pages were imported with ALTO-XML files, the ALTO for the canvas will be exposed in a `rendering` stanza:
+
+_TODO: Example_
+
+### `seeAlso`
 Machine-processable links for this page include page-level representations of texts for consumption into indexing services.
 
-### Structured Data
+#### Structured Data
 For projects configured to support field-based transcription or spreadsheet transcription, each canvas will contain a link to the [FromThePage Structured Data API](https://github.com/benwbrum/fromthepage/wiki/Structured-Data-API-for-Harvesting-Crowdsourced-Contributions#structured-data-endpoint-reference)
 
-### HTML Transcription
+#### HTML Transcription
 HTML representation of the page text, including formatting and links to subjects.
 
-### Verbatim Plaintext
+#### Verbatim Plaintext
 Verbatim plaintext export of the text for this page.
 
-### Emended Plaintext
+#### Emended Plaintext
 Emended plaintext export of the text for this page.
 
-### HTML Translation
+#### HTML Translation
 HTML representation of the translation text of this page, including formatting and links to subjects.
 
-### Verbatim Translation Plaintext
+#### Verbatim Translation Plaintext
 Verbatim plaintext export of the translation text for this page.
 
-### Emended Translation Plaintext
+#### Emended Translation Plaintext
 Emended plaintext export of the translation text for this page.
 
-### Plaintext for full-text search
+#### Plaintext for full-text search
 Full-text search plaintext export of the text for this page.
+
+#### Plaintext AI Transcription
+AI-generated transcription for the page, if available
+
+#### HTML AI Reasoning
+Reasoning produced by any AI model used to generate an AI transcription of the page.
 
 Example:
 ```
