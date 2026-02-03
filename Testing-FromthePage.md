@@ -33,6 +33,8 @@ To run the tests, run the following command:
  
 **Please note**: there is a 60 second sleep in one of the tests, to make sure the document upload background process has completed, so make sure to give the tests some time to run. 
 
+You may need solidqueue running.  [You may need solidqueue running.  Here are those instructions.](https://github.com/benwbrum/fromthepage/wiki/Testing-FromthePage)
+
 ## Testing the Mailers
 
 When testing mailers, it is important to keep emails from being sent to customers. We have configuration set up to use [MailCatcher](https://mailcatcher.me/) to help with this. MailCatcher will intercept email sent from your development environment and display them in the browser for you.
