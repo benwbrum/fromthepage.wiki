@@ -33,7 +33,9 @@ To run the tests, run the following command:
  
 **Please note**: there is a 60 second sleep in one of the tests, to make sure the document upload background process has completed, so make sure to give the tests some time to run. 
 
-You may need solidqueue running.  [You may need solidqueue running.  Here are those instructions.](https://github.com/benwbrum/fromthepage/wiki#configuring-solid-queue)
+## configuring the queueing system
+
+[You may need solidqueue running.  Here are those instructions.](https://github.com/benwbrum/fromthepage/wiki#configuring-solid-queue)
 
 Alternatively, comment out the following lines in your environment file:
 ```
