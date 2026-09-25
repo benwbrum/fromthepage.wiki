@@ -71,3 +71,25 @@ This document discusses the steps taken during a security instance on FromThePag
         h) Should any security policies be updated? 
         i) What lessons have been learned from this experience? 
 
+## Customer communication and shared responsibilities
+
+### Notifying customers
+
+- Once an incident affecting customer data is confirmed, Brumfield Labs will notify the affected customers' designated contacts **within 24 hours**. Notification is by email and, where appropriate, by phone.
+- The notice will describe what happened, what data may be affected, what Brumfield Labs is doing in response, and any action the customer should take. Brumfield Labs will send updates as the investigation proceeds and a final summary once the incident is resolved.
+- Brumfield Labs will also comply with all applicable breach notification laws.
+
+### Customer-specific requirements
+
+- If a customer's contract or policies set incident notification or response requirements, such as a shorter notification window, specific contacts, or a reporting format, Brumfield Labs records them. The incident owner reviews and follows them for any incident affecting that customer.
+- On request, Brumfield Labs will share relevant log records and incident details with affected customers to support their own investigations and reporting obligations.
+
+### Shared responsibilities
+
+| | Brumfield Labs is responsible for | Customers are responsible for |
+|---|---|---|
+| **Platform** | Securing, monitoring, patching, and backing up the FromThePage application and hosting infrastructure | — |
+| **Access** | Brumfield Labs staff and system accounts | Managing their own users, roles, and collection public/private settings, and removing access that is no longer needed |
+| **Detection** | Monitoring infrastructure and application logs | Reviewing activity on their projects, including activity logs and the suspicious behavior dashboard |
+| **Reporting** | Notifying affected customers as described above | Reporting suspected incidents promptly to support@fromthepage.com, and keeping their designated contacts up to date |
+| **Response** | Containing, investigating, and remediating incidents on the platform | Carrying out their own internal notification and reporting obligations, and coordinating with Brumfield Labs on user communications |
